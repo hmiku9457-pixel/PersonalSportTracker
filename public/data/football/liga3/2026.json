@@ -6,7 +6,7 @@
   "seasonLabel": "2026/27",
   "complete": false,
   "calendarCheckedAt": "2026-11-26T15:15:08.885Z",
-  "updatedAt": "2026-11-29T14:15:06.277Z",
+  "updatedAt": "2026-11-30T16:54:52.558Z",
   "matches": [
     {
       "id": "84745",
@@ -2659,45 +2659,54 @@
       "groupOrderId": 15,
       "groupName": "15. Spieltag",
       "date": "2026-11-29T12:30:00Z",
-      "updated": "2026-11-29T15:06:12.57",
-      "finished": false,
+      "updated": "2026-11-29T17:26:20.43",
+      "finished": true,
       "homeTeamId": "2199",
       "homeTeam": "Viktoria Köln",
       "homeShortName": "Viktoria Köln",
       "awayTeamId": "1718",
       "awayTeam": "Fortuna Köln",
       "awayShortName": "Fortuna Köln",
-      "result": null
+      "result": {
+        "home": 4,
+        "away": 1
+      }
     },
     {
       "id": "84889",
       "groupOrderId": 15,
       "groupName": "15. Spieltag",
       "date": "2026-11-29T15:30:00Z",
-      "updated": "2026-09-28T16:56:54.013",
-      "finished": false,
+      "updated": "2026-11-29T18:26:47.493",
+      "finished": true,
       "homeTeamId": "174",
       "homeTeam": "SV Wehen Wiesbaden",
       "homeShortName": "Wiesbaden",
       "awayTeamId": "599",
       "awayTeam": "SV Meppen",
       "awayShortName": "Meppen",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "84892",
       "groupOrderId": 15,
       "groupName": "15. Spieltag",
       "date": "2026-11-29T18:30:00Z",
-      "updated": "2026-09-28T16:57:11.823",
-      "finished": false,
+      "updated": "2026-11-29T21:27:16.113",
+      "finished": true,
       "homeTeamId": "171",
       "homeTeam": "FC Ingolstadt 04",
       "homeShortName": "Ingolstadt",
       "awayTeamId": "181",
       "awayTeam": "Jahn Regensburg",
       "awayShortName": "Regensburg",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "84895",
@@ -6222,10 +6231,24 @@
       "points": 23
     },
     {
+      "teamId": "174",
+      "name": "SV Wehen Wiesbaden",
+      "shortName": "Wiesbaden",
+      "position": 6,
+      "played": 15,
+      "wins": 6,
+      "draws": 4,
+      "losses": 5,
+      "goalsFor": 28,
+      "goalsAgainst": 20,
+      "goalDifference": 8,
+      "points": 22
+    },
+    {
       "teamId": "184",
       "name": "VfB Stuttgart II",
       "shortName": "Stuttgart II",
-      "position": 6,
+      "position": 7,
       "played": 15,
       "wins": 6,
       "draws": 4,
@@ -6239,7 +6262,7 @@
       "teamId": "2396",
       "name": "TSG 1899 Hoffenheim II",
       "shortName": "TSG 1899 Hoffenheim II",
-      "position": 7,
+      "position": 8,
       "played": 15,
       "wins": 7,
       "draws": 1,
@@ -6253,7 +6276,7 @@
       "teamId": "102",
       "name": "Hansa Rostock",
       "shortName": "Rostock",
-      "position": 8,
+      "position": 9,
       "played": 15,
       "wins": 6,
       "draws": 4,
@@ -6264,32 +6287,18 @@
       "points": 22
     },
     {
-      "teamId": "174",
-      "name": "SV Wehen Wiesbaden",
-      "shortName": "Wiesbaden",
-      "position": 9,
-      "played": 14,
-      "wins": 6,
-      "draws": 3,
-      "losses": 5,
-      "goalsFor": 27,
-      "goalsAgainst": 19,
-      "goalDifference": 8,
-      "points": 21
-    },
-    {
       "teamId": "171",
       "name": "FC Ingolstadt 04",
       "shortName": "Ingolstadt",
       "position": 10,
-      "played": 14,
+      "played": 15,
       "wins": 6,
-      "draws": 3,
+      "draws": 4,
       "losses": 5,
-      "goalsFor": 19,
-      "goalsAgainst": 24,
+      "goalsFor": 20,
+      "goalsAgainst": 25,
       "goalDifference": -5,
-      "points": 21
+      "points": 22
     },
     {
       "teamId": "553",
@@ -6306,10 +6315,24 @@
       "points": 20
     },
     {
+      "teamId": "599",
+      "name": "SV Meppen",
+      "shortName": "Meppen",
+      "position": 12,
+      "played": 15,
+      "wins": 5,
+      "draws": 4,
+      "losses": 6,
+      "goalsFor": 20,
+      "goalsAgainst": 21,
+      "goalDifference": -1,
+      "points": 19
+    },
+    {
       "teamId": "185",
       "name": "Fortuna Düsseldorf",
       "shortName": "Düsseldorf",
-      "position": 12,
+      "position": 13,
       "played": 15,
       "wins": 5,
       "draws": 4,
@@ -6320,24 +6343,24 @@
       "points": 19
     },
     {
-      "teamId": "599",
-      "name": "SV Meppen",
-      "shortName": "Meppen",
-      "position": 13,
-      "played": 14,
-      "wins": 5,
-      "draws": 3,
+      "teamId": "181",
+      "name": "Jahn Regensburg",
+      "shortName": "Regensburg",
+      "position": 14,
+      "played": 15,
+      "wins": 4,
+      "draws": 5,
       "losses": 6,
-      "goalsFor": 19,
-      "goalsAgainst": 20,
-      "goalDifference": -1,
-      "points": 18
+      "goalsFor": 26,
+      "goalsAgainst": 25,
+      "goalDifference": 1,
+      "points": 17
     },
     {
       "teamId": "398",
       "name": "Würzburger Kickers",
       "shortName": "Würzburg",
-      "position": 14,
+      "position": 15,
       "played": 15,
       "wins": 5,
       "draws": 2,
@@ -6346,20 +6369,6 @@
       "goalsAgainst": 29,
       "goalDifference": -8,
       "points": 17
-    },
-    {
-      "teamId": "181",
-      "name": "Jahn Regensburg",
-      "shortName": "Regensburg",
-      "position": 15,
-      "played": 14,
-      "wins": 4,
-      "draws": 4,
-      "losses": 6,
-      "goalsFor": 25,
-      "goalsAgainst": 24,
-      "goalDifference": 1,
-      "points": 16
     },
     {
       "teamId": "188",
@@ -6537,8 +6546,8 @@
   "groupChecks": {
     "12": "2026-11-16T13:38:24.478Z",
     "13": "2026-11-23T15:58:10.014Z",
-    "14": "2026-11-29T14:15:06.277Z",
-    "15": "2026-11-29T14:15:06.277Z"
+    "14": "2026-11-30T16:54:52.558Z",
+    "15": "2026-11-30T16:54:52.558Z"
   },
   "groupChanges": {
     "12": "2026-11-01T21:22:59.953",

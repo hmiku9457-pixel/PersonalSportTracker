@@ -6,7 +6,7 @@
   "seasonLabel": "2026/27",
   "complete": false,
   "calendarCheckedAt": "2026-11-26T15:15:08.616Z",
-  "updatedAt": "2026-11-29T14:15:05.864Z",
+  "updatedAt": "2026-11-30T16:54:52.208Z",
   "matches": [
     {
       "id": "83509",
@@ -2065,45 +2065,54 @@
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-11-29T12:30:00Z",
-      "updated": "2026-11-29T15:14:39.59",
-      "finished": false,
+      "updated": "2026-11-29T15:29:51.993",
+      "finished": true,
       "homeTeamId": "78",
       "homeTeam": "1. FC Magdeburg",
       "homeShortName": "Magdeburg",
       "awayTeamId": "93",
       "awayTeam": "Energie Cottbus",
       "awayShortName": "Cottbus",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "83717",
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-11-29T12:30:00Z",
-      "updated": "2026-11-29T15:08:50.623",
-      "finished": false,
+      "updated": "2026-11-29T15:21:47.157",
+      "finished": true,
       "homeTeamId": "74",
       "homeTeam": "Eintracht Braunschweig",
       "homeShortName": "Braunschweig",
       "awayTeamId": "131",
       "awayTeam": "VfL Wolfsburg",
       "awayShortName": "Wolfsburg",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "83719",
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-11-29T12:30:00Z",
-      "updated": "2026-11-29T13:33:06.453",
-      "finished": false,
+      "updated": "2026-11-29T15:20:11.967",
+      "finished": true,
       "homeTeamId": "115",
       "homeTeam": "SpVgg Greuther Fürth",
       "homeShortName": "Fürth",
       "awayTeamId": "83",
       "awayTeam": "DSC Arminia Bielefeld",
       "awayShortName": "Bielefeld",
-      "result": null
+      "result": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "83741",
@@ -4966,29 +4975,15 @@
       "draws": 2,
       "losses": 3,
       "goalsFor": 29,
-      "goalsAgainst": 15,
-      "goalDifference": 14,
-      "points": 26
-    },
-    {
-      "teamId": "131",
-      "name": "VfL Wolfsburg",
-      "shortName": "Wolfsburg",
-      "position": 3,
-      "played": 13,
-      "wins": 7,
-      "draws": 4,
-      "losses": 2,
-      "goalsFor": 30,
       "goalsAgainst": 16,
-      "goalDifference": 14,
-      "points": 25
+      "goalDifference": 13,
+      "points": 26
     },
     {
       "teamId": "79",
       "name": "1. FC Nürnberg",
       "shortName": "Nürnberg",
-      "position": 4,
+      "position": 3,
       "played": 13,
       "wins": 7,
       "draws": 3,
@@ -4997,6 +4992,20 @@
       "goalsAgainst": 18,
       "goalDifference": 10,
       "points": 24
+    },
+    {
+      "teamId": "131",
+      "name": "VfL Wolfsburg",
+      "shortName": "Wolfsburg",
+      "position": 4,
+      "played": 13,
+      "wins": 6,
+      "draws": 5,
+      "losses": 2,
+      "goalsFor": 30,
+      "goalsAgainst": 17,
+      "goalDifference": 13,
+      "points": 23
     },
     {
       "teamId": "76",
@@ -5069,10 +5078,24 @@
       "points": 17
     },
     {
+      "teamId": "74",
+      "name": "Eintracht Braunschweig",
+      "shortName": "Braunschweig",
+      "position": 10,
+      "played": 13,
+      "wins": 4,
+      "draws": 3,
+      "losses": 6,
+      "goalsFor": 19,
+      "goalsAgainst": 20,
+      "goalDifference": -1,
+      "points": 15
+    },
+    {
       "teamId": "98",
       "name": "FC St. Pauli",
       "shortName": "St. Pauli",
-      "position": 10,
+      "position": 11,
       "played": 13,
       "wins": 3,
       "draws": 6,
@@ -5086,7 +5109,7 @@
       "teamId": "177",
       "name": "Dynamo Dresden",
       "shortName": "Dresden",
-      "position": 11,
+      "position": 12,
       "played": 13,
       "wins": 4,
       "draws": 3,
@@ -5095,20 +5118,6 @@
       "goalsAgainst": 23,
       "goalDifference": -4,
       "points": 15
-    },
-    {
-      "teamId": "74",
-      "name": "Eintracht Braunschweig",
-      "shortName": "Braunschweig",
-      "position": 12,
-      "played": 13,
-      "wins": 4,
-      "draws": 2,
-      "losses": 7,
-      "goalsFor": 18,
-      "goalsAgainst": 20,
-      "goalDifference": -2,
-      "points": 14
     },
     {
       "teamId": "115",
@@ -5189,9 +5198,9 @@
       "wins": 2,
       "draws": 5,
       "losses": 6,
-      "goalsFor": 18,
+      "goalsFor": 19,
       "goalsAgainst": 26,
-      "goalDifference": -8,
+      "goalDifference": -7,
       "points": 11
     }
   ],
@@ -5290,8 +5299,8 @@
   "groupChecks": {
     "10": "2026-11-15T12:44:24.414Z",
     "11": "2026-11-22T13:20:43.912Z",
-    "12": "2026-11-29T14:15:05.864Z",
-    "13": "2026-11-29T14:15:05.864Z"
+    "12": "2026-11-30T16:54:52.208Z",
+    "13": "2026-11-30T16:54:52.208Z"
   },
   "groupChanges": {
     "10": "2026-11-01T15:23:09.253",

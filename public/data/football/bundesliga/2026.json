@@ -6,7 +6,7 @@
   "seasonLabel": "2026/27",
   "complete": false,
   "calendarCheckedAt": "2026-11-26T15:15:07.812Z",
-  "updatedAt": "2026-11-29T14:15:05.010Z",
+  "updatedAt": "2026-11-30T16:54:51.431Z",
   "matches": [
     {
       "id": "83156",
@@ -1741,45 +1741,54 @@
       "groupOrderId": 11,
       "groupName": "11. Spieltag",
       "date": "2026-11-29T14:30:00Z",
-      "updated": "2026-11-20T11:59:24.427",
-      "finished": false,
+      "updated": "2026-11-29T17:25:21.69",
+      "finished": true,
       "homeTeamId": "112",
       "homeTeam": "SC Freiburg",
       "homeShortName": "Freiburg",
       "awayTeamId": "1635",
       "awayTeam": "RB Leipzig",
       "awayShortName": "Leipzig",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 2
+      }
     },
     {
       "id": "83248",
       "groupOrderId": 11,
       "groupName": "11. Spieltag",
       "date": "2026-11-29T16:30:00Z",
-      "updated": "2026-09-10T17:31:33.25",
-      "finished": false,
+      "updated": "2026-11-29T19:30:05.21",
+      "finished": true,
       "homeTeamId": "175",
       "homeTeam": "TSG Hoffenheim",
       "homeShortName": "Hoffenheim",
       "awayTeamId": "95",
       "awayTeam": "FC Augsburg",
       "awayShortName": "Augsburg",
-      "result": null
+      "result": {
+        "home": 0,
+        "away": 4
+      }
     },
     {
       "id": "83246",
       "groupOrderId": 11,
       "groupName": "11. Spieltag",
       "date": "2026-11-29T18:30:00Z",
-      "updated": "2026-11-20T12:00:17.863",
-      "finished": false,
+      "updated": "2026-11-29T21:24:56.217",
+      "finished": true,
       "homeTeamId": "7",
       "homeTeam": "Borussia Dortmund",
       "homeShortName": "Dortmund",
       "awayTeamId": "6",
       "awayTeam": "Bayer 04 Leverkusen",
       "awayShortName": "Leverkusen",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 2
+      }
     },
     {
       "id": "83255",
@@ -4893,13 +4902,13 @@
       "name": "Borussia Dortmund",
       "shortName": "Dortmund",
       "position": 1,
-      "played": 10,
+      "played": 11,
       "wins": 7,
       "draws": 3,
-      "losses": 0,
-      "goalsFor": 17,
-      "goalsAgainst": 7,
-      "goalDifference": 10,
+      "losses": 1,
+      "goalsFor": 18,
+      "goalsAgainst": 9,
+      "goalDifference": 9,
       "points": 24
     },
     {
@@ -4921,42 +4930,42 @@
       "name": "SC Freiburg",
       "shortName": "Freiburg",
       "position": 3,
-      "played": 10,
+      "played": 11,
       "wins": 7,
-      "draws": 1,
+      "draws": 2,
       "losses": 2,
-      "goalsFor": 21,
-      "goalsAgainst": 10,
+      "goalsFor": 23,
+      "goalsAgainst": 12,
       "goalDifference": 11,
-      "points": 22
+      "points": 23
     },
     {
       "teamId": "1635",
       "name": "RB Leipzig",
       "shortName": "Leipzig",
       "position": 4,
-      "played": 10,
+      "played": 11,
       "wins": 7,
-      "draws": 0,
+      "draws": 1,
       "losses": 3,
-      "goalsFor": 32,
-      "goalsAgainst": 14,
+      "goalsFor": 34,
+      "goalsAgainst": 16,
       "goalDifference": 18,
-      "points": 21
+      "points": 22
     },
     {
       "teamId": "6",
       "name": "Bayer 04 Leverkusen",
       "shortName": "Leverkusen",
       "position": 5,
-      "played": 10,
-      "wins": 6,
+      "played": 11,
+      "wins": 7,
       "draws": 1,
       "losses": 3,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
-      "goalDifference": 7,
-      "points": 19
+      "goalsFor": 26,
+      "goalsAgainst": 18,
+      "goalDifference": 8,
+      "points": 22
     },
     {
       "teamId": "134",
@@ -4987,10 +4996,24 @@
       "points": 16
     },
     {
+      "teamId": "95",
+      "name": "FC Augsburg",
+      "shortName": "Augsburg",
+      "position": 8,
+      "played": 11,
+      "wins": 4,
+      "draws": 3,
+      "losses": 4,
+      "goalsFor": 27,
+      "goalsAgainst": 21,
+      "goalDifference": 6,
+      "points": 15
+    },
+    {
       "teamId": "16",
       "name": "VfB Stuttgart",
       "shortName": "Stuttgart",
-      "position": 8,
+      "position": 9,
       "played": 11,
       "wins": 4,
       "draws": 2,
@@ -5004,7 +5027,7 @@
       "teamId": "65",
       "name": "1. FC Köln",
       "shortName": "Köln",
-      "position": 9,
+      "position": 10,
       "played": 11,
       "wins": 3,
       "draws": 4,
@@ -5018,7 +5041,7 @@
       "teamId": "31",
       "name": "SC Paderborn 07",
       "shortName": "Paderborn",
-      "position": 10,
+      "position": 11,
       "played": 11,
       "wins": 3,
       "draws": 4,
@@ -5032,7 +5055,7 @@
       "teamId": "81",
       "name": "1. FSV Mainz 05",
       "shortName": "Mainz",
-      "position": 11,
+      "position": 12,
       "played": 11,
       "wins": 4,
       "draws": 1,
@@ -5046,7 +5069,7 @@
       "teamId": "198",
       "name": "SV 07 Elversberg",
       "shortName": "Elversberg",
-      "position": 12,
+      "position": 13,
       "played": 11,
       "wins": 4,
       "draws": 1,
@@ -5060,7 +5083,7 @@
       "teamId": "100",
       "name": "Hamburger SV",
       "shortName": "HSV",
-      "position": 13,
+      "position": 14,
       "played": 11,
       "wins": 4,
       "draws": 1,
@@ -5071,31 +5094,17 @@
       "points": 13
     },
     {
-      "teamId": "95",
-      "name": "FC Augsburg",
-      "shortName": "Augsburg",
-      "position": 14,
-      "played": 10,
-      "wins": 3,
-      "draws": 3,
-      "losses": 4,
-      "goalsFor": 23,
-      "goalsAgainst": 21,
-      "goalDifference": 2,
-      "points": 12
-    },
-    {
       "teamId": "175",
       "name": "TSG Hoffenheim",
       "shortName": "Hoffenheim",
       "position": 15,
-      "played": 10,
+      "played": 11,
       "wins": 4,
       "draws": 0,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 16,
-      "goalsAgainst": 18,
-      "goalDifference": -2,
+      "goalsAgainst": 22,
+      "goalDifference": -6,
       "points": 12
     },
     {
@@ -5236,8 +5245,8 @@
   "groupChecks": {
     "8": "2026-11-16T13:38:20.114Z",
     "9": "2026-11-23T15:58:08.704Z",
-    "10": "2026-11-29T14:15:05.010Z",
-    "11": "2026-11-29T14:15:05.010Z"
+    "10": "2026-11-30T16:54:51.431Z",
+    "11": "2026-11-30T16:54:51.431Z"
   },
   "groupChanges": {
     "8": "2026-11-02T10:24:43.753",

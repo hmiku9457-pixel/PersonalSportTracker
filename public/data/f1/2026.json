@@ -3,7 +3,7 @@
   "year": 2026,
   "complete": false,
   "calendarCheckedAt": "2026-11-26T15:14:58.551Z",
-  "updatedAt": "2026-11-29T14:14:38.997Z",
+  "updatedAt": "2026-11-30T16:54:27.957Z",
   "races": [
     {
       "round": 1,
@@ -28445,7 +28445,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-29T14:14:38.997Z"
+          "checkedAt": "2026-11-30T16:54:27.957Z"
         },
         "FP3": {
           "sessionKey": 11415,
@@ -28674,7 +28674,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-29T14:14:38.997Z"
+          "checkedAt": "2026-11-30T16:54:27.957Z"
         }
       },
       "qualifyingSessions": {
@@ -29059,10 +29059,10 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-29T14:14:38.997Z"
+          "checkedAt": "2026-11-30T16:54:27.957Z"
         }
       },
-      "raceCheckedAt": "2026-11-29T14:14:38.516Z"
+      "raceCheckedAt": "2026-11-30T16:54:26.372Z"
     },
     {
       "round": 22,
@@ -29072,7 +29072,272 @@
       "circuit": "Lusail International Circuit",
       "locality": "Lusail",
       "country": "Qatar",
-      "results": null,
+      "results": [
+        {
+          "driverId": "antonelli",
+          "name": "Andrea Kimi Antonelli",
+          "familyName": "Antonelli",
+          "shortName": "ANT",
+          "position": 1,
+          "positionText": "1",
+          "constructorId": "mercedes",
+          "constructorName": "Mercedes",
+          "points": 25,
+          "status": "Finished"
+        },
+        {
+          "driverId": "russell",
+          "name": "George Russell",
+          "familyName": "Russell",
+          "shortName": "RUS",
+          "position": 2,
+          "positionText": "2",
+          "constructorId": "mercedes",
+          "constructorName": "Mercedes",
+          "points": 18,
+          "status": "Finished"
+        },
+        {
+          "driverId": "piastri",
+          "name": "Oscar Piastri",
+          "familyName": "Piastri",
+          "shortName": "PIA",
+          "position": 3,
+          "positionText": "3",
+          "constructorId": "mclaren",
+          "constructorName": "McLaren",
+          "points": 15,
+          "status": "Finished"
+        },
+        {
+          "driverId": "max_verstappen",
+          "name": "Max Verstappen",
+          "familyName": "Verstappen",
+          "shortName": "VER",
+          "position": 4,
+          "positionText": "4",
+          "constructorId": "red_bull",
+          "constructorName": "Red Bull",
+          "points": 12,
+          "status": "Finished"
+        },
+        {
+          "driverId": "norris",
+          "name": "Lando Norris",
+          "familyName": "Norris",
+          "shortName": "NOR",
+          "position": 5,
+          "positionText": "5",
+          "constructorId": "mclaren",
+          "constructorName": "McLaren",
+          "points": 10,
+          "status": "Finished"
+        },
+        {
+          "driverId": "hamilton",
+          "name": "Lewis Hamilton",
+          "familyName": "Hamilton",
+          "shortName": "HAM",
+          "position": 6,
+          "positionText": "6",
+          "constructorId": "ferrari",
+          "constructorName": "Ferrari",
+          "points": 8,
+          "status": "Finished"
+        },
+        {
+          "driverId": "leclerc",
+          "name": "Charles Leclerc",
+          "familyName": "Leclerc",
+          "shortName": "LEC",
+          "position": 7,
+          "positionText": "7",
+          "constructorId": "ferrari",
+          "constructorName": "Ferrari",
+          "points": 6,
+          "status": "Finished"
+        },
+        {
+          "driverId": "hadjar",
+          "name": "Isack Hadjar",
+          "familyName": "Hadjar",
+          "shortName": "HAD",
+          "position": 8,
+          "positionText": "8",
+          "constructorId": "red_bull",
+          "constructorName": "Red Bull",
+          "points": 4,
+          "status": "Finished"
+        },
+        {
+          "driverId": "lawson",
+          "name": "Liam Lawson",
+          "familyName": "Lawson",
+          "shortName": "LAW",
+          "position": 9,
+          "positionText": "9",
+          "constructorId": "rb",
+          "constructorName": "RB F1 Team",
+          "points": 2,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "bortoleto",
+          "name": "Gabriel Bortoleto",
+          "familyName": "Bortoleto",
+          "shortName": "BOR",
+          "position": 10,
+          "positionText": "10",
+          "constructorId": "audi",
+          "constructorName": "Audi",
+          "points": 1,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "bearman",
+          "name": "Oliver Bearman",
+          "familyName": "Bearman",
+          "shortName": "BEA",
+          "position": 11,
+          "positionText": "11",
+          "constructorId": "haas",
+          "constructorName": "Haas F1 Team",
+          "points": 0,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "hulkenberg",
+          "name": "Nico Hülkenberg",
+          "familyName": "Hülkenberg",
+          "shortName": "HUL",
+          "position": 12,
+          "positionText": "12",
+          "constructorId": "audi",
+          "constructorName": "Audi",
+          "points": 0,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "colapinto",
+          "name": "Franco Colapinto",
+          "familyName": "Colapinto",
+          "shortName": "COL",
+          "position": 13,
+          "positionText": "13",
+          "constructorId": "alpine",
+          "constructorName": "Alpine F1 Team",
+          "points": 0,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "gasly",
+          "name": "Pierre Gasly",
+          "familyName": "Gasly",
+          "shortName": "GAS",
+          "position": 14,
+          "positionText": "14",
+          "constructorId": "alpine",
+          "constructorName": "Alpine F1 Team",
+          "points": 0,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "sainz",
+          "name": "Carlos Sainz",
+          "familyName": "Sainz",
+          "shortName": "SAI",
+          "position": 15,
+          "positionText": "15",
+          "constructorId": "williams",
+          "constructorName": "Williams",
+          "points": 0,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "rafael_camara",
+          "name": "Rafael Camara",
+          "familyName": "Camara",
+          "shortName": "CAM",
+          "position": 16,
+          "positionText": "16",
+          "constructorId": "haas",
+          "constructorName": "Haas F1 Team",
+          "points": 0,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "albon",
+          "name": "Alexander Albon",
+          "familyName": "Albon",
+          "shortName": "ALB",
+          "position": 17,
+          "positionText": "17",
+          "constructorId": "williams",
+          "constructorName": "Williams",
+          "points": 0,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "perez",
+          "name": "Sergio Pérez",
+          "familyName": "Pérez",
+          "shortName": "PER",
+          "position": 18,
+          "positionText": "18",
+          "constructorId": "cadillac",
+          "constructorName": "Cadillac F1 Team",
+          "points": 0,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "bottas",
+          "name": "Valtteri Bottas",
+          "familyName": "Bottas",
+          "shortName": "BOT",
+          "position": 19,
+          "positionText": "19",
+          "constructorId": "cadillac",
+          "constructorName": "Cadillac F1 Team",
+          "points": 0,
+          "status": "Lapped"
+        },
+        {
+          "driverId": "alonso",
+          "name": "Fernando Alonso",
+          "familyName": "Alonso",
+          "shortName": "ALO",
+          "position": 20,
+          "positionText": "R",
+          "constructorId": "aston_martin",
+          "constructorName": "Aston Martin",
+          "points": 0,
+          "status": "Retired"
+        },
+        {
+          "driverId": "stroll",
+          "name": "Lance Stroll",
+          "familyName": "Stroll",
+          "shortName": "STR",
+          "position": 21,
+          "positionText": "R",
+          "constructorId": "aston_martin",
+          "constructorName": "Aston Martin",
+          "points": 0,
+          "status": "Retired"
+        },
+        {
+          "driverId": "arvid_lindblad",
+          "name": "Arvid Lindblad",
+          "familyName": "Lindblad",
+          "shortName": "LIN",
+          "position": 22,
+          "positionText": "R",
+          "constructorId": "rb",
+          "constructorName": "RB F1 Team",
+          "points": 0,
+          "status": "Retired"
+        }
+      ],
       "sprintResults": null,
       "practiceSessions": {
         "FP1": {
@@ -29302,7 +29567,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-29T14:14:38.997Z"
+          "checkedAt": "2026-11-30T16:54:27.957Z"
         },
         "FP2": {
           "sessionKey": 11422,
@@ -29531,7 +29796,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-29T14:14:38.997Z"
+          "checkedAt": "2026-11-30T16:54:27.957Z"
         },
         "FP3": {
           "sessionKey": 11423,
@@ -29760,7 +30025,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-29T14:14:38.997Z"
+          "checkedAt": "2026-11-30T16:54:27.957Z"
         }
       },
       "qualifyingSessions": {
@@ -30145,9 +30410,10 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-29T14:14:38.997Z"
+          "checkedAt": "2026-11-30T16:54:27.957Z"
         }
-      }
+      },
+      "raceCheckedAt": "2026-11-30T16:54:26.372Z"
     },
     {
       "round": 23,
@@ -30168,8 +30434,8 @@
       "familyName": "Antonelli",
       "shortName": "ANT",
       "position": 1,
-      "points": 402,
-      "wins": 9,
+      "points": 427,
+      "wins": 10,
       "constructorIds": [
         "mercedes"
       ]
@@ -30180,22 +30446,10 @@
       "familyName": "Verstappen",
       "shortName": "VER",
       "position": 2,
-      "points": 304,
+      "points": 316,
       "wins": 4,
       "constructorIds": [
         "red_bull"
-      ]
-    },
-    {
-      "driverId": "hamilton",
-      "name": "Lewis Hamilton",
-      "familyName": "Hamilton",
-      "shortName": "HAM",
-      "position": 3,
-      "points": 267,
-      "wins": 1,
-      "constructorIds": [
-        "ferrari"
       ]
     },
     {
@@ -30203,11 +30457,23 @@
       "name": "George Russell",
       "familyName": "Russell",
       "shortName": "RUS",
-      "position": 4,
-      "points": 264,
+      "position": 3,
+      "points": 282,
       "wins": 3,
       "constructorIds": [
         "mercedes"
+      ]
+    },
+    {
+      "driverId": "hamilton",
+      "name": "Lewis Hamilton",
+      "familyName": "Hamilton",
+      "shortName": "HAM",
+      "position": 4,
+      "points": 275,
+      "wins": 1,
+      "constructorIds": [
+        "ferrari"
       ]
     },
     {
@@ -30216,7 +30482,7 @@
       "familyName": "Norris",
       "shortName": "NOR",
       "position": 5,
-      "points": 264,
+      "points": 274,
       "wins": 3,
       "constructorIds": [
         "mclaren"
@@ -30228,7 +30494,7 @@
       "familyName": "Leclerc",
       "shortName": "LEC",
       "position": 6,
-      "points": 250,
+      "points": 256,
       "wins": 1,
       "constructorIds": [
         "ferrari"
@@ -30240,7 +30506,7 @@
       "familyName": "Piastri",
       "shortName": "PIA",
       "position": 7,
-      "points": 167,
+      "points": 182,
       "wins": 0,
       "constructorIds": [
         "mclaren"
@@ -30252,7 +30518,7 @@
       "familyName": "Hadjar",
       "shortName": "HAD",
       "position": 8,
-      "points": 122,
+      "points": 126,
       "wins": 0,
       "constructorIds": [
         "red_bull"
@@ -30264,7 +30530,7 @@
       "familyName": "Lawson",
       "shortName": "LAW",
       "position": 9,
-      "points": 89,
+      "points": 91,
       "wins": 0,
       "constructorIds": [
         "rb",
@@ -30325,7 +30591,7 @@
       "familyName": "Bortoleto",
       "shortName": "BOR",
       "position": 14,
-      "points": 14,
+      "points": 15,
       "wins": 0,
       "constructorIds": [
         "audi"
@@ -30469,35 +30735,35 @@
       "constructorId": "mercedes",
       "name": "Mercedes",
       "position": 1,
-      "points": 666,
-      "wins": 12
+      "points": 709,
+      "wins": 13
     },
     {
       "constructorId": "ferrari",
       "name": "Ferrari",
       "position": 2,
-      "points": 517,
+      "points": 531,
       "wins": 2
     },
     {
       "constructorId": "red_bull",
       "name": "Red Bull",
       "position": 3,
-      "points": 440,
+      "points": 456,
       "wins": 4
     },
     {
       "constructorId": "mclaren",
       "name": "McLaren",
       "position": 4,
-      "points": 431,
+      "points": 456,
       "wins": 3
     },
     {
       "constructorId": "rb",
       "name": "RB F1 Team",
       "position": 5,
-      "points": 114,
+      "points": 116,
       "wins": 0
     },
     {
@@ -30518,7 +30784,7 @@
       "constructorId": "audi",
       "name": "Audi",
       "position": 8,
-      "points": 28,
+      "points": 29,
       "wins": 0
     },
     {

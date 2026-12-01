@@ -830,20 +830,104 @@ function renderSeason() {
       'Historical scoring rule: Until 1990, dropped results could apply. The line chart shows cumulative race points earned; championship standings use official points.'));
   }
 }
+// One preference per card type, shared across race weekends. Toggling a
+// panel never recreates its DOM, so unsaved prediction inputs remain intact.
+const GP_VISIBILITY_KEY = 'personalSportTracker.f1.gpCardVisibility.v1';
+const gpVisibility = (() => {
+  try {
+    const saved = JSON.parse(localStorage.getItem(GP_VISIBILITY_KEY) || '{}');
+    return saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};
+  } catch { return {}; }
+})();
+function rememberGpVisibility(key, visible) {
+  gpVisibility[key] = visible;
+  try { localStorage.setItem(GP_VISIBILITY_KEY, JSON.stringify(gpVisibility)); }
+  catch { /* The preference still works for the current page. */ }
+}
+function jumpToGpCard(panel) {
+  const title = panel.querySelector('h2') || panel;
+  title.tabIndex = -1;
+  title.focus({ preventScroll: true });
+  const header = document.querySelector('.f1-detail__header');
+  const offset = (header?.getBoundingClientRect().height || 0) + 12;
+  const top = window.scrollY + panel.getBoundingClientRect().top - offset;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: Math.max(0, top), behavior: reducedMotion ? 'instant' : 'smooth' });
+}
 function renderGrandPrix(race) {
   content.className = 'f1-detail-grid f1-view-grand-prix';
   const heading = elt('div', 'f1-gp-heading');
-  heading.append(elt('h2', '', race.name),
+  const headingText = elt('div', 'f1-gp-heading-text');
+  headingText.append(elt('h2', '', race.name),
     elt('p', 'f1-muted', venueName(race) + ' · ' + race.country +
       ' · ' + weekendDate(race.date) + (race.sprintDate ? ' · Sprint weekend' : '')));
+  const nav = elt('nav', 'f1-gp-card-nav');
+  nav.setAttribute('aria-label', 'Race weekend card navigation');
+  heading.append(headingText, nav);
+
   const grid = elt('div', 'f1-gp-grid');
   const sprint = Boolean(race.sprintDate);
-  grid.append(resultSession(race), qualifyingSession(race, 'Qualifying'), weekendInfo(season, race),
-    practiceSession(race, 'FP1'),
-    sprint ? qualifyingSession(race, 'Sprint-Qualifying') : practiceSession(race, 'FP2'),
-    sprint ? resultSession(race, true) : practiceSession(race, 'FP3'));
+  const items = [
+    { key: 'race', label: 'Race', panel: resultSession(race) },
+    { key: 'qualifying', label: 'Qualifying', panel: qualifyingSession(race, 'Qualifying') },
+    { key: 'weekend', label: 'Race Weekend', panel: weekendInfo(season, race) },
+    { key: 'fp1', label: 'FP1', panel: practiceSession(race, 'FP1') },
+    sprint
+      ? { key: 'sprint-qualifying', label: 'Sprint Qualifying', panel: qualifyingSession(race, 'Sprint-Qualifying') }
+      : { key: 'fp2', label: 'FP2', panel: practiceSession(race, 'FP2') },
+    sprint
+      ? { key: 'sprint', label: 'Sprint', panel: resultSession(race, true) }
+      : { key: 'fp3', label: 'FP3', panel: practiceSession(race, 'FP3') }
+  ];
+  items.forEach(item => grid.append(item.panel));
   content.append(heading, grid);
-  if (Number(season.year) >= 2026) content.append(predictionWeekend(season, race));
+  if (Number(season.year) >= 2026) {
+    const panel = predictionWeekend(season, race);
+    items.push({ key: 'predictions', label: 'P1 Predictions', panel });
+    content.append(panel);
+  }
+  const empty = elt('p', 'f1-muted f1-gp-empty', 'All cards are hidden. Use the toggles or select a card name to show it again.');
+  empty.setAttribute('role', 'status');
+  content.append(empty);
+
+  function updateGrid() {
+    const count = items.filter(item => item.panel.parentElement === grid && !item.panel.hidden).length;
+    grid.hidden = count === 0;
+    grid.style.setProperty('--gp-visible-columns', String(Math.max(1, count)));
+    empty.hidden = items.some(item => !item.panel.hidden);
+  }
+  for (const { key, label, panel } of items) {
+    panel.id = 'f1-gp-card-' + key;
+    panel.classList.add('f1-gp-navigable');
+    const control = elt('div', 'f1-gp-card-control');
+    const link = elt('a', 'f1-gp-card-link', label);
+    link.href = '#' + panel.id;
+    link.title = 'Jump to ' + label;
+    const toggle = elt('button', 'f1-gp-card-toggle');
+    toggle.type = 'button';
+    toggle.setAttribute('role', 'switch');
+    toggle.setAttribute('aria-label', 'Show ' + label);
+    toggle.setAttribute('aria-controls', panel.id);
+    toggle.append(elt('span', 'f1-gp-toggle-thumb'));
+    function setVisible(visible, persist = true) {
+      panel.hidden = !visible;
+      toggle.setAttribute('aria-checked', String(visible));
+      toggle.title = (visible ? 'Hide ' : 'Show ') + label;
+      control.classList.toggle('is-hidden', !visible);
+      if (persist) rememberGpVisibility(key, visible);
+      updateGrid();
+    }
+    toggle.addEventListener('click', () => setVisible(panel.hidden));
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      if (panel.hidden) setVisible(true);
+      jumpToGpCard(panel);
+    });
+    control.append(link, toggle);
+    nav.append(control);
+    setVisible(gpVisibility[key] !== false, false);
+  }
+  updateGrid();
 }
 
 function render() {

@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Formel-1-Weltmeisterschaft: Saisons, Punkteverlauf und Rennwochenenden.">
-  <title>Formel 1 – Details · Personal Sport Tracker</title>
+  <meta name="description" content="Formula 1 World Championship: seasons, points progression and race weekends.">
+  <title>Formula 1 – Details · Personal Sport Tracker</title>
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body class="details-page f1-detail">
@@ -12,30 +12,30 @@
     <div class="f1-header-inner">
       <div class="f1-header-top">
         <div class="f1-header-title">
-          <h1>Formel 1</h1>
+          <h1>Formula 1</h1>
           <span id="f1-season-info" class="f1-muted" aria-live="polite"></span>
         </div>
         <div class="f1-header-actions">
           <div class="f1-season-picker">
-            <label for="f1-season">Saison</label>
-            <select id="f1-season" aria-label="Formel-1-Saison auswählen"></select>
+            <label for="f1-season">Season</label>
+            <select id="f1-season" aria-label="Select Formula 1 season"></select>
           </div>
-          <nav aria-label="Seitennavigation">
-            <a class="header-button" href="./index.html">Zur Übersicht</a>
+          <nav aria-label="Page navigation">
+            <a class="header-button" href="./index.html">Back to overview</a>
           </nav>
         </div>
       </div>
-      <nav id="f1-gp-navigation" class="f1-gp-navigation" aria-label="Grand Prix der ausgewählten Saison"></nav>
+      <nav id="f1-gp-navigation" class="f1-gp-navigation" aria-label="Grands Prix of the selected season"></nav>
     </div>
   </header>
   <main>
-    <p id="f1-status" role="status">Formel-1-Daten werden geladen …</p>
+    <p id="f1-status" role="status">Loading Formula 1 data …</p>
     <div id="f1-detail-content" class="f1-detail-grid"></div>
   </main>
   <dialog id="f1-race-dialog" class="f1-dialog" aria-labelledby="f1-dialog-title">
     <div class="f1-dialog__top">
-      <h2 id="f1-dialog-title">Rennwochenende</h2>
-      <button type="button" class="f1-button" id="f1-dialog-close" aria-label="Details schließen">✕</button>
+      <h2 id="f1-dialog-title">Race weekend</h2>
+      <button type="button" class="f1-button" id="f1-dialog-close" aria-label="Close details">✕</button>
     </div>
     <div id="f1-dialog-body"></div>
   </dialog>

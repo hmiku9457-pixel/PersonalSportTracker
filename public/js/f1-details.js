@@ -818,7 +818,7 @@ function renderSeason() {
   for (const name of ['FP1', 'FP2', 'FP3', 'Qualifying'])
     extra.append(panelFunChampionship(name));
   content.append(extra);
-  if (Number(season.year) >= 2023) content.append(predictionSeason(season, race => {
+  if (Number(season.year) >= 2026) content.append(predictionSeason(season, race => {
     selectedRound = Number(race.round);
     updateAddress();
     render();
@@ -843,7 +843,7 @@ function renderGrandPrix(race) {
     sprint ? qualifyingSession(race, 'Sprint-Qualifying') : practiceSession(race, 'FP2'),
     sprint ? resultSession(race, true) : practiceSession(race, 'FP3'));
   content.append(heading, top, sessions);
-  if (Number(season.year) >= 2023) content.append(predictionWeekend(season, race));
+  if (Number(season.year) >= 2026) content.append(predictionWeekend(season, race));
 }
 
 function render() {

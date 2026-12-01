@@ -24,7 +24,7 @@ export function scoreWeekend(race, entry) {
         if(verdict===true || verdict===false) points=verdict ? (entry.weights?.[p]?.[key]===2 ? 2 : 1):0;
       } else if(type==='pwat') {
         const distance=distances[i], other=distances[1-i];
-        if(distance!==null && other!==null) {
+        if(distance===0 || (distance!==null && other!==null)) {
           points=distance===0 ? 2 : distance<other ? 1 : distance>other ? 0 : null;
           detail='P'+pos(race.results,pick)+' · Abstand '+distance+(distance===other && distance>0?' · Gleichstand offen':'');
         }
@@ -76,7 +76,7 @@ export function predictionWeekend(season,race) {
   card.append(note);
   const target=select([['','–'],...Array.from({length:19},(_,i)=>[String(i+4),'P'+(i+4)])],draft.target,'P-WAT Zielplatzierung');
   const targetLabel=el('label','P-WAT Zielplatzierung: ');targetLabel.append(target);card.append(targetLabel);
-  const [t,body]=table(['Kategorie','Matt · Tipp','Pkt.','Tommy · Tipp','Pkt.']);t.style.minWidth='690px';
+  const [t,body]=table(['Kategorie','Matt · Tipp','Pkt.','Tommy · Tipp','Pkt.']);t.style.minWidth='690px';t.classList.add('p1-prediction-form');
   const fields=scoreWeekend(race,draft).fields;
   const drivers=driverOptions(season,race);
   const pointCells={Matt:{},Tommy:{}};
@@ -122,9 +122,9 @@ export function predictionSeason(season,onOpenRace) {
   const totals=Object.fromEntries(PEOPLE.map(p=>[p,{points:0,pending:0,rounds:0}]));
   const [t,body]=table(['Rennen','Matt','Tommy','Status']); 
   for(const r of rounds){const entry=savedEntry(data,season,r);const scored=scoreWeekend(r,entry).out;const tr=body.insertRow();cell(tr,action('R'+r.round+' · '+r.name,()=>onOpenRace(r)));for(const p of PEOPLE){const x=scored[p];totals[p].points+=x.total;totals[p].pending+=x.pending;totals[p].rounds+=x.entered?1:0;cell(tr,x.entered?fmt(x.total):'–');}const pending=PEOPLE.reduce((a,p)=>a+scored[p].pending,0);cell(tr,!entry.savedAt?'Nicht erfasst':pending?pending+' offen':'Gespeichert');}
-  const [st,sb]=table(['#','Teilnehmer','Punkte','Rennen erfasst','Offene Tipps']);
+  const [st,sb]=table(['#','Teilnehmer','Punkte','Rückstand','Rennen erfasst','Offene Tipps']);
   const ranked=[...PEOPLE].sort((a,b)=>totals[b].points-totals[a].points);
-  ranked.forEach((p,i)=>{const tr=sb.insertRow();cell(tr,i===1&&totals[p].points===totals[ranked[0]].points?'1=':String(i+1));cell(tr,p);cell(tr,fmt(totals[p].points));cell(tr,String(totals[p].rounds));cell(tr,String(totals[p].pending));});
+  ranked.forEach((p,i)=>{const tr=sb.insertRow();cell(tr,i===1&&totals[p].points===totals[ranked[0]].points?'1=':String(i+1));cell(tr,p);cell(tr,fmt(totals[p].points));cell(tr,totals[p].points===totals[ranked[0]].points?'–':'−'+fmt(totals[ranked[0]].points-totals[p].points));cell(tr,String(totals[p].rounds));cell(tr,String(totals[p].pending));});
   card.append(el('p','Manuelle Tipps je Grand Prix · automatische Platzierungswertung · nur gespeicherte Tipps zählen.','f1-muted'),wrapTable(st),el('h3','Punkte je Rennwochenende'),wrapTable(t));
   const tools=el('div');tools.style.display='flex';tools.style.flexWrap='wrap';tools.style.gap='8px';tools.style.marginTop='12px';
   const message=el('p','Speicherung nur in diesem Browser; für Gerätewechsel JSON exportieren/importieren.','f1-muted');message.setAttribute('role','status');

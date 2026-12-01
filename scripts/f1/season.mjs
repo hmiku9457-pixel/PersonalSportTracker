@@ -25,6 +25,12 @@ function normalizeResult(item) {
   };
 }
 
+function scheduledTime(item) {
+  return item?.date && item?.time ? item.date + 'T' + item.time : null;
+}
+function coordinate(value) {
+  return value == null || value === '' || !Number.isFinite(Number(value)) ? null : Number(value);
+}
 function normalizeRace(item) {
   return {
     round: number(item.round),
@@ -36,6 +42,19 @@ function normalizeRace(item) {
     circuit: item.Circuit?.circuitName ?? '',
     locality: item.Circuit?.Location?.locality ?? '',
     country: item.Circuit?.Location?.country ?? '',
+    circuitId: item.Circuit?.circuitId ?? null,
+    latitude: coordinate(item.Circuit?.Location?.lat),
+    longitude: coordinate(item.Circuit?.Location?.long),
+    raceStartKnown: Boolean(item.time),
+    sessionSchedule: {
+      FP1: scheduledTime(item.FirstPractice),
+      FP2: scheduledTime(item.SecondPractice),
+      FP3: scheduledTime(item.ThirdPractice),
+      'Sprint Qualifying': scheduledTime(item.SprintQualifying ?? item.SprintShootout),
+      Sprint: scheduledTime(item.Sprint),
+      Qualifying: scheduledTime(item.Qualifying),
+      Race: scheduledTime(item)
+    },
     results: null,
     sprintResults: null
   };
@@ -154,7 +173,7 @@ export async function updateCurrentSeason(saved, year, now = Date.now()) {
   let changed = false;
   let queried = false;
 
-  if (!season.calendarCheckedAt || now - Date.parse(season.calendarCheckedAt) >= day(7)) {
+  if (!season.calendarCheckedAt || now - Date.parse(season.calendarCheckedAt) >= day(7) || season.races.some(r => !r.results?.length && Date.parse(r.date) > now && !r.sessionSchedule)) {
     const payload = await fetchJson(BASE + year + '/races/?limit=100');
     const revised = (payload?.MRData?.RaceTable?.Races ?? []).map(normalizeRace);
     if (revised.length) {

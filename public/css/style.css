@@ -1757,17 +1757,14 @@ tbody tr[class*="zone-"] td:first-child {
 .f1-session-table.f1-session-full-names th:nth-child(n+4),
 .f1-session-table.f1-session-full-names td:nth-child(n+4) { width: 1%; }
 
-/* Team tint spans the complete Driver column cell, including its padding.
-   Use the same base for every driver so teammates have an identical fill. */
-.f1-session-table tbody td.f1-session-driver-tint {
-  display: table-cell;
+/* Apply team tint to all cells, including position, team, times and points. */
+.f1-session-table tbody tr.f1-session-team-tint > td {
   background-color: color-mix(in srgb, var(--session-team-color) 25%, var(--card));
-  background-clip: border-box;
-  box-shadow: inset 3px 0 var(--session-team-color);
   color: #f3f4f6;
-  padding-left: 10px;
-  font-weight: 500;
 }
-.f1-session-table tbody tr:hover td.f1-session-driver-tint {
+.f1-session-table tbody tr.f1-session-team-tint > td:first-child {
+  box-shadow: inset 3px 0 var(--session-team-color);
+}
+.f1-session-table tbody tr.f1-session-team-tint:hover > td {
   background-color: color-mix(in srgb, var(--session-team-color) 36%, var(--card-alt));
 }

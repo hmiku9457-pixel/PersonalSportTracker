@@ -70,11 +70,11 @@ function f1PodiumClass(position) {
 }
 
 function formatDateTime(value) {
-  if (!value) return 'Termin offen';
+  if (!value) return 'Date TBC';
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return value;
 
-  return date.toLocaleString('de-DE', {
+  return date.toLocaleString('en-GB', {
     day: '2-digit',
     month: '2-digit',
     year: 'numeric',
@@ -84,11 +84,11 @@ function formatDateTime(value) {
 }
 
 function formatDate(value) {
-  if (!value) return 'Termin offen';
+  if (!value) return 'Date TBC';
   const date = new Date(value);
   if (Number.isNaN(date.getTime())) return value;
 
-  return date.toLocaleDateString('de-DE', {
+  return date.toLocaleDateString('en-GB', {
     weekday: 'short',
     day: '2-digit',
     month: '2-digit',
@@ -103,7 +103,7 @@ function placeholder(text) {
   return p;
 }
 
-function createMatchday(matchday, { showResult = false, emptyText = 'Kein Spieltag vorhanden.' } = {}) {
+function createMatchday(matchday, { showResult = false, emptyText = 'No matchday available.' } = {}) {
   if (!matchday?.matches?.length) {
     return placeholder(emptyText);
   }
@@ -113,7 +113,7 @@ function createMatchday(matchday, { showResult = false, emptyText = 'Kein Spielt
 
   const name = document.createElement('p');
   name.className = 'matchday-name';
-  name.textContent = matchday.groupName ?? `${matchday.groupOrderId}. Spieltag`;
+  name.textContent = matchday.groupOrderId != null ? `Matchday ${matchday.groupOrderId}` : String(matchday.groupName ?? '').replace(/(\d+)\.\s*Spieltag/i, 'Matchday $1').replace(/Spieltag\s*(\d+)/i, 'Matchday $1');
   wrapper.append(name);
 
   for (const match of matchday.matches) {
@@ -199,7 +199,7 @@ function footballContent(data) {
   layout.className = 'competition-layout competition-layout--football';
 
   const standings = createTable(
-    ['#', 'Team', 'Sp.', 'Pkt.', 'TD', 'Tore'],
+    ['#', 'Team', 'Pld', 'Pts', 'GD', 'Goals'],
     data.standings.map(team => ({
       cells: [
         team.position,
@@ -215,28 +215,28 @@ function footballContent(data) {
   );
 
   layout.append(
-    createPanel('Tabelle', standings, 'competition-panel--standings'),
+    createPanel('Standings', standings, 'competition-panel--standings'),
     createPanel(
-      'Letzter Spieltag',
+      'Previous matchday',
       createMatchday(data.lastMatchday, {
         showResult: true,
-        emptyText: 'Noch kein abgeschlossener Spieltag.'
+        emptyText: 'No completed matchday yet.'
       }),
       'competition-panel--matchday'
     ),
     createPanel(
-      'Aktueller Spieltag',
+      'Current matchday',
       createMatchday(data.currentMatchday, {
         showResult: false,
-        emptyText: 'Aktuell ist kein Spieltag angesetzt.'
+        emptyText: 'No matchday currently scheduled.'
       }),
       'competition-panel--matchday'
     ),
     createPanel(
-      'Nächster Spieltag',
+      'Next matchday',
       createMatchday(data.nextMatchday, {
         showResult: false,
-        emptyText: 'Kein weiterer Spieltag vorhanden.'
+        emptyText: 'No further matchdays scheduled.'
       }),
       'competition-panel--matchday'
     )
@@ -247,7 +247,7 @@ function footballContent(data) {
 
 function f1DriversStandings(data) {
   return createTable(
-    ['#', 'Fahrer', 'Pkt.'],
+    ['#', 'Driver', 'Pts'],
     data.drivers.map(driver => ({
       cells: [driver.position, driver.name, driver.points],
       className: f1PodiumClass(driver.position)
@@ -257,7 +257,7 @@ function f1DriversStandings(data) {
 
 function f1ConstructorsStandings(data) {
   return createTable(
-    ['#', 'Team', 'Pkt.'],
+    ['#', 'Team', 'Pts'],
     data.constructors.map(team => {
       const teamLabel = document.createElement('span');
       teamLabel.className = 'constructor-team';
@@ -283,7 +283,7 @@ function f1ConstructorsStandings(data) {
 }
 
 function f1LastRace(data) {
-  if (!data.lastRace) return placeholder('Noch kein Rennergebnis vorhanden.');
+  if (!data.lastRace) return placeholder('No race result available yet.');
 
   const wrapper = document.createElement('div');
   wrapper.className = 'race-summary';
@@ -294,7 +294,7 @@ function f1LastRace(data) {
   wrapper.append(meta);
 
   wrapper.append(createTable(
-    ['#', 'Fahrer', 'Team'],
+    ['#', 'Driver', 'Team'],
     data.lastRace.results.map(result => ({
       cells: [result.position, result.driverName, result.constructorName],
       className: f1PodiumClass(result.position)
@@ -306,7 +306,7 @@ function f1LastRace(data) {
 }
 
 function f1NextRace(data) {
-  if (!data.nextRace) return placeholder('Kein weiteres Rennen in dieser Saison.');
+  if (!data.nextRace) return placeholder('No further races this season.');
 
   const wrapper = document.createElement('div');
   wrapper.className = 'next-event';
@@ -333,7 +333,7 @@ function f1NextRace(data) {
     sprint.className = 'event-badge';
     sprint.textContent = data.nextRace.sprintDate
       ? `Sprint · ${formatDateTime(data.nextRace.sprintDate)}`
-      : 'Sprint-Wochenende';
+      : 'Sprint weekend';
     wrapper.append(sprint);
   }
 
@@ -345,10 +345,10 @@ function f1Content(data) {
   layout.className = 'competition-layout competition-layout--f1';
 
   layout.append(
-    createPanel('Fahrer-WM', f1DriversStandings(data), 'competition-panel--f1-drivers'),
-    createPanel('Letztes Rennen', f1LastRace(data), 'competition-panel--f1-last-race'),
-    createPanel('Nächstes Rennen', f1NextRace(data), 'competition-panel--f1-next-race'),
-    createPanel('Konstrukteurs-WM', f1ConstructorsStandings(data), 'competition-panel--f1-constructors')
+    createPanel("Drivers' Championship", f1DriversStandings(data), 'competition-panel--f1-drivers'),
+    createPanel('Previous race', f1LastRace(data), 'competition-panel--f1-last-race'),
+    createPanel('Next race', f1NextRace(data), 'competition-panel--f1-next-race'),
+    createPanel("Constructors' Championship", f1ConstructorsStandings(data), 'competition-panel--f1-constructors')
   );
 
   return layout;
@@ -360,14 +360,14 @@ export function createCompetitionCard(meta, data) {
 
   const header = document.createElement('header');
   const title = document.createElement('h2');
-  title.textContent = meta.name;
+  title.textContent = meta.id === 'f1' ? 'Formula 1' : meta.name;
 
   const source = document.createElement('p');
   source.className = 'card-meta';
   const updated = data.competition?.lastUpdated
-    ? new Date(data.competition.lastUpdated).toLocaleString('de-DE')
-    : 'unbekannt';
-  source.textContent = `Stand: ${updated}`;
+    ? new Date(data.competition.lastUpdated).toLocaleString('en-GB')
+    : 'unknown';
+  source.textContent = `Updated: ${updated}`;
 
   header.append(title, source);
   if (meta.id === 'f1' || ['bundesliga', 'bundesliga2', 'liga3', 'champions-league'].includes(meta.id)) {
@@ -376,7 +376,7 @@ export function createCompetitionCard(meta, data) {
     detailsLink.href = meta.id === 'f1'
       ? './details.html'
       : './football-details.html?league=' + encodeURIComponent(meta.id);
-    detailsLink.textContent = meta.id === 'f1' ? 'F1-Details' : 'Liga-Details';
+    detailsLink.textContent = meta.id === 'f1' ? 'F1 details' : 'League details';
     header.append(detailsLink);
   }
   article.append(header);

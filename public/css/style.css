@@ -1728,3 +1728,31 @@ tbody tr[class*="zone-"] td:first-child {
   .f1-season-extra { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .f1-season-card-nav .f1-gp-card-link { min-height: 40px; }
 }
+
+/* Race and qualifying classifications: full names, natural column widths.
+   Narrow cards scroll horizontally instead of truncating driver or team names. */
+.f1-session-table.f1-session-full-names {
+  width: 100%;
+  table-layout: auto;
+}
+.f1-session-table.f1-session-full-names th,
+.f1-session-table.f1-session-full-names td {
+  width: auto;
+  min-width: 0;
+  white-space: nowrap;
+  overflow-wrap: normal;
+}
+.f1-session-table.f1-session-full-names th:first-child,
+.f1-session-table.f1-session-full-names td:first-child { width: 28px; }
+.f1-session-table.f1-session-full-names .f1-session-name,
+.f1-session-table.f1-session-full-names .f1-session-team {
+  max-width: none;
+  overflow: visible;
+  text-overflow: clip;
+}
+.f1-session-table.f1-session-full-names th:nth-child(2),
+.f1-session-table.f1-session-full-names td:nth-child(2) { text-align: left; }
+.f1-session-table.f1-session-full-names th:nth-child(3),
+.f1-session-table.f1-session-full-names td:nth-child(3) { text-align: right; }
+.f1-session-table.f1-session-full-names th:nth-child(n+4),
+.f1-session-table.f1-session-full-names td:nth-child(n+4) { width: 1%; }

@@ -54,18 +54,18 @@ function store(data) {localStorage.setItem(KEY,JSON.stringify(data));}
 function seasonData(data,season) {return data[String(season.year)]||{};}
 function action(label,fn) {const b=el('button',label,'f1-button');b.type='button';b.addEventListener('click',fn);return b;}
 function select(options,value,label) {const s=el('select');s.setAttribute('aria-label',label);for(const [v,t] of options){const o=el('option',t);o.value=v;s.append(o);}if(value && !options.some(([v])=>String(v)===String(value))){const o=el('option',String(value)+' (gespeichert)');o.value=value;s.append(o);}s.value=value??'';return s;}
-function wrapTable(table) {const w=el('div',undefined,'f1-standings-viewport');w.style.overflowX='auto';w.append(table);return w;}
-function table(headers) {const t=el('table',undefined,'f1-standings-table');const head=t.createTHead().insertRow();headers.forEach(h=>head.append(el('th',h)));return [t,t.createTBody()];}
+function wrapTable(table,extra='') {const w=el('div',undefined,'p1-table-viewport '+extra);w.tabIndex=0;w.setAttribute('role','region');w.setAttribute('aria-label',table.getAttribute('aria-label')||'Prediction-Tabelle');w.append(table);return w;}
+function table(headers,kind,label) {const t=el('table',undefined,'p1-table '+kind);t.setAttribute('aria-label',label);const cols=el('colgroup');headers.forEach(()=>cols.append(el('col')));t.append(cols);const head=t.createTHead().insertRow();headers.forEach(h=>{const th=el('th',h);th.scope='col';head.append(th);});return [t,t.createTBody()];}
 function cell(tr,value) {const td=tr.insertCell();if(value instanceof Node)td.append(value);else td.textContent=value;return td;}
 function savedEntry(data,season,race) {return seasonData(data,season)[String(race.round)]||{};}
 function fmt(n) {return n.toLocaleString('de-DE',{maximumFractionDigits:2});}
 function errorCard(card,e) {card.append(el('p',e.message,'f1-muted'));return card;}
 function input(text,label) {const n=el('input');n.type='text';n.value=text||'';n.setAttribute('aria-label',label);n.style.width='100%';return n;}
 function driverOptions(season,race) {const map=new Map();for(const d of [...(season.drivers||[]),...(race.results||[]),...(race.sprintResults||[]),...Object.values(race.qualifyingSessions||{}).flatMap(s=>s.results||[])])if(d.driverId)map.set(d.driverId,d.name||d.driverId);return [['','– auswählen –'],...Array.from(map).sort((a,b)=>a[1].localeCompare(b[1]))];}
-function showScore(td,c) {td.textContent=c.status==='empty'?'–':c.status==='pending'?'Offen':fmt(c.points);td.title=c.detail||'';td.style.textAlign='center';td.style.color=c.status==='correct'?'#65d68a':c.status==='wrong'?'#ef7777':'';}
+function showScore(td,c) {td.dataset.status=c.status;td.classList.add('p1-score');td.textContent=c.status==='empty'?'–':c.status==='pending'?'Offen':fmt(c.points);td.title=c.detail||'';td.style.textAlign='center';td.style.color=c.status==='correct'?'#65d68a':c.status==='wrong'?'#ef7777':'';}
 function setupStyle(card) {card.style.minWidth='0';card.style.gridColumn='1 / -1';}
 export function predictionWeekend(season,race) {
-  const card=makeCard('P1 Prediction Championship · '+race.name);setupStyle(card);
+  const card=makeCard('P1 Prediction Championship · '+race.name);setupStyle(card);card.classList.add('p1-weekend-card');
   let data,entry;
   try {data=read();entry=savedEntry(data,season,race);}catch(e){return errorCard(card,e);}
   // Use a copy so incomplete edits never change the persisted entry.
@@ -73,10 +73,10 @@ export function predictionWeekend(season,race) {
   draft.picks ||= {};draft.verdicts ||= {};draft.weights ||= {};draft.overrides ||= {};
   for(const p of PEOPLE){draft.picks[p]||={};draft.verdicts[p]||={};draft.weights[p]||={};draft.overrides[p]||={};}
   const note=el('p','Matt und Tommy · Tipps manuell erfassen und speichern. Platzierungen werden aus importierten Ergebnissen berechnet.','f1-muted');
-  card.append(note);
+  note.classList.add('p1-intro');card.append(note);
   const target=select([['','–'],...Array.from({length:19},(_,i)=>[String(i+4),'P'+(i+4)])],draft.target,'P-WAT Zielplatzierung');
-  const targetLabel=el('label','P-WAT Zielplatzierung: ');targetLabel.append(target);card.append(targetLabel);
-  const [t,body]=table(['Kategorie','Matt · Tipp','Pkt.','Tommy · Tipp','Pkt.']);t.style.minWidth='690px';t.classList.add('p1-prediction-form');
+  const targetLabel=el('label','P-WAT Zielplatzierung: ','p1-target');targetLabel.append(target);card.append(targetLabel);
+  const [t,body]=table(['Kategorie','Matt · Tipp','Pkt.','Tommy · Tipp','Pkt.'],'p1-prediction-form','Vorhersagen von Matt und Tommy');
   const fields=scoreWeekend(race,draft).fields;
   const drivers=driverOptions(season,race);
   const pointCells={Matt:{},Tommy:{}};
@@ -85,25 +85,28 @@ export function predictionWeekend(season,race) {
   for(const [key,label,type] of fields) {
     const tr=body.insertRow();cell(tr,label);
     for(const p of PEOPLE) {
-      const box=el('div');box.style.display='grid';box.style.gap='5px';
+      const box=el('div',undefined,'p1-pick');
       let control;
       if(type==='manual'){
         control=input(draft.picks[p][key],p+' '+label);
+        if(key==='crazy'||key==='patreon'){control=el('textarea');control.rows=2;control.value=draft.picks[p][key]||'';control.setAttribute('aria-label',p+' '+label);}
+        control.placeholder='Vorhersage eingeben …';
         if(key==='surprise'||key==='flop'){
           const list=el('datalist');list.id='p1-'+p+'-'+key;for(const [,name] of drivers.slice(1)){const o=el('option');o.value=name;list.append(o);}for(const team of season.constructors||[]){const o=el('option');o.value=team.name;list.append(o);}control.setAttribute('list',list.id);box.append(list);
         }
         box.append(control);
+        const manualControls=el('div',undefined,'p1-manual-controls');
         const verdict=select([['','Offen'],['true','Richtig'],['false','Falsch']],draft.verdicts[p][key]===true?'true':draft.verdicts[p][key]===false?'false':'',p+' '+label+' Entscheidung');
-        verdict.addEventListener('change',()=>{draft.verdicts[p][key]=verdict.value===''?null:verdict.value==='true';refresh();});box.append(verdict);
+        verdict.addEventListener('change',()=>{draft.verdicts[p][key]=verdict.value===''?null:verdict.value==='true';refresh();});manualControls.append(verdict);
         const weight=select([['1','1 Punkt bei richtig'],['2','2 Punkte bei richtig']],String(draft.weights[p][key]||1),p+' '+label+' Punktwert');
-        weight.addEventListener('change',()=>{draft.weights[p][key]=Number(weight.value);refresh();});box.append(weight);
+        weight.addEventListener('change',()=>{draft.weights[p][key]=Number(weight.value);refresh();});manualControls.append(weight);box.append(manualControls);
       }else{control=select(drivers,draft.picks[p][key],p+' '+label);box.append(control);}
       control.style.maxWidth='100%';control.addEventListener(type==='manual'?'input':'change',()=>{draft.picks[p][key]=control.value.trim();refresh();});
-      const extra=el('details');extra.append(el('summary','Punkte korrigieren'));const override=el('input');override.type='number';override.min='0';override.step='any';override.placeholder='Automatisch';override.value=draft.overrides[p][key]??'';override.setAttribute('aria-label',p+' '+label+' Punkte korrigieren');override.style.width='100%';override.addEventListener('input',()=>{if(override.value==='')delete draft.overrides[p][key];else if(override.validity.valid)draft.overrides[p][key]=Number(override.value);refresh();});extra.append(override);box.append(extra);
+      const extra=el('details',undefined,'p1-correction');extra.append(el('summary','Punkte korrigieren'));const override=el('input');override.type='number';override.min='0';override.step='any';override.placeholder='Automatisch';override.value=draft.overrides[p][key]??'';override.setAttribute('aria-label',p+' '+label+' Punkte korrigieren');override.style.width='100%';override.addEventListener('input',()=>{if(override.value==='')delete draft.overrides[p][key];else if(override.validity.valid)draft.overrides[p][key]=Number(override.value);refresh();});extra.append(override);box.append(extra);
       cell(tr,box);pointCells[p][key]=cell(tr,'–');
     }
   }
-  const total=body.insertRow();cell(total,'Gesamt');for(const p of PEOPLE){cell(total,p);totals[p]=cell(total,'0');}
+  const total=body.insertRow();total.classList.add('p1-total-row');cell(total,'Gesamt');for(const p of PEOPLE){cell(total,p);totals[p]=cell(total,'0');}
   card.append(wrapTable(t));
   target.addEventListener('change',()=>{draft.target=target.value;refresh();});
   const message=el('p',entry.savedAt?'Gespeichert: '+new Date(entry.savedAt).toLocaleString('de-DE'):'Noch nicht gespeichert.','f1-muted');message.setAttribute('role','status');
@@ -112,21 +115,21 @@ export function predictionWeekend(season,race) {
     if(PEOPLE.some(p=>draft.picks[p].pwat)&&!draft.target){message.textContent='Bitte zuerst die P-WAT Zielplatzierung auswählen.';return;}
     try {const latest=read();latest[String(season.year)]||={};draft.savedAt=new Date().toISOString();latest[String(season.year)][String(race.round)]=draft;store(latest);message.textContent='Gespeichert: '+new Date(draft.savedAt).toLocaleString('de-DE');}catch(e){message.textContent='Speichern fehlgeschlagen: '+e.message;}
   });
-  card.append(save,message,el('p','P-WAT: 2 Punkte bei exaktem Treffer, 1 für den näheren Tipp. Gleichstand ohne exakten Treffer bleibt bis zur manuellen Korrektur offen. Keine Demo-Daten.','f1-card-note'));
+  save.classList.add('p1-save-button');const actions=el('div',undefined,'p1-actions');actions.append(save,message);card.append(actions,el('p','P-WAT: 2 Punkte bei exaktem Treffer, 1 für den näheren Tipp. Gleichstand ohne exakten Treffer bleibt bis zur manuellen Korrektur offen. Keine Demo-Daten.','f1-card-note'));
   refresh();return card;
 }
 export function predictionSeason(season,onOpenRace) {
-  const card=makeCard('P1 Prediction Championship');setupStyle(card);let data;
+  const card=makeCard('P1 Prediction Championship');setupStyle(card);card.classList.add('p1-season-card');let data;
   try{data=read();}catch(e){return errorCard(card,e);}
   const rounds=season.races||[];
   const totals=Object.fromEntries(PEOPLE.map(p=>[p,{points:0,pending:0,rounds:0}]));
-  const [t,body]=table(['Rennen','Matt','Tommy','Status']); 
-  for(const r of rounds){const entry=savedEntry(data,season,r);const scored=scoreWeekend(r,entry).out;const tr=body.insertRow();cell(tr,action('R'+r.round+' · '+r.name,()=>onOpenRace(r)));for(const p of PEOPLE){const x=scored[p];totals[p].points+=x.total;totals[p].pending+=x.pending;totals[p].rounds+=x.entered?1:0;cell(tr,x.entered?fmt(x.total):'–');}const pending=PEOPLE.reduce((a,p)=>a+scored[p].pending,0);cell(tr,!entry.savedAt?'Nicht erfasst':pending?pending+' offen':'Gespeichert');}
-  const [st,sb]=table(['#','Teilnehmer','Punkte','Rückstand','Rennen erfasst','Offene Tipps']);
+  const [t,body]=table(['Rennen','Matt','Tommy','Status'],'p1-weekends-table','Punkte je Rennwochenende'); 
+  for(const r of rounds){const entry=savedEntry(data,season,r);const scored=scoreWeekend(r,entry).out;const tr=body.insertRow();const raceLink=action('R'+r.round+' · '+r.name,()=>onOpenRace(r));raceLink.classList.add('p1-race-link');cell(tr,raceLink);for(const p of PEOPLE){const x=scored[p];totals[p].points+=x.total;totals[p].pending+=x.pending;totals[p].rounds+=x.entered?1:0;cell(tr,x.entered?fmt(x.total):'–');}const pending=PEOPLE.reduce((a,p)=>a+scored[p].pending,0);cell(tr,!entry.savedAt?'Nicht erfasst':pending?pending+' offen':'Gespeichert');}
+  const [st,sb]=table(['#','Teilnehmer','Punkte','Rückstand','Rennen erfasst','Offene Tipps'],'p1-championship-table','Prediction Championship Gesamtwertung');
   const ranked=[...PEOPLE].sort((a,b)=>totals[b].points-totals[a].points);
   ranked.forEach((p,i)=>{const tr=sb.insertRow();cell(tr,i===1&&totals[p].points===totals[ranked[0]].points?'1=':String(i+1));cell(tr,p);cell(tr,fmt(totals[p].points));cell(tr,totals[p].points===totals[ranked[0]].points?'–':'−'+fmt(totals[ranked[0]].points-totals[p].points));cell(tr,String(totals[p].rounds));cell(tr,String(totals[p].pending));});
-  card.append(el('p','Manuelle Tipps je Grand Prix · automatische Platzierungswertung · nur gespeicherte Tipps zählen.','f1-muted'),wrapTable(st),el('h3','Punkte je Rennwochenende'),wrapTable(t));
-  const tools=el('div');tools.style.display='flex';tools.style.flexWrap='wrap';tools.style.gap='8px';tools.style.marginTop='12px';
+  const layout=el('div',undefined,'p1-season-layout');const standings=el('div');standings.append(el('h3','Gesamtwertung'),wrapTable(st));const weekends=el('div');weekends.append(el('h3','Punkte je Rennwochenende'),wrapTable(t,'p1-weekends-viewport'));layout.append(standings,weekends);card.append(el('p','Manuelle Tipps je Grand Prix · automatische Platzierungswertung · nur gespeicherte Tipps zählen.','f1-muted p1-intro'),layout);
+  const tools=el('div',undefined,'p1-actions');
   const message=el('p','Speicherung nur in diesem Browser; für Gerätewechsel JSON exportieren/importieren.','f1-muted');message.setAttribute('role','status');
   const file=el('input');file.type='file';file.accept='.json,application/json';file.hidden=true;
   tools.append(action('JSON exportieren',()=>{try{const blob=new Blob([JSON.stringify(read(),null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=el('a');a.href=url;a.download='p1-predictions.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){message.textContent=e.message;}}),action('JSON importieren',()=>file.click()),file);

@@ -1589,3 +1589,94 @@ tbody tr[class*="zone-"] td:first-child {
 @media (max-width: 420px) {
   .f1-weather-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+
+/* Grand Prix quick navigation: independent jump link and visibility switch. */
+.f1-gp-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  min-width: 0;
+  gap: 12px 24px;
+}
+.f1-gp-heading-text { flex: 0 1 auto; min-width: 0; }
+.f1-gp-card-nav {
+  display: flex;
+  flex: 1 1 480px;
+  min-width: 0;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.f1-gp-card-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--card);
+  min-height: 34px;
+}
+.f1-gp-card-link {
+  color: #e7edf5;
+  font-size: .76rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.f1-gp-card-link:hover { color: #9acbff; text-decoration: underline; }
+.f1-gp-card-control.is-hidden .f1-gp-card-link { color: var(--muted); }
+.f1-gp-card-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 18px;
+  padding: 2px;
+  border: 1px solid #596375;
+  border-radius: 99px;
+  background: #39414e;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+}
+.f1-gp-card-toggle[aria-checked="true"] { background: #3076b6; border-color: #69a6dc; }
+.f1-gp-toggle-thumb {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #e9edf4;
+  transform: translateX(0);
+  transition: transform .15s;
+}
+.f1-gp-card-toggle[aria-checked="true"] .f1-gp-toggle-thumb { transform: translateX(12px); }
+.f1-gp-card-toggle:focus-visible, .f1-gp-card-link:focus-visible {
+  outline: 2px solid #9acbff;
+  outline-offset: 3px;
+}
+.f1-gp-navigable h2:focus { outline: none; }
+.f1-view-grand-prix .f1-gp-navigable[hidden],
+.f1-view-grand-prix .f1-gp-grid[hidden],
+.f1-view-grand-prix .f1-gp-empty[hidden] { display: none !important; }
+.f1-gp-empty { padding: 12px 2px; }
+.f1-gp-grid {
+  grid-template-columns: repeat(min(3, var(--gp-visible-columns, 3)), minmax(0, 1fr));
+}
+@media (max-width: 850px) {
+  .f1-gp-grid { grid-template-columns: repeat(min(2, var(--gp-visible-columns, 2)), minmax(0, 1fr)); }
+  .f1-gp-card-nav { justify-content: flex-start; flex-basis: 100%; }
+}
+@media (max-width: 620px) {
+  .f1-gp-grid { grid-template-columns: minmax(0, 1fr); }
+  .f1-gp-card-control { min-height: 40px; padding: 6px 9px; }
+  .f1-gp-card-toggle { min-height: 22px; height: 22px; width: 34px; flex-basis: 34px; }
+  .f1-gp-card-toggle[aria-checked="true"] .f1-gp-toggle-thumb { transform: translateX(16px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .f1-gp-card-toggle, .f1-gp-toggle-thumb { transition: none; }
+}

@@ -55,12 +55,12 @@ function card(title, className = '') {
   return section;
 }
 function number(value) {
-  return new Intl.NumberFormat('de-DE', { maximumFractionDigits: 1 }).format(Number(value || 0));
+  return new Intl.NumberFormat('en-GB', { maximumFractionDigits: 1 }).format(Number(value || 0));
 }
 function pointStatus(item) {
-  if (!item) return 'Keine Teilnahme';
+  if (!item) return 'Did not participate';
   return (item.positionText ? 'P' + item.positionText : '–') +
-    ' · ' + number(item.points) + ' Punkte' +
+    ' · ' + number(item.points) + ' points' +
     (item.status ? ' · ' + item.status : '');
 }
 function selectDriver(id) {
@@ -72,7 +72,7 @@ function addFocus(row, id) {
   row.classList.add('f1-selectable');
   row.tabIndex = 0;
   row.setAttribute('role', 'button');
-  row.setAttribute('aria-label', 'Fahrer ' + id + ' hervorheben');
+  row.setAttribute('aria-label', 'Highlight driver ' + id);
   row.addEventListener('click', () => selectDriver(id));
   row.addEventListener('keydown', event => {
     if (event.key === 'Enter' || event.key === ' ') {
@@ -136,7 +136,7 @@ function teamName(id) {
 function teamBadge(id, secondary = false) {
   const name = teamName(id);
   const badge = elt('span', 'f1-team-badge' + (secondary ? ' f1-team-badge--previous' : ''));
-  badge.title = name + (secondary ? ' · früheres Saisonteam' : ' · zuletzt gefahrenes Team');
+  badge.title = name + (secondary ? ' · former team this season' : ' · most recent team');
   badge.setAttribute('role', 'img');
   badge.setAttribute('aria-label', badge.title);
   const fallback = () => {
@@ -215,17 +215,17 @@ function formatGap(value) {
 function panelStandings(type) {
   const isTeam = type === 'constructors';
   const items = isTeam ? (season.constructors ?? []) : rows;
-  const panel = card(isTeam ? 'Konstrukteurs-WM' : 'Fahrer-WM');
+  const panel = card(isTeam ? 'Constructors’ Championship' : 'Drivers’ Championship');
   if (isTeam && !items.length) {
-    panel.append(elt('p', 'f1-muted', 'In dieser Saison gab es noch keine Konstrukteursweltmeisterschaft.'));
+    panel.append(elt('p', 'f1-muted', 'There was no Constructors’ Championship in this season.'));
     return panel;
   }
-  const [result, body] = table(['#', '', isTeam ? 'Team' : 'Fahrer', 'Pkt.',
-    'Δ 1.', 'Δ davor', 'Best*', 'Worst*']);
+  const [result, body] = table(['#', '', isTeam ? 'Team' : 'Driver', 'Pts',
+    'Δ 1.', 'Δ prev.', 'Best*', 'Worst*']);
   result.classList.add('f1-standings-table--logos');
-  result.tHead.rows[0].cells[1].setAttribute('aria-label', 'Teamlogos');
-  result.tHead.rows[0].cells[4].title = 'Punkterückstand auf die führende Position';
-  result.tHead.rows[0].cells[5].title = 'Punkterückstand auf die Position unmittelbar davor';
+  result.tHead.rows[0].cells[1].setAttribute('aria-label', 'Team logos');
+  result.tHead.rows[0].cells[4].title = 'Points behind the leader';
+  result.tHead.rows[0].cells[5].title = 'Points behind the previous position';
   for (const [index, item] of items.entries()) {
     const tr = elt('tr');
     if (item.position >= 1 && item.position <= 3) tr.classList.add(['zone-gold', 'zone-silver', 'zone-bronze'][item.position - 1]);
@@ -256,14 +256,14 @@ function panelStandings(type) {
   const explanation = elt('p', 'f1-card-note');
   const hasRemaining = season.races.some(r => !r.results?.length || (r.sprintDate && !r.sprintResults?.length));
   explanation.textContent = hasRemaining ?
-    '* Mathematische äußere Ranggrenzen, keine garantierten oder exakt erreichbaren Szenarien. Gleichstände und gleichzeitig mögliche Resultate können die tatsächlich erreichbare Spanne einschränken.' :
-    'Saisonwertung: Endplatzierung. Die Tabellenwerte stammen aus der offiziellen Saisonwertung.';
+    '* Mathematical outer rank bounds, not guaranteed or exactly attainable scenarios. Ties and mutually compatible results may narrow the attainable range.' :
+    'Final standings. The table uses the official championship standings.';
   panel.append(explanation);
   return panel;
 }
 
 function panelChart() {
-  const panel = card('Punkteverlauf · Fahrer-WM', 'f1-wide');
+  const panel = card('Points progression · Drivers’ Championship', 'f1-wide');
   const toolbar = elt('div', 'f1-chart-toolbar');
   const legend = elt('div', 'f1-driver-legend');
   for (const driver of rows) {
@@ -282,15 +282,15 @@ function panelChart() {
   }
   const commands = elt('div', 'f1-chart-commands');
   const driverCommands = elt('div', 'f1-chart-driver-commands');
-  driverCommands.append(button('Alle', () => { shown = new Set(rows.map(r => r.driverId)); render(); }),
-    button('Keine', () => { shown.clear(); focusId = null; render(); }));
+  driverCommands.append(button('All', () => { shown = new Set(rows.map(r => r.driverId)); render(); }),
+    button('None', () => { shown.clear(); focusId = null; render(); }));
   commands.append(driverCommands);
   toolbar.append(legend, commands);
   panel.append(toolbar);
 
   const plotted = season.races.filter(r => r.results?.length || r.sprintResults?.length);
   if (!plotted.length) {
-    panel.append(elt('p', 'f1-muted', 'Für diese Saison sind noch keine Rennpunkte gespeichert.'));
+    panel.append(elt('p', 'f1-muted', 'No race points recorded for this season yet.'));
     return panel;
   }
   const width = Math.max(760, 95 + (plotted.length - 1) * 42);
@@ -309,7 +309,7 @@ function panelChart() {
   const graph = elt('div', 'f1-chart-scroll');
   const svg = svgElt('svg', {
     viewBox: '0 0 ' + width + ' ' + height, role: 'img',
-    'aria-label': 'Kumulierter Punkteverlauf aller eingeblendeten Fahrer'
+    'aria-label': 'Cumulative points progression of all visible drivers'
   });
   // At 100%, the complete chart fits the card. Larger percentages enable
   // horizontal scrolling; the SVG's native aspect ratio is preserved.
@@ -319,9 +319,9 @@ function panelChart() {
   const zoomOut = button('−', () => changeZoom(chartZoom - 25), 'f1-chart-zoom-button');
   const zoomIn = button('+', () => changeZoom(chartZoom + 25), 'f1-chart-zoom-button');
   const zoomValue = elt('output', 'f1-chart-zoom-value');
-  const fit = button('Anpassen', () => changeZoom(100), 'f1-chart-zoom-fit');
-  zoomOut.setAttribute('aria-label', 'Punkteverlauf verkleinern');
-  zoomIn.setAttribute('aria-label', 'Punkteverlauf vergrößern');
+  const fit = button('Fit', () => changeZoom(100), 'f1-chart-zoom-fit');
+  zoomOut.setAttribute('aria-label', 'Zoom out of points chart');
+  zoomIn.setAttribute('aria-label', 'Zoom in on points chart');
   zoomValue.setAttribute('aria-live', 'polite');
   function changeZoom(next) {
     chartZoom = Math.max(75, Math.min(250, next));
@@ -369,7 +369,7 @@ function panelChart() {
     });
     hit.addEventListener('click', () => selectDriver(driver.driverId));
     const title = svgElt('title');
-    title.textContent = driver.name + ' – zum Hervorheben auswählen';
+    title.textContent = driver.name + ' – select to highlight';
     hit.append(title);
     svg.append(hit);
     trace.points.forEach((point, i) => {
@@ -377,11 +377,11 @@ function panelChart() {
         cx: x(i), cy: y(point.cumulative), r: isFocused ? 4 : 2.6,
         fill: color, opacity: faded ? 0.2 : 1, class: 'f1-chart-point',
         tabindex: '0', role: 'button', 'aria-label': driver.name + ', ' + point.race.name +
-          ': ' + number(point.cumulative) + ' Punkte'
+          ': ' + number(point.cumulative) + ' points'
       });
       const tooltip = svgElt('title');
       tooltip.textContent = driver.name + ' · ' + point.race.name + ' · ' +
-        number(point.cumulative) + ' Punkte · Punkte-Rang ' +
+        number(point.cumulative) + ' points · points rank ' +
         pointsRankAt(season, point.index, driver.driverId, rows);
       marker.append(tooltip);
       marker.addEventListener('click', () => showChartReadout(driver, point));
@@ -393,7 +393,7 @@ function panelChart() {
   }
   graph.append(svg);
   panel.append(graph);
-  const readout = elt('p', 'f1-chart-readout f1-muted', 'Linie anklicken: Fahrer hervorheben · Punkt auswählen: Rennstand anzeigen.');
+  const readout = elt('p', 'f1-chart-readout f1-muted', 'Select a line to highlight a driver · Select a point to view the race standings.');
   readout.id = 'f1-chart-readout';
   panel.append(readout);
   return panel;
@@ -404,8 +404,8 @@ function showChartReadout(driver, point) {
   render();
   const target = document.querySelector('#f1-chart-readout');
   if (target) target.textContent = driver.name + ' · ' + point.race.name +
-    ' · ' + number(point.cumulative) + ' Punkte gesamt · Punkte-Rang ' +
-    pointsRankAt(season, point.index, driver.driverId, rows) + ' (ohne Tie-Break).';
+    ' · ' + number(point.cumulative) + ' total points · points rank ' +
+    pointsRankAt(season, point.index, driver.driverId, rows) + ' (excluding tie-breaks).';
 }
 
 function raceResultLine(race, driverId, sprint = false) {
@@ -424,21 +424,21 @@ function openRaceDetail(race, driver) {
   }
   const total = totalWeekendPoints(race, driver.driverId);
   dialogBody.append(elt('p', 'f1-dialog-total',
-    total === null ? 'Keine Teilnahme an diesem Wochenende' :
-      'Wochenendpunkte: ' + number(total)));
+    total === null ? 'Did not participate this weekend' :
+      'Weekend points: ' + number(total)));
   dialog.showModal();
 }
 function panelMatrix() {
-  const panel = card('Punkte je Rennwochenende', 'f1-wide');
+  const panel = card('Points per race weekend', 'f1-wide');
   const segment = season.races;
   const scroll = elt('div', 'f1-matrix-viewport');
   scroll.tabIndex = 0;
   scroll.setAttribute('role', 'region');
-  scroll.setAttribute('aria-label', 'Rennwochenenden horizontal durchscrollen');
+  scroll.setAttribute('aria-label', 'Scroll horizontally through race weekends');
   scroll.addEventListener('scroll', () => { matrixScrollLeft = scroll.scrollLeft; }, { passive: true });
   const matrix = elt('table', 'f1-matrix');
   const thead = elt('thead'), heading = elt('tr');
-  heading.append(elt('th', '', 'Fahrer'));
+  heading.append(elt('th', '', 'Driver'));
   for (const race of segment) {
     const head = elt('th', 'f1-matrix-gp-heading');
     const gpButton = button('', () => {
@@ -448,7 +448,7 @@ function panelMatrix() {
       window.scrollTo({ top: 0, behavior: 'auto' });
     }, 'f1-matrix-gp-button');
     gpButton.title = race.name + ' · ' + venueName(race) + (race.sprintDate ? ' (Sprint)' : '');
-    gpButton.setAttribute('aria-label', 'Grand Prix öffnen: ' + gpButton.title);
+    gpButton.setAttribute('aria-label', 'Open Grand Prix: ' + gpButton.title);
     const circle = elt('span', 'f1-gp-circle');
     circle.append(flagImage(race.country));
     gpButton.append(circle, elt('span', 'f1-gp-label', venueName(race)));
@@ -475,7 +475,7 @@ function panelMatrix() {
         pts === 0 ? 'f1-heat-zero' : pts >= 25 ? 'f1-heat-high' :
           pts >= 12 ? 'f1-heat-mid' : 'f1-heat-low');
       cell.title = driver.name + ' · ' + race.name + ': ' +
-        (pts === null ? 'keine Teilnahme oder noch kein Ergebnis' : number(pts) + ' Punkte');
+        (pts === null ? 'No participation or result yet' : number(pts) + ' points');
       entry.append(cell);
       tr.append(entry);
     }
@@ -485,7 +485,7 @@ function panelMatrix() {
   scroll.append(matrix);
   panel.append(scroll);
   panel.append(elt('p', 'f1-card-note',
-    'Horizontal scrollen für weitere Rennwochenenden. Wochenendpunkte = Grand Prix + Sprint. „–“ bedeutet keine erfasste Teilnahme. Eine Zelle öffnet die Einzelheiten.'));
+    'Scroll horizontally for more race weekends. Weekend points = Grand Prix + Sprint. “–” means no recorded participation. Select a cell for details.'));
   return panel;
 }
 
@@ -546,7 +546,7 @@ function renderGPNav() {
     selectedRound = null;
     updateAddress();
     render();
-  }, 'Saisonübersicht ' + season.year, ' f1-gp-button--season');
+  }, 'Season overview ' + season.year, ' f1-gp-button--season');
   for (const race of season.races) {
     const round = Number(race.round);
     item(venueName(race), flagImage(race.country), selectedRound === round, () => {
@@ -567,10 +567,10 @@ function renderGPNav() {
   }
 }
 function weekendDate(date) {
-  if (!date) return 'Termin noch offen';
+  if (!date) return 'Date TBC';
   const parsed = new Date(date);
-  return Number.isNaN(parsed.getTime()) ? 'Termin noch offen' :
-    parsed.toLocaleDateString('de-DE', { timeZone: 'UTC', day: '2-digit', month: 'long', year: 'numeric' });
+  return Number.isNaN(parsed.getTime()) ? 'Date TBC' :
+    parsed.toLocaleDateString('en-GB', { timeZone: 'UTC', day: '2-digit', month: 'long', year: 'numeric' });
 }
 function weekendParticipants(race) {
   const source = race.results?.length ? race.results :
@@ -609,17 +609,17 @@ function sessionTitle(panel, label, demo) {
   panel.prepend(heading);
 }
 function resultSession(race, isSprint = false) {
-  const title = isSprint ? 'Sprint-Rennen' : 'Rennen';
+  const title = isSprint ? 'Sprint race' : 'Race';
   const panel = card(title, 'f1-session-result');
   sessionTitle(panel, title, false);
   const items = isSprint ? race.sprintResults : race.results;
   panel.append(elt('p', 'f1-muted f1-session-meta', isSprint ?
-    'Gespeichertes Sprintergebnis' : 'Gespeichertes Rennergebnis'));
+    'Recorded sprint result' : 'Recorded race result'));
   if (!items?.length) {
-    panel.append(elt('p', 'f1-muted', 'Noch kein Ergebnis gespeichert.'));
+    panel.append(elt('p', 'f1-muted', 'No result recorded yet.'));
     return panel;
   }
-  const { wrap, body } = sessionTable(['#', 'Fahrer', 'Team', 'Pkt.']);
+  const { wrap, body } = sessionTable(['#', 'Driver', 'Team', 'Pts']);
   for (const item of items) {
     const tr = elt('tr');
     const position = item.positionText || item.position || '–';
@@ -638,10 +638,10 @@ function demoSession(race, name) {
   const qualifying = name === 'Qualifying' || name === 'Sprint-Qualifying';
   const panel = card(name, 'f1-demo-session');
   sessionTitle(panel, name, true);
-  panel.append(elt('p', 'f1-muted f1-session-meta', 'Beispielzeiten – keine echten Session-Ergebnisse'));
+  panel.append(elt('p', 'f1-muted f1-session-meta', 'Example times – not actual session results'));
   const drivers = weekendParticipants(race);
   if (!drivers.length) {
-    panel.append(elt('p', 'f1-muted', 'Keine Fahrerdaten vorhanden.'));
+    panel.append(elt('p', 'f1-muted', 'No driver data available.'));
     return panel;
   }
   // Reproducible fictitious positions and lap times; never modify real results.
@@ -652,10 +652,10 @@ function demoSession(race, name) {
   })).sort((a, b) => a.order - b.order);
   const shortColumn = name !== 'Qualifying' && name !== 'Sprint-Qualifying';
   const headers = qualifying ?
-    ['#', 'Fahrer', name === 'Qualifying' ? 'Q1' : 'SQ1',
+    ['#', 'Driver', name === 'Qualifying' ? 'Q1' : 'SQ1',
       name === 'Qualifying' ? 'Q2' : 'SQ2',
       name === 'Qualifying' ? 'Q3' : 'SQ3'] :
-    ['#', 'Fahrer', 'Zeit', 'Abstand'];
+    ['#', 'Driver', 'Time', 'Gap'];
   const { wrap, body } = sessionTable(headers);
   ranked.forEach((entry, i) => {
     const tr = elt('tr');
@@ -689,18 +689,18 @@ function qualifyingSession(race, name) {
   const session = race.qualifyingSessions?.[name];
   if (!session?.results?.length) {
     panel.append(elt('p', 'f1-muted f1-session-meta',
-      'OpenF1 · Qualifying-Ergebnis noch nicht verfügbar'));
+      'OpenF1 · Qualifying result not available yet'));
     return panel;
   }
   panel.append(elt('p', 'f1-muted f1-session-meta',
-    'OpenF1 · offizielle Session-Platzierung und Segmentbestzeiten'));
+    'OpenF1 · Official session classification and best segment times'));
   const isSprint = name === 'Sprint-Qualifying';
-  const headings = isSprint ? ['#', 'Fahrer', 'SQ1', 'SQ2', 'SQ3'] :
-    ['#', 'Fahrer', 'Q1', 'Q2', 'Q3'];
+  const headings = isSprint ? ['#', 'Driver', 'SQ1', 'SQ2', 'SQ3'] :
+    ['#', 'Driver', 'Q1', 'Q2', 'Q3'];
   const { wrap, body } = sessionTable(headings);
   for (const result of session.results) {
     const tr = elt('tr');
-    const driverName = result.name || result.shortName || 'Fahrer #' + result.driverNumber;
+    const driverName = result.name || result.shortName || 'Driver #' + result.driverNumber;
     const nameCell = td(result.shortName || driverName);
     nameCell.classList.add('f1-session-name');
     nameCell.title = driverName;
@@ -723,11 +723,11 @@ function practiceSession(race, name) {
   const session = race.practiceSessions?.[name];
   if (!session?.results?.length) {
     panel.append(elt('p', 'f1-muted f1-session-meta',
-      'OpenF1 · ' + (session ? 'Ergebnis noch nicht verfügbar' : 'Noch keine Trainingsdaten gespeichert')));
+      'OpenF1 · ' + (session ? 'Result not available yet' : 'No practice data recorded yet')));
     return panel;
   }
-  panel.append(elt('p', 'f1-muted f1-session-meta', 'OpenF1 · schnellste Runden'));
-  const { wrap, body } = sessionTable(['#', 'Fahrer', 'Zeit', 'Abstand', 'Rd.']);
+  panel.append(elt('p', 'f1-muted f1-session-meta', 'OpenF1 · Fastest laps'));
+  const { wrap, body } = sessionTable(['#', 'Driver', 'Time', 'Gap', 'Laps']);
   for (const result of session.results) {
     const tr = elt('tr');
     const driverName = result.name || result.shortName || String(result.driverNumber);
@@ -750,24 +750,24 @@ function practiceSession(race, name) {
 
 function panelFunChampionship(type) {
   const { completed, scheduled, rows: standings } = funSessionChampionship(season, type);
-  const panel = card(type + ' · Spaß-WM', 'f1-fun-championship');
-  const recordedLabel = type === 'Qualifying' ? 'Qualifyings' : 'Trainings';
+  const panel = card(type + ' · Unofficial Championship', 'f1-fun-championship');
+  const recordedLabel = type === 'Qualifying' ? 'qualifying sessions' : 'practice sessions';
   panel.append(elt('p', 'f1-muted f1-fun-summary',
-    completed + ' von ' + scheduled + ' ' + recordedLabel + ' gewertet'));
+    completed + ' of ' + scheduled + ' ' + recordedLabel + ' scored'));
 
   if (!completed) {
     panel.append(elt('p', 'f1-muted f1-fun-empty',
       type === 'Qualifying'
-        ? 'Noch keine echten Qualifying-Ergebnisse importiert. Die Wertung wird nach dem Datenimport automatisch berechnet.'
-        : 'Für diese Saison liegen noch keine echten ' + type + '-Ergebnisse vor.'));
+        ? 'No actual qualifying results imported yet. Standings are calculated automatically after the data import.'
+        : 'No actual ' + type + ' results available for this season yet.'));
     return panel;
   }
 
-  const [standingsTable, body] = table(['#', 'Fahrer', 'S', 'P1', 'Pkt.', 'Δ 1.']);
+  const [standingsTable, body] = table(['#', 'Driver', 'S', 'P1', 'Pts', 'Δ 1.']);
   standingsTable.classList.add('f1-fun-table');
-  standingsTable.tHead.rows[0].cells[2].title = 'Anzahl gewerteter Session-Teilnahmen';
-  standingsTable.tHead.rows[0].cells[3].title = 'Anzahl erster Plätze';
-  standingsTable.tHead.rows[0].cells[5].title = 'Punkterückstand auf den Führenden';
+  standingsTable.tHead.rows[0].cells[2].title = 'Number of scored session appearances';
+  standingsTable.tHead.rows[0].cells[3].title = 'Number of first-place finishes';
+  standingsTable.tHead.rows[0].cells[5].title = 'Points behind the leader';
   const currentDrivers = new Map(rows.map(d => [d.driverId, d]));
 
   for (const item of standings) {
@@ -811,9 +811,9 @@ function renderSeason() {
   right.append(panelChart(), panelMatrix());
   columns.append(left, right);
   content.append(columns,
-    elt('h2', 'f1-season-extra-title', 'Spaß-Weltmeisterschaften'),
+    elt('h2', 'f1-season-extra-title', 'Unofficial Championships'),
     elt('p', 'f1-muted f1-season-extra-info',
-      'Separate Wertungen für FP1, FP2, FP3 und Qualifying · Punkte pro Session: 25–18–15–12–10–8–6–4–2–1 · keine offiziellen WM-Punkte.'));
+      'Separate standings for FP1, FP2, FP3 and qualifying · Points per session: 25–18–15–12–10–8–6–4–2–1 · No official championship points.'));
   const extra = elt('div', 'f1-season-extra');
   for (const name of ['FP1', 'FP2', 'FP3', 'Qualifying'])
     extra.append(panelFunChampionship(name));
@@ -826,7 +826,7 @@ function renderSeason() {
   }));
   if (season.year <= 1990) {
     content.append(elt('p', 'f1-history-note',
-      'Historische Wertungsregel: Bis 1990 konnten Streichresultate gelten. Der Linienchart zeigt aufsummierte erzielte Rennpunkte; die WM-Tabelle verwendet die offiziellen Wertungspunkte.'));
+      'Historical scoring rule: Until 1990, dropped results could apply. The line chart shows cumulative race points earned; championship standings use official points.'));
   }
 }
 function renderGrandPrix(race) {
@@ -834,7 +834,7 @@ function renderGrandPrix(race) {
   const heading = elt('div', 'f1-gp-heading');
   heading.append(elt('h2', '', race.name),
     elt('p', 'f1-muted', venueName(race) + ' · ' + race.country +
-      ' · ' + weekendDate(race.date) + (race.sprintDate ? ' · Sprint-Wochenende' : '')));
+      ' · ' + weekendDate(race.date) + (race.sprintDate ? ' · Sprint weekend' : '')));
   const top = elt('div', 'f1-gp-top');
   top.append(resultSession(race), qualifyingSession(race, 'Qualifying'));
   const sessions = elt('div', 'f1-gp-sessions');
@@ -860,16 +860,16 @@ function render() {
   status.textContent = '';
   const completed = season.races.filter(r => r.results?.length).length;
   info.textContent = completed + ' / ' + season.races.length + ' GP · ' +
-    (season.complete ? 'Saison beendet' : 'laufende Saison');
+    (season.complete ? 'Season complete' : 'Season in progress');
 }
 async function loadSeason(year, requestedRound = null) {
   const token = ++seasonLoadToken;
-  status.textContent = 'Saison ' + year + ' wird geladen …';
+  status.textContent = 'Season ' + year + ' loading …';
   content.replaceChildren();
   try {
     const data = await loadJson('./data/f1/' + year + '.json');
     if (token !== seasonLoadToken) return;
-    if (!Array.isArray(data.races)) throw new Error('Ungültiges Datenformat.');
+    if (!Array.isArray(data.races)) throw new Error('Invalid data format.');
     season = data;
     rows = allDrivers(season);
     shown = new Set(rows.map(row => row.driverId));
@@ -883,7 +883,7 @@ async function loadSeason(year, requestedRound = null) {
   } catch (error) {
     if (token !== seasonLoadToken) return;
     console.error(error);
-    status.textContent = 'Saison ' + year + ' konnte nicht geladen werden. Bitte nach dem nächsten Datenupdate erneut versuchen.';
+    status.textContent = 'Season ' + year + ' could not be loaded. Please try again after the next data update.';
   }
 }
 async function start() {
@@ -891,7 +891,7 @@ async function start() {
     const index = await loadJson('./data/f1/seasons.json');
     const years = index.available ?? [];
     if (!years.length) {
-      status.textContent = 'Noch keine F1-Saisons importiert. Der nächste GitHub-Actions-Lauf bereitet die Daten vor.';
+      status.textContent = 'No F1 seasons imported yet. The next GitHub Actions run will prepare the data.';
       return;
     }
     picker.replaceChildren(...years.map(year => {
@@ -907,7 +907,7 @@ async function start() {
     await loadSeason(year, roundParam === null ? null : Number(roundParam));
   } catch (error) {
     console.error(error);
-    status.textContent = 'Das Saisonverzeichnis konnte nicht geladen werden. Bitte nach dem nächsten Datenupdate erneut versuchen.';
+    status.textContent = 'Could not load the season index. Please try again after the next data update.';
   }
 }
 start();

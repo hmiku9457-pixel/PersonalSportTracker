@@ -585,5 +585,115 @@ export const predictions2026 = {
     },
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-azerbaijan-gp-predictions",
     "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "16": {
+    "target": 17,
+    "picks": {
+      "Matt": {
+        "surprise": "McLaren",
+        "flop": "Ferrari",
+        "pole": "norris",
+        "p3": "russell",
+        "p2": "antonelli",
+        "p1": "max_verstappen",
+        "pwat": "perez",
+        "crazy": "Die beiden Mercedes berühren sich",
+        "patreon": "George Russell wird Driver of the Day"
+      },
+      "Tommy": {
+        "surprise": "Liam Lawson",
+        "flop": "Kimi Antonelli",
+        "pole": "russell",
+        "p3": "leclerc",
+        "p2": "norris",
+        "p1": "russell",
+        "pwat": "bottas",
+        "crazy": "Kein Regen während des Wochenendes in Sepang",
+        "patreon": "Ein Ferrari auf dem Podium"
+      }
+    },
+    "verdicts": {},
+    "weights": {
+      "Matt": {
+        "surprise": 2,
+        "flop": 2
+      }
+    },
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-bahrain-gp-in-malaysia-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "17": {
+    "target": 12,
+    "picks": {
+      "Matt": {
+        "surprise": "Ferrari",
+        "flop": "Mercedes",
+        "sprintPole": "hamilton",
+        "sprintWinner": "max_verstappen",
+        "pole": "max_verstappen",
+        "p3": "leclerc",
+        "p2": "hamilton",
+        "p1": "max_verstappen",
+        "pwat": "colapinto",
+        "crazy": "Kein Mercedes auf dem GP-Podium",
+        "patreon": "Kein Ferrari auf Platz 4 im GP"
+      },
+      "Tommy": {
+        "surprise": "Fernando Alonso",
+        "flop": "Charles Leclerc",
+        "sprintPole": "max_verstappen",
+        "sprintWinner": "antonelli",
+        "pole": "hamilton",
+        "p3": "norris",
+        "p2": "max_verstappen",
+        "p1": "hamilton",
+        "pwat": "hulkenberg",
+        "crazy": "Kein Überholmanöver im Sprint nach Runde 1",
+        "patreon": "Fernando Alonso punktet"
+      }
+    },
+    "verdicts": {},
+    "weights": {
+      "Matt": {
+        "surprise": 2,
+        "flop": 2
+      }
+    },
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-singapore-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "18": {
+    "target": 15,
+    "picks": {
+      "Matt": {
+        "surprise": "Audi",
+        "flop": "McLaren",
+        "pole": "max_verstappen",
+        "p3": "leclerc",
+        "p2": "max_verstappen",
+        "p1": "antonelli",
+        "crazy": "Liam Lawson holt keine Punkte",
+        "patreon": "Beide Audi in den Punkten"
+      },
+      "Tommy": {
+        "surprise": "Gabriel Bortoleto",
+        "flop": "Isack Hadjar",
+        "pole": "russell",
+        "p3": "russell",
+        "p2": "antonelli",
+        "p1": "max_verstappen",
+        "crazy": "Daniel Ricciardo wird während der Rennübertragung gezeigt",
+        "patreon": "Beide Aston Martin beenden das Rennen"
+      }
+    },
+    "verdicts": {},
+    "weights": {
+      "Matt": {
+        "surprise": 2,
+        "flop": 2
+      }
+    },
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-united-states-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
   }
 };

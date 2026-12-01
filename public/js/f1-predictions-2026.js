@@ -332,5 +332,86 @@ export const predictions2026 = {
     "verdicts": {},
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-belgian-gp-predictions",
     "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "11": {
+    "target": 19,
+    "picks": {
+      "Matt": {
+        "surprise": "Lando Norris",
+        "flop": "Audi",
+        "pole": "leclerc",
+        "p3": "hamilton",
+        "p2": "norris",
+        "p1": "leclerc",
+        "pwat": "bortoleto",
+        "crazy": "Erstmals in dieser Saison dieselben drei Podiumsfahrer wie bei einem früheren GP",
+        "patreon": "Kein Mercedes auf dem Podium"
+      },
+      "Tommy": {
+        "surprise": "Alexander Albon",
+        "flop": "Mercedes",
+        "pole": "max_verstappen",
+        "p3": "leclerc",
+        "p2": "max_verstappen",
+        "p1": "hamilton",
+        "pwat": "sainz",
+        "crazy": "Mercedes holt keine Pole",
+        "patreon": "Ein Fahrer außerhalb der vier Topteams qualifiziert sich in den Top 8"
+      }
+    },
+    "verdicts": {},
+    "weights": {
+      "Matt": {
+        "flop": 2
+      },
+      "Tommy": {
+        "flop": 2
+      }
+    },
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-hungarian-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "12": {
+    "target": 21,
+    "picks": {
+      "Matt": {
+        "surprise": "Alpine",
+        "flop": "Aston Martin",
+        "sprintPole": "max_verstappen",
+        "sprintWinner": "antonelli",
+        "pole": "norris",
+        "p3": "max_verstappen",
+        "p2": "russell",
+        "p1": "antonelli",
+        "pwat": "perez",
+        "crazy": "Beide Mercedes auf dem Podium",
+        "patreon": "Mindestens fünf verschiedene Fahrer auf den beiden Podien"
+      },
+      "Tommy": {
+        "surprise": "Oscar Piastri",
+        "flop": "Ferrari",
+        "sprintPole": "antonelli",
+        "sprintWinner": "norris",
+        "pole": "antonelli",
+        "p3": "norris",
+        "p2": "antonelli",
+        "p1": "piastri",
+        "pwat": "bottas",
+        "crazy": "Ein Fahrer der vier Topteams verpasst SQ3 oder Q3",
+        "patreon": "Beide Audi erreichen gemeinsam SQ3 oder Q3"
+      }
+    },
+    "verdicts": {},
+    "weights": {
+      "Matt": {
+        "surprise": 2,
+        "flop": 2
+      },
+      "Tommy": {
+        "flop": 2
+      }
+    },
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-dutch-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
   }
 };

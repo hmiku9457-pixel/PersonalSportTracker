@@ -836,14 +836,13 @@ function renderGrandPrix(race) {
   heading.append(elt('h2', '', race.name),
     elt('p', 'f1-muted', venueName(race) + ' · ' + race.country +
       ' · ' + weekendDate(race.date) + (race.sprintDate ? ' · Sprint weekend' : '')));
-  const top = elt('div', 'f1-gp-top');
-  top.append(resultSession(race), qualifyingSession(race, 'Qualifying'), weekendInfo(season, race));
-  const sessions = elt('div', 'f1-gp-sessions');
+  const grid = elt('div', 'f1-gp-grid');
   const sprint = Boolean(race.sprintDate);
-  sessions.append(practiceSession(race, 'FP1'),
+  grid.append(resultSession(race), qualifyingSession(race, 'Qualifying'), weekendInfo(season, race),
+    practiceSession(race, 'FP1'),
     sprint ? qualifyingSession(race, 'Sprint-Qualifying') : practiceSession(race, 'FP2'),
     sprint ? resultSession(race, true) : practiceSession(race, 'FP3'));
-  content.append(heading, top, sessions);
+  content.append(heading, grid);
   if (Number(season.year) >= 2026) content.append(predictionWeekend(season, race));
 }
 

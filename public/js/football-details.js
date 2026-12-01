@@ -40,7 +40,7 @@ function rankFor(teamId, round) {
 }
 
 const NS = 'http://www.w3.org/2000/svg';
-const fmt = value => new Intl.NumberFormat('de-DE', { maximumFractionDigits: 0 }).format(value);
+const fmt = value => new Intl.NumberFormat('en-GB', { maximumFractionDigits: 0 }).format(value);
 const name = team => team.shortName || team.name || team.teamId;
 const shortSeason = year => year + '/' + String(Number(year)+1).slice(-2);
 function calculatePageSize() {
@@ -120,7 +120,7 @@ function rowSelection(tr, team) {
   tr.classList.add('football-selectable');
   tr.tabIndex = 0;
   tr.setAttribute('role', 'button');
-  tr.setAttribute('aria-label', team.name + ' markieren');
+  tr.setAttribute('aria-label', team.name + ' highlight');
   tr.addEventListener('click', () => chooseTeam(team.teamId));
   tr.addEventListener('keydown', e => {
     if (e.key === 'Enter' || e.key === ' ') {e.preventDefault(); chooseTeam(team.teamId);}
@@ -128,10 +128,10 @@ function rowSelection(tr, team) {
   if (selectedTeam === team.teamId) tr.classList.add('football-focused');
 }
 function panelStandings() {
-  const block = panel((leagueId === 'champions-league' ? 'Ligaphasen-Tabelle · ' : 'Tabelle · ') +
+  const block = panel((leagueId === 'champions-league' ? 'League phase standings · ' : 'Standings · ') +
     (season.seasonLabel || shortSeason(season.year)));
   const leagueRows = season.standings?.length ? season.standings : standingsFromMatches(season);
-  const [table, body] = makeTable(['#', 'Team', 'Sp.', 'Pkt.', 'TD', 'Tore',
+  const [table, body] = makeTable(['#', 'Team', 'Pld', 'Pts', 'GD', 'Goals',
     leagueId==='champions-league' ? 'Best ≥' : 'Best*',
     leagueId==='champions-league' ? 'Worst ≤' : 'Worst*']);
   for (const team of leagueRows) {
@@ -156,22 +156,22 @@ function panelStandings() {
   const remaining = season.matches.some(m => !m.finished);
   block.append(el('p', 'f1-card-note', remaining ?
     (leagueId==='champions-league'
-      ? 'Best ≥ / Worst ≤: Nachweisbare äußere Ranggrenzen, keine garantiert erreichbaren Platzierungen. '+
-        'Die Gesamtpunktzahl aller ausstehenden Spiele wird berücksichtigt; genaue Restspiel-Szenarien sind noch nicht vollständig optimiert.'
-      : '* Best/Worst sind mathematische äußere Platzierungsgrenzen, keine nachweislich erreichbaren Szenarien. Torgleichstände, direkte Duelle und das noch ausstehende Spielprogramm können die Spanne einschränken.') :
-    'Die abgeschlossene Tabelle zeigt die Endplatzierungen. Bei fehlenden offiziellen Tabellen werden Spielresultate ausgewertet.'));
+      ? 'Best ≥ / Worst ≤: Proven outer rank bounds, not guaranteed attainable positions. '+
+        'The total points available in remaining matches are considered; exact remaining-match scenarios are not yet fully optimised.'
+      : '* Best/Worst are mathematical outer rank bounds, not proven attainable scenarios. Goal difference ties, head-to-head results and remaining fixtures may narrow the range.') :
+    'The completed table shows final positions. Match results are used when official standings are unavailable.'));
   if (leagueId === 'champions-league')
     block.append(el('p', 'f1-card-note',
-      'Plätze 1–8: direktes Achtelfinale · 9–24: Playoffs · 25–36: ausgeschieden. ' +
+      'Positions 1–8: Round of 16 · 9–24: Play-offs · 25–36: Eliminated. ' +
       (season.complete
-        ? 'Die endgültige Rangfolge kann bei vollständigem Gleichstand zusätzliche UEFA-Kriterien benötigen.'
-        : 'Bis einschließlich Spieltag 7 zählen bei Punktgleichheit fünf UEFA-Kriterien. Bei weiterem Gleichstand steht = für den geteilten Rang; eine an der Zonengrenze offene Entscheidung bleibt ungefärbt.')+
-      (season.standingsVerified ? ' Punkte und Tore wurden mit OpenLigaDB abgeglichen.' : '')));
+        ? 'The final ranking may require additional UEFA criteria when teams are fully tied.'
+        : 'Through matchday 7, five UEFA criteria apply to teams tied on points. If still tied, = denotes a shared rank; unresolved qualification boundaries remain uncoloured.')+
+      (season.standingsVerified ? ' Points and goals have been checked against OpenLigaDB.' : '')));
   return block;
 }
 function panelChart() {
   const block = panel(leagueId === 'champions-league'
-    ? 'Punkteentwicklung · Ligaphase' : 'Punkteentwicklung · Teams', 'football-wide');
+    ? 'Points progression · League phase' : 'Points progression · Teams', 'football-wide');
   const toolbar = el('div', 'f1-chart-toolbar');
   const legend = el('div', 'f1-driver-legend');
   for (const team of teams) {
@@ -189,9 +189,9 @@ function panelChart() {
     legend.append(chip);
   }
   const controls = el('div', 'f1-chart-commands');
-  controls.append(action('Alle', () => {
+  controls.append(action('All', () => {
     shown = new Set(teams.map(t=>t.teamId)); render();
-  }), action('Keine', () => {shown.clear(); selectedTeam = null; render();}));
+  }), action('None', () => {shown.clear(); selectedTeam = null; render();}));
   if (leagueId === 'champions-league')
     controls.prepend(action('Top 8', () => {
       const cutoff=teams[7]?.position ?? 8;
@@ -204,7 +204,7 @@ function panelChart() {
   const rounds = matchdayNumbers(season);
   const completedRounds = rounds.filter(round => season.matches.some(m => m.groupOrderId === round && m.finished));
   if (!completedRounds.length) {
-    block.append(el('p','f1-muted','Noch keine abgeschlossenen Spiele in dieser Saison.'));
+    block.append(el('p','f1-muted','No completed matches this season yet.'));
     return block;
   }
   const width = Math.max(780, 95 + (completedRounds.length-1) * 34);
@@ -221,7 +221,7 @@ function panelChart() {
   const scroll = el('div','f1-chart-scroll football-chart-scroll');
   const svg = svgEl('svg', {
     viewBox: '0 0 ' + width + ' ' + height,
-    role: 'img', 'aria-label':'Kumulierter Punkteverlauf der ausgewählten Fußballmannschaften'
+    role: 'img', 'aria-label':'Cumulative points progression of selected football teams'
   });
   svg.style.minWidth = width + 'px';
   svg.style.width = '100%';
@@ -236,7 +236,7 @@ function panelChart() {
   completedRounds.forEach((round,index)=>{
     if(index%Math.max(1,Math.ceil(completedRounds.length/12))!==0 && index!==completedRounds.length-1) return;
     const label=svgEl('text',{x:x(index),y:yMax+25,'text-anchor':'middle',class:'f1-chart-label'});
-    label.textContent='ST'+round;
+    label.textContent='MD'+round;
     svg.append(label);
   });
   const hitGroup=svgEl('g');
@@ -253,7 +253,7 @@ function panelChart() {
     const hit=svgEl('polyline',{points:coords,fill:'none',stroke:'transparent',
       'stroke-width':13,'pointer-events':'stroke',class:'f1-chart-hit'});
     const title=svgEl('title');
-    title.textContent=team.name+' – zum Hervorheben auswählen';
+    title.textContent=team.name+' – select to highlight';
     hit.append(title);
     hit.addEventListener('click',()=>chooseTeam(team.teamId));
     hitGroup.append(hit);
@@ -261,10 +261,10 @@ function panelChart() {
       const dot=svgEl('circle',{cx:x(index),cy:y(pt.total),r:selected?4:2.6,
         fill:color(team.teamId),opacity:faded?0.2:1,
         tabindex:0,role:'button',class:'f1-chart-point',
-        'aria-label':team.name+' nach Spieltag '+pt.round+': '+pt.total+' Punkte'});
+        'aria-label':team.name+' after matchday '+pt.round+': '+pt.total+' points'});
       const tip=svgEl('title');
-      tip.textContent=team.name+' · Spieltag '+pt.round+' · '+pt.total+
-        ' Punkte · Tabellenrang '+rankFor(team.teamId,pt.round);
+      tip.textContent=team.name+' · Matchday '+pt.round+' · '+pt.total+
+        ' points · rank '+rankFor(team.teamId,pt.round);
       dot.append(tip);
       dot.addEventListener('click',()=>showChartPosition(team,pt));
       dot.addEventListener('keydown',e=>{
@@ -277,7 +277,7 @@ function panelChart() {
   scroll.append(svg);
   block.append(scroll);
   const readout=el('p','f1-chart-readout f1-muted',
-    'Linie auswählen: Team hervorheben · Datenpunkt auswählen: Tabellenstand anzeigen.');
+    'Select a line to highlight a team · Select a data point to view the standings.');
   readout.id='football-chart-readout';
   block.append(readout);
   return block;
@@ -287,59 +287,59 @@ function showChartPosition(team,point){
   shown.add(team.teamId);
   render();
   const target=document.querySelector('#football-chart-readout');
-  if(target) target.textContent=team.name+' · Spieltag '+point.round+' · '+point.total+
-    ' Punkte · Tabellenrang '+rankFor(team.teamId,point.round)+
-    ' (aus den bis zu diesem Spieltag erfassten Ergebnissen).';
+  if(target) target.textContent=team.name+' · Matchday '+point.round+' · '+point.total+
+    ' points · rank '+rankFor(team.teamId,point.round)+
+    ' (based on results recorded through this matchday).';
 }
 function formatDate(value){
-  if(!value)return 'Termin offen';
+  if(!value)return 'Date TBC';
   const date=new Date(value);
   if(Number.isNaN(date.getTime()))return String(value);
-  return date.toLocaleString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+  return date.toLocaleString('en-GB',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
 }
 function score(match){
-  return match.finished && match.result ? match.result.home+':'+match.result.away : 'Noch offen';
+  return match.finished && match.result ? match.result.home+':'+match.result.away : 'Pending';
 }
 function showMatchday(team,round){
   const data=matchdayScore(season,team.teamId,round);
-  dialogTitle.textContent='Spieltag '+round+' · '+season.seasonLabel;
+  dialogTitle.textContent='Matchday '+round+' · '+season.seasonLabel;
   dialogBody.replaceChildren(el('p','f1-dialog-driver',team.name));
   for(const match of data.matches){
     const rival=String(match.homeTeamId)===String(team.teamId)?match.awayTeam:match.homeTeam;
     const home=String(match.homeTeamId)===String(team.teamId);
     const item=el('div','football-match-detail');
-    item.append(el('h3','',home?'Heimspiel gegen '+rival:'Auswärtsspiel bei '+rival));
+    item.append(el('h3','',home?'Home match against '+rival:'Away match at '+rival));
     item.append(el('p','',match.homeTeam+' '+score(match)+' '+match.awayTeam));
     item.append(el('p','f1-muted',formatDate(match.date)));
     const points=match.finished ? matchdayScore({matches:[match]},team.teamId,match.groupOrderId).points : null;
-    item.append(el('p','',points===null?'Noch kein Ergebnis':points+' Punkte'));
+    item.append(el('p','',points===null?'No result yet':points+' points'));
     dialogBody.append(item);
   }
   dialogBody.append(el('p','f1-dialog-total',
-    data.points===null?'Keine Punkte erfasst':'Spieltagspunkte: '+data.points+
-    (data.status==='partial'?' (weitere Spiele offen)':'')));
+    data.points===null?'No points recorded':'Matchday points: '+data.points+
+    (data.status==='partial'?' (further matches pending)':'')));
   dialog.showModal();
 }
 function panelMatrix(){
-  const block=panel('Punkte je Spieltag','football-wide');
+  const block=panel('Points per matchday','football-wide');
   const rounds=matchdayNumbers(season);
-  if(!rounds.length){block.append(el('p','f1-muted','Keine Spieltage vorhanden.'));return block;}
+  if(!rounds.length){block.append(el('p','f1-muted','No matchdays available.'));return block;}
   const pages=Math.max(1,Math.ceil(rounds.length/pageSize));
   page=Math.max(0,Math.min(page,pages-1));
   const bar=el('div','f1-matrix-controls');
-  const prev=action('‹ Zurück',()=>{page--;render();});
+  const prev=action('‹ Previous',()=>{page--;render();});
   prev.disabled=page===0;
-  const next=action('Weiter ›',()=>{page++;render();});
+  const next=action('Next ›',()=>{page++;render();});
   next.disabled=page>=pages-1;
-  bar.append(prev,el('span','f1-muted','Spieltag '+rounds[page*pageSize]+
-    '–'+rounds[Math.min(rounds.length-1,(page+1)*pageSize-1)]+' von '+rounds.at(-1)),next);
+  bar.append(prev,el('span','f1-muted','Matchday '+rounds[page*pageSize]+
+    '–'+rounds[Math.min(rounds.length-1,(page+1)*pageSize-1)]+' of '+rounds.at(-1)),next);
   block.append(bar);
   const display=rounds.slice(page*pageSize,(page+1)*pageSize);
   const viewport=el('div','f1-matrix-viewport');
   const table=el('table','f1-matrix football-matrix');
   const thead=el('thead'),head=el('tr');
   head.append(el('th','','Team'));
-  for(const round of display) head.append(el('th','','ST '+round));
+  for(const round of display) head.append(el('th','','MD '+round));
   thead.append(head);
   const body=el('tbody');
   for(const team of teams){
@@ -360,16 +360,16 @@ function panelMatrix(){
         state.status==='absent'?'f1-heat-empty':
           state.status==='pending'?'football-heat-pending':
             state.points>=3?'f1-heat-high':state.points===1?'f1-heat-low':'f1-heat-zero');
-      cell.title=team.name+' · Spieltag '+round+': '+
-        (state.status==='pending'?'noch offen':state.status==='absent'?'kein Spiel':state.points+' Punkte')+
-        (state.status==='partial'?' (teilweise offen)':'');
+      cell.title=team.name+' · Matchday '+round+': '+
+        (state.status==='pending'?'pending':state.status==='absent'?'no match':state.points+' points')+
+        (state.status==='partial'?' (partially pending)':'');
       td.append(cell);tr.append(td);
     }
     body.append(tr);
   }
   table.append(thead,body);viewport.append(table);block.append(viewport);
   block.append(el('p','f1-card-note',
-    '3 = Sieg · 1 = Unentschieden · 0 = Niederlage · · = noch offen · – = kein Spiel. Ein Feld öffnet die Begegnung(en).'));
+    '3 = Win · 1 = Draw · 0 = Loss · · = Pending · – = No match. Select a cell to view the fixture(s).'));
   return block;
 }
 function render(){
@@ -379,28 +379,28 @@ function render(){
   status.textContent='';
   if (leagueId === 'champions-league')
     output.append(el('p','f1-history-note',
-      'Auswertung ausschließlich der acht Ligaspieltage; K.-o.-Spiele zählen nicht zum Punkteverlauf. ' +
-      'Saisons vor 2024/25 nutzten ein anderes Gruppenformat und werden separat behandelt.'));
+      'Only the eight league-phase matchdays count; knockout matches are excluded from points progression. ' +
+      'Seasons before 2024/25 used a different group format and are handled separately.'));
   const played=season.matches.filter(m=>m.finished).length;
   const utcNow=new Date();
   const currentYear=utcNow.getUTCFullYear()-(utcNow.getUTCMonth()<7?1:0);
-  const seasonState=season.complete?'abgeschlossen':
-    season.year<currentYear?'historische Daten teilweise unvollständig':'laufend';
-  info.textContent=played+' von '+season.matches.length+' Spielen · '+seasonState+
-    (leagueId==='champions-league'?' · '+teams.length+' von 36 Teams':'');
+  const seasonState=season.complete?'complete':
+    season.year<currentYear?'historical data partially incomplete':'in progress';
+  info.textContent=played+' of '+season.matches.length+' matches · '+seasonState+
+    (leagueId==='champions-league'?' · '+teams.length+' of 36 teams':'');
   if(leagueId==='champions-league' && teams.length!==36)
     output.append(el('p','f1-history-note',
-      'Die Datenquelle enthält derzeit nicht alle 36 Vereine. Die Ligaphasen-Tabelle ist deshalb unvollständig.'));
+      'The data source does not currently contain all 36 clubs. The league phase standings are therefore incomplete.'));
 }
 async function loadSeason(year) {
   const token=++requestId;
   season=null;
   output.replaceChildren();
-  status.textContent='Saison '+shortSeason(year)+' wird geladen …';
+  status.textContent='Season '+shortSeason(year)+' loading …';
   try{
     const fetched=await loadJson('./data/football/'+leagueId+'/'+year+'.json');
     if(token!==requestId)return;
-    if(!Array.isArray(fetched.matches))throw Error('Ungültiges Saisonformat');
+    if(!Array.isArray(fetched.matches))throw Error('Invalid season format');
     season=fetched;
     if (leagueId==='champions-league') {
       // Recompute even for historical/cached JSON so ranking fixes take effect
@@ -424,7 +424,7 @@ async function loadSeason(year) {
   }catch(error){
     if(token!==requestId)return;
     console.error(error);
-    status.textContent='Saison konnte nicht geladen werden. Bitte die nächste Datenaktualisierung abwarten.';
+    status.textContent='Could not load the season. Please try again after the next data update.';
   }
 }
 async function loadLeague(id,preferred=null){
@@ -432,15 +432,15 @@ async function loadLeague(id,preferred=null){
   leagueId=id;
   season=null;
   output.replaceChildren();
-  heading.textContent=LEAGUES[id]+' · Detailansicht';
+  heading.textContent=LEAGUES[id]+' · Details';
   leagueSelect.value=id;
   seasonSelect.replaceChildren();
-  status.textContent='Verfügbare Saisons werden geladen …';
+  status.textContent='Loading available seasons …';
   try{
     const catalog=await loadJson('./data/football/'+id+'/seasons.json');
     if(token!==requestId)return;
     const years=catalog.available??[];
-    if(!years.length){status.textContent='Für diese Liga wurden noch keine Saisons importiert.';return;}
+    if(!years.length){status.textContent='No seasons imported for this league yet.';return;}
     for(const year of years){
       const option=el('option','',shortSeason(year));
       option.value=String(year);
@@ -452,7 +452,7 @@ async function loadLeague(id,preferred=null){
   }catch(error){
     if(token!==requestId)return;
     console.error(error);
-    status.textContent='Das Saisonverzeichnis ist noch nicht verfügbar. Bitte nach dem nächsten GitHub-Actions-Lauf erneut versuchen.';
+    status.textContent='The season index is not available yet. Please try again after the next GitHub Actions run.';
   }
 }
 leagueSelect.addEventListener('change',()=>loadLeague(leagueSelect.value));

@@ -21,7 +21,10 @@ function normalizeResult(item) {
     constructorId: item.Constructor?.constructorId ?? '',
     constructorName: item.Constructor?.name ?? '',
     points: number(item.points),
-    status: item.status ?? null
+    status: item.status ?? null,
+    finishTime: typeof item.Time?.time === 'string' ? item.Time.time : null,
+    finishMillis: coordinate(item.Time?.millis),
+    lapsCompleted: coordinate(item.laps)
   };
 }
 
@@ -101,6 +104,32 @@ async function fetchResultPages(year, endpoint, pause = 0) {
     if (offset + number(mr.limit || PAGE) >= total || !total) break;
   }
   return rounds;
+}
+
+// Supplement existing archives without replacing classifications or points.
+export async function backfillFinishTimes(saved, { pause = 600 } = {}) {
+  const season = structuredClone(saved);
+  for (const [endpoint, key] of [['results', 'results'], ['sprint', 'sprintResults']]) {
+    const missing = season.races.filter(r => r[key]?.some(x => !Object.hasOwn(x, 'finishTime')));
+    if (!missing.length) continue;
+    const source = await fetchResultPages(season.year, endpoint, pause);
+    for (const race of missing) {
+      const byDriver = new Map((source.get(race.round) || []).map(x => [x.driverId, x]));
+      race[key] = race[key].map(item => {
+        if (Object.hasOwn(item, 'finishTime')) return item;
+        const match = byDriver.get(item.driverId);
+        if (!match || match.position !== item.position ||
+            match.positionText !== item.positionText) return item;
+        return { ...item, finishTime: match.finishTime, finishMillis: match.finishMillis,
+          lapsCompleted: match.lapsCompleted };
+      });
+    }
+  }
+  return season;
+}
+export function needsFinishTimes(season) {
+  return season.races.some(r => ['results', 'sprintResults'].some(key =>
+    r[key]?.some(x => !Object.hasOwn(x, 'finishTime'))));
 }
 
 async function fetchStandings(year, pause = 0) {

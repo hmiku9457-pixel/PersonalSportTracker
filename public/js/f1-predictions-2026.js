@@ -41,7 +41,13 @@ export const predictions2026 = {
       }
     },
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-australian-gp-predictions",
-    "savedAt": "2026-12-01T00:00:00.000Z"
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "weights": {
+      "Matt": {
+        "flop": 2
+      },
+      "Tommy": {}
+    }
   },
   "2": {
     "target": 6,
@@ -75,7 +81,11 @@ export const predictions2026 = {
     },
     "verdicts": {},
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-chinese-gp-predictions",
-    "savedAt": "2026-12-01T00:00:00.000Z"
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "weights": {
+      "Matt": {},
+      "Tommy": {}
+    }
   },
   "3": {
     "target": 20,
@@ -105,7 +115,15 @@ export const predictions2026 = {
     },
     "verdicts": {},
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-japanese-gp-predictions",
-    "savedAt": "2026-12-01T00:00:00.000Z"
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "weights": {
+      "Matt": {
+        "surprise": 2
+      },
+      "Tommy": {
+        "surprise": 2
+      }
+    }
   },
   "4": {
     "target": 4,
@@ -139,7 +157,13 @@ export const predictions2026 = {
     },
     "verdicts": {},
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-miami-gp-predictions",
-    "savedAt": "2026-12-01T00:00:00.000Z"
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "weights": {
+      "Matt": {},
+      "Tommy": {
+        "surprise": 2
+      }
+    }
   },
   "5": {
     "target": 9,
@@ -177,7 +201,11 @@ export const predictions2026 = {
       }
     },
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-canadian-gp-predictions",
-    "savedAt": "2026-12-01T00:00:00.000Z"
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "weights": {
+      "Matt": {},
+      "Tommy": {}
+    }
   },
   "6": {
     "target": 5,
@@ -207,7 +235,14 @@ export const predictions2026 = {
     },
     "verdicts": {},
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-monaco-gp-predictions",
-    "savedAt": "2026-12-01T00:00:00.000Z"
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "weights": {
+      "Matt": {
+        "surprise": 2,
+        "flop": 2
+      },
+      "Tommy": {}
+    }
   },
   "7": {
     "target": 16,
@@ -237,7 +272,15 @@ export const predictions2026 = {
     },
     "verdicts": {},
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-barcelona-catalunya-gp-predictions",
-    "savedAt": "2026-12-01T00:00:00.000Z"
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "weights": {
+      "Matt": {
+        "flop": 2
+      },
+      "Tommy": {
+        "flop": 2
+      }
+    }
   },
   "8": {
     "target": 17,
@@ -267,7 +310,15 @@ export const predictions2026 = {
     },
     "verdicts": {},
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-austrian-gp-predictions",
-    "savedAt": "2026-12-01T00:00:00.000Z"
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "weights": {
+      "Matt": {
+        "flop": 2
+      },
+      "Tommy": {
+        "flop": 2
+      }
+    }
   },
   "9": {
     "target": 13,
@@ -301,7 +352,11 @@ export const predictions2026 = {
     },
     "verdicts": {},
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-british-gp-predictions",
-    "savedAt": "2026-12-01T00:00:00.000Z"
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "weights": {
+      "Matt": {},
+      "Tommy": {}
+    }
   },
   "10": {
     "target": 4,
@@ -331,7 +386,11 @@ export const predictions2026 = {
     },
     "verdicts": {},
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-belgian-gp-predictions",
-    "savedAt": "2026-12-01T00:00:00.000Z"
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "weights": {
+      "Matt": {},
+      "Tommy": {}
+    }
   },
   "11": {
     "target": 19,
@@ -412,6 +471,119 @@ export const predictions2026 = {
       }
     },
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-dutch-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "13": {
+    "target": 16,
+    "picks": {
+      "Matt": {
+        "surprise": "Williams",
+        "flop": "McLaren",
+        "pole": "leclerc",
+        "p3": "russell",
+        "p2": "hamilton",
+        "p1": "leclerc",
+        "pwat": "stroll",
+        "crazy": "Beide Ferrari auf dem Podium",
+        "patreon": "Beide Aston Martin erreichen Q2"
+      },
+      "Tommy": {
+        "surprise": "Max Verstappen",
+        "flop": "Kimi Antonelli",
+        "pole": "russell",
+        "p3": "norris",
+        "p2": "russell",
+        "p1": "max_verstappen",
+        "pwat": "albon",
+        "crazy": "Beide Cadillac qualifizieren sich vor beiden Aston Martin",
+        "patreon": "Weder Antonelli noch ein Ferrari auf dem Podium"
+      }
+    },
+    "verdicts": {},
+    "weights": {
+      "Matt": {
+        "surprise": 2,
+        "flop": 2
+      },
+      "Tommy": {}
+    },
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-italian-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "14": {
+    "target": 4,
+    "picks": {
+      "Matt": {
+        "surprise": "Charles Leclerc",
+        "flop": "Racing Bulls",
+        "pole": "norris",
+        "p3": "leclerc",
+        "p2": "norris",
+        "p1": "antonelli",
+        "pwat": "max_verstappen",
+        "crazy": "Kein Racing Bull in den Top 10 im Qualifying oder Rennen",
+        "patreon": "Zwei der Top 5 der Fahrer-WM haben einen Zwischenfall miteinander"
+      },
+      "Tommy": {
+        "surprise": "Carlos Sainz",
+        "flop": "Nico Hülkenberg",
+        "pole": "russell",
+        "p3": "russell",
+        "p2": "antonelli",
+        "p1": "norris",
+        "pwat": "hamilton",
+        "crazy": "Kein Safety Car und kein VSC im Rennen",
+        "patreon": "Sergio Pérez überholt Valtteri Bottas in der Fahrer-WM"
+      }
+    },
+    "verdicts": {
+      "Matt": {
+        "surprise": false
+      }
+    },
+    "weights": {
+      "Matt": {
+        "flop": 2
+      },
+      "Tommy": {}
+    },
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-spanish-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "15": {
+    "target": 9,
+    "picks": {
+      "Matt": {
+        "surprise": "Williams",
+        "flop": "Charles Leclerc",
+        "pole": "antonelli",
+        "p3": "norris",
+        "p2": "max_verstappen",
+        "p1": "antonelli",
+        "pwat": "arvid_lindblad",
+        "crazy": "Keine rote Flagge im Qualifying",
+        "patreon": "Beide Aston Martin und beide Cadillac beenden das Rennen"
+      },
+      "Tommy": {
+        "surprise": "George Russell",
+        "flop": "Lando Norris",
+        "pole": "russell",
+        "p3": "antonelli",
+        "p2": "russell",
+        "p1": "max_verstappen",
+        "pwat": "lawson",
+        "crazy": "Lance Stroll beendet das Rennen",
+        "patreon": "George Russell beendet das Rennen vor Kimi Antonelli"
+      }
+    },
+    "verdicts": {},
+    "weights": {
+      "Matt": {
+        "surprise": 2
+      },
+      "Tommy": {}
+    },
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-azerbaijan-gp-predictions",
     "savedAt": "2026-12-01T00:00:00.000Z"
   }
 };

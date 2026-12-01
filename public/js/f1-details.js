@@ -658,6 +658,47 @@ function weekendTeam(race, driver, isSprint = false) {
   if (driver.constructorId) return teamName(driver.constructorId);
   return '–';
 }
+// Keep the colour tied to the selected weekend rather than the driver's
+// current championship team (drivers can switch teams during a season).
+const SESSION_TEAM_ALIASES = {
+  redbullracing: 'red_bull', redbull: 'red_bull',
+  racingbulls: 'rb', rbf1team: 'rb', visacashappracingbulls: 'rb',
+  mercedesamg: 'mercedes', mercedesamgpetronasf1team: 'mercedes',
+  scuderiaferrari: 'ferrari', mclarenf1team: 'mclaren',
+  astonmartinf1team: 'aston_martin', alpinef1team: 'alpine',
+  williamsracing: 'williams', haasf1team: 'haas', moneygramhaasf1team: 'haas',
+  audif1team: 'audi', cadillacf1team: 'cadillac',
+  kicksauber: 'sauber', stakef1teamkicksauber: 'sauber'
+};
+function sessionTeamColor(race, driver, isSprint = false) {
+  const sources = isSprint ? [race.sprintResults, race.results] : [race.results, race.sprintResults];
+  const normalise = name => String(name || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+  const fromName = name => {
+    const key = normalise(name);
+    if (!key) return null;
+    const known = season.constructors?.find(team => normalise(team.name) === key);
+    const id = known?.constructorId || SESSION_TEAM_ALIASES[key] ||
+      Object.keys(PALETTE).find(id => normalise(id) === key);
+    return PALETTE[id] || null;
+  };
+  if (driver.constructorId && PALETTE[driver.constructorId]) return PALETTE[driver.constructorId];
+  const sessionColour = fromName(driver.constructorName);
+  if (sessionColour) return sessionColour;
+  for (const source of sources) {
+    const match = source?.find(item => item.driverId === driver.driverId);
+    if (match) {
+      const colour = PALETTE[match.constructorId] || fromName(match.constructorName);
+      if (colour) return colour;
+    }
+  }
+  return null;
+}
+function tintSessionDriver(cell, race, driver, isSprint = false) {
+  const colour = sessionTeamColor(race, driver, isSprint);
+  if (!colour) return;
+  cell.classList.add('f1-session-driver-tint');
+  cell.style.setProperty('--session-team-color', colour);
+}
 function sessionTitle(panel, label, demo) {
   // card() already creates an h2; add an unambiguous demo label beside it.
   const heading = elt('div', 'f1-session-heading');
@@ -686,6 +727,7 @@ function resultSession(race, isSprint = false) {
       td(number(item.points)));
     tr.children[1].classList.add('f1-session-name');
     tr.children[1].title = item.name || '';
+    tintSessionDriver(tr.children[1], race, item, isSprint);
     tr.children[2].classList.add('f1-session-team');
     tr.children[2].title = (item.constructorName || '') + (item.status ? ' · ' + item.status : '');
     body.append(tr);
@@ -725,6 +767,7 @@ function demoSession(race, name) {
     const nameCell = td(label);
     nameCell.classList.add('f1-session-name');
     nameCell.title = fullName;
+    tintSessionDriver(nameCell, race, entry.driver, name === 'Sprint-Qualifying');
     tr.append(td(i + 1), nameCell);
     if (qualifying) {
       tr.append(elt('td', 'f1-session-team', weekendTeam(race, entry.driver, name === 'Sprint-Qualifying')));
@@ -766,6 +809,7 @@ function qualifyingSession(race, name) {
     const nameCell = td(driverName);
     nameCell.classList.add('f1-session-name');
     nameCell.title = driverName;
+    tintSessionDriver(nameCell, race, result, isSprint);
     tr.append(td(result.position ?? result.status ?? '–'), nameCell,
       elt('td', 'f1-session-team', weekendTeam(race, result, isSprint)));
     for (const key of ['q1', 'q2', 'q3']) {
@@ -798,6 +842,7 @@ function practiceSession(race, name) {
     const nameCell = td(short);
     nameCell.classList.add('f1-session-name');
     nameCell.title = driverName;
+    tintSessionDriver(nameCell, race, result);
     const gap = typeof result.gap === 'number' ?
       (result.gap === 0 ? '–' : '+' + result.gap.toFixed(3)) :
       result.gap || '–';

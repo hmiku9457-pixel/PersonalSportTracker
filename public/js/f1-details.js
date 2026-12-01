@@ -1,4 +1,5 @@
 import { loadJson } from './data-loader.js';
+import { predictionSeason, predictionWeekend } from './f1-predictions.js';
 import { allDrivers, seriesFor, totalWeekendPoints, rankBounds, pointsRankAt, championshipGaps, funSessionChampionship } from './f1-utils.js';
 
 const picker = document.querySelector('#f1-season');
@@ -817,6 +818,12 @@ function renderSeason() {
   for (const name of ['FP1', 'FP2', 'FP3', 'Qualifying'])
     extra.append(panelFunChampionship(name));
   content.append(extra);
+  if (Number(season.year) >= 2023) content.append(predictionSeason(season, race => {
+    selectedRound = Number(race.round);
+    updateAddress();
+    render();
+    content.querySelector('.p1-predictions')?.scrollIntoView({block:'start'});
+  }));
   if (season.year <= 1990) {
     content.append(elt('p', 'f1-history-note',
       'Historische Wertungsregel: Bis 1990 konnten Streichresultate gelten. Der Linienchart zeigt aufsummierte erzielte Rennpunkte; die WM-Tabelle verwendet die offiziellen Wertungspunkte.'));
@@ -836,6 +843,7 @@ function renderGrandPrix(race) {
     sprint ? qualifyingSession(race, 'Sprint-Qualifying') : practiceSession(race, 'FP2'),
     sprint ? resultSession(race, true) : practiceSession(race, 'FP3'));
   content.append(heading, top, sessions);
+  if (Number(season.year) >= 2023) content.append(predictionWeekend(season, race));
 }
 
 function render() {

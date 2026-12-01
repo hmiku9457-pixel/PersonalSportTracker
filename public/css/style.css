@@ -1756,3 +1756,17 @@ tbody tr[class*="zone-"] td:first-child {
 .f1-session-table.f1-session-full-names td:nth-child(3) { text-align: right; }
 .f1-session-table.f1-session-full-names th:nth-child(n+4),
 .f1-session-table.f1-session-full-names td:nth-child(n+4) { width: 1%; }
+
+/* Team colours behind driver names in race-weekend classifications. */
+.f1-session-table td.f1-session-driver-tint {
+  background: color-mix(in srgb, var(--session-team-color) 25%, var(--card));
+  box-shadow: inset 3px 0 var(--session-team-color);
+  color: #f3f4f6;
+  padding-left: 9px;
+}
+.f1-session-table tbody tr:nth-child(even) td.f1-session-driver-tint {
+  background: color-mix(in srgb, var(--session-team-color) 25%, var(--card-alt));
+}
+.f1-session-table tbody tr:hover td.f1-session-driver-tint {
+  background: color-mix(in srgb, var(--session-team-color) 36%, var(--card-alt));
+}

@@ -141,6 +141,74 @@ export const predictions2026 = {
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-miami-gp-predictions",
     "savedAt": "2026-12-01T00:00:00.000Z"
   },
+  "5": {
+    "target": 9,
+    "picks": {
+      "Matt": {
+        "surprise": "George Russell",
+        "flop": "Kimi Antonelli",
+        "sprintPole": "russell",
+        "sprintWinner": "russell",
+        "pole": "russell",
+        "p3": "piastri",
+        "p2": "norris",
+        "p1": "antonelli",
+        "pwat": "gasly",
+        "crazy": "Kimi Antonelli gewinnt weder Q1, Q2, Q3 noch den GP",
+        "patreon": "Fernando Alonso in den Top 10 im Sprint oder GP"
+      },
+      "Tommy": {
+        "surprise": "Fernando Alonso",
+        "flop": "Charles Leclerc",
+        "sprintPole": "antonelli",
+        "sprintWinner": "piastri",
+        "pole": "norris",
+        "p3": "norris",
+        "p2": "piastri",
+        "p1": "russell",
+        "pwat": "bearman",
+        "crazy": "Kimi Antonelli nicht auf dem GP-Podium",
+        "patreon": "Ein Alpine in den Top 5 im Sprint oder GP"
+      }
+    },
+    "verdicts": {
+      "Matt": {
+        "surprise": false
+      }
+    },
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-canadian-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "6": {
+    "target": 5,
+    "picks": {
+      "Matt": {
+        "surprise": "Ferrari",
+        "flop": "Mercedes",
+        "pole": "hamilton",
+        "p3": "norris",
+        "p2": "hamilton",
+        "p1": "leclerc",
+        "pwat": "piastri",
+        "crazy": "Ein Fahrer der vier Topteams verpasst Q3",
+        "patreon": "Nico Hülkenberg holt seine ersten Punkte"
+      },
+      "Tommy": {
+        "surprise": "Esteban Ocon",
+        "flop": "Franco Colapinto",
+        "pole": "leclerc",
+        "p3": "hamilton",
+        "p2": "leclerc",
+        "p1": "norris",
+        "pwat": "russell",
+        "crazy": "Kein Mercedes auf dem Podium",
+        "patreon": "Der Sieger startet von P4 oder weiter hinten"
+      }
+    },
+    "verdicts": {},
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-monaco-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
   "7": {
     "target": 16,
     "picks": {
@@ -233,6 +301,36 @@ export const predictions2026 = {
     },
     "verdicts": {},
     "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-british-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "10": {
+    "target": 4,
+    "picks": {
+      "Matt": {
+        "surprise": "Max Verstappen",
+        "flop": "Arvid Lindblad",
+        "pole": "russell",
+        "p3": "max_verstappen",
+        "p2": "russell",
+        "p1": "antonelli",
+        "pwat": "leclerc",
+        "crazy": "Kein Racing Bull in Q3",
+        "patreon": "Alle Fahrer der vier Topteams beenden den GP"
+      },
+      "Tommy": {
+        "surprise": "Oliver Bearman",
+        "flop": "Isack Hadjar",
+        "pole": "leclerc",
+        "p3": "hamilton",
+        "p2": "leclerc",
+        "p1": "russell",
+        "pwat": "max_verstappen",
+        "crazy": "Racing Bulls ohne Punkte",
+        "patreon": "Mercedes-Doppelsieg"
+      }
+    },
+    "verdicts": {},
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-belgian-gp-predictions",
     "savedAt": "2026-12-01T00:00:00.000Z"
   }
 };

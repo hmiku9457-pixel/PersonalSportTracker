@@ -333,69 +333,69 @@ function panelChart() {
   commands.append(zoomControls);
   changeZoom(chartZoom);
   function drawPlot(width, height) {
-  const x1 = 48, x2 = Math.max(x1 + 1, width - 24), y1 = 20, y2 = Math.max(y1 + 1, height - 46);
-  const x = index => x1 + index / Math.max(1, plotted.length - 1) * (x2 - x1);
-  const y = score => y2 - score / maxY * (y2 - y1);
-  svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
-  svg.style.width = width + 'px';
-  svg.style.height = height + 'px';
-  svg.replaceChildren();
-  for (let tick = 0; tick <= 4; tick++) {
-    const score = maxY * tick / 4;
-    const yy = y(score);
-    svg.append(svgElt('line', { x1, x2, y1: yy, y2: yy, class: 'f1-chart-grid-line' }));
-    const axis = svgElt('text', { x: x1 - 10, y: yy + 4, class: 'f1-chart-label', 'text-anchor': 'end' });
-    axis.textContent = number(score);
-    svg.append(axis);
-  }
-  const step = Math.max(1, Math.ceil(plotted.length / Math.max(2, Math.min(24, Math.floor((x2 - x1) / 48)))));
-  plotted.forEach((race, index) => {
-    if (index % step !== 0 && index !== plotted.length - 1) return;
-    const label = svgElt('text', { x: x(index), y: y2 + 23, class: 'f1-chart-label', 'text-anchor': 'middle' });
-    label.textContent = 'R' + race.round;
-    svg.append(label);
-  });
-  for (const trace of traces) {
-    const driver = trace.driver;
-    const color = teamColor(driver);
-    const points = trace.points.map((point, i) => x(i) + ',' + y(point.cumulative)).join(' ');
-    const isFocused = focusId === driver.driverId;
-    const faded = focusId && !isFocused;
-    const line = svgElt('polyline', {
-      points, fill: 'none', stroke: color, 'stroke-width': isFocused ? 4 : 2,
-      opacity: faded ? 0.18 : 0.95, 'stroke-linecap': 'round', 'stroke-linejoin': 'round',
-      'stroke-dasharray': dashFor(driver) ?? 'none', class: 'f1-chart-line'
+    const x1 = 48, x2 = Math.max(x1 + 1, width - 24), y1 = 20, y2 = Math.max(y1 + 1, height - 46);
+    const x = index => x1 + index / Math.max(1, plotted.length - 1) * (x2 - x1);
+    const y = score => y2 - score / maxY * (y2 - y1);
+    svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
+    svg.style.width = width + 'px';
+    svg.style.height = height + 'px';
+    svg.replaceChildren();
+    for (let tick = 0; tick <= 4; tick++) {
+      const score = maxY * tick / 4;
+      const yy = y(score);
+      svg.append(svgElt('line', { x1, x2, y1: yy, y2: yy, class: 'f1-chart-grid-line' }));
+      const axis = svgElt('text', { x: x1 - 10, y: yy + 4, class: 'f1-chart-label', 'text-anchor': 'end' });
+      axis.textContent = number(score);
+      svg.append(axis);
+    }
+    const step = Math.max(1, Math.ceil(plotted.length / Math.max(2, Math.min(24, Math.floor((x2 - x1) / 48)))));
+    plotted.forEach((race, index) => {
+      if (index % step !== 0 && index !== plotted.length - 1) return;
+      const label = svgElt('text', { x: x(index), y: y2 + 23, class: 'f1-chart-label', 'text-anchor': 'middle' });
+      label.textContent = 'R' + race.round;
+      svg.append(label);
     });
-    svg.append(line);
-    // Wider, invisible hit-area for precise pointer/touch interaction.
-    const hit = svgElt('polyline', {
-      points, fill: 'none', stroke: 'transparent', 'stroke-width': 13,
-      class: 'f1-chart-hit', 'pointer-events': 'stroke'
-    });
-    hit.addEventListener('click', () => selectDriver(driver.driverId));
-    const title = svgElt('title');
-    title.textContent = driver.name + ' – select to highlight';
-    hit.append(title);
-    svg.append(hit);
-    trace.points.forEach((point, i) => {
-      const marker = svgElt('circle', {
-        cx: x(i), cy: y(point.cumulative), r: isFocused ? 4 : 2.6,
-        fill: color, opacity: faded ? 0.2 : 1, class: 'f1-chart-point',
-        tabindex: '0', role: 'button', 'aria-label': driver.name + ', ' + point.race.name +
-          ': ' + number(point.cumulative) + ' points'
+    for (const trace of traces) {
+      const driver = trace.driver;
+      const color = teamColor(driver);
+      const points = trace.points.map((point, i) => x(i) + ',' + y(point.cumulative)).join(' ');
+      const isFocused = focusId === driver.driverId;
+      const faded = focusId && !isFocused;
+      const line = svgElt('polyline', {
+        points, fill: 'none', stroke: color, 'stroke-width': isFocused ? 4 : 2,
+        opacity: faded ? 0.18 : 0.95, 'stroke-linecap': 'round', 'stroke-linejoin': 'round',
+        'stroke-dasharray': dashFor(driver) ?? 'none', class: 'f1-chart-line'
       });
-      const tooltip = svgElt('title');
-      tooltip.textContent = driver.name + ' · ' + point.race.name + ' · ' +
-        number(point.cumulative) + ' points · points rank ' +
-        pointsRankAt(season, point.index, driver.driverId, rows);
-      marker.append(tooltip);
-      marker.addEventListener('click', () => showChartReadout(driver, point));
-      marker.addEventListener('keydown', e => {
-        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showChartReadout(driver, point); }
+      svg.append(line);
+      // Wider, invisible hit-area for precise pointer/touch interaction.
+      const hit = svgElt('polyline', {
+        points, fill: 'none', stroke: 'transparent', 'stroke-width': 13,
+        class: 'f1-chart-hit', 'pointer-events': 'stroke'
       });
-      svg.append(marker);
-    });
-  }
+      hit.addEventListener('click', () => selectDriver(driver.driverId));
+      const title = svgElt('title');
+      title.textContent = driver.name + ' – select to highlight';
+      hit.append(title);
+      svg.append(hit);
+      trace.points.forEach((point, i) => {
+        const marker = svgElt('circle', {
+          cx: x(i), cy: y(point.cumulative), r: isFocused ? 4 : 2.6,
+          fill: color, opacity: faded ? 0.2 : 1, class: 'f1-chart-point',
+          tabindex: '0', role: 'button', 'aria-label': driver.name + ', ' + point.race.name +
+            ': ' + number(point.cumulative) + ' points'
+        });
+        const tooltip = svgElt('title');
+        tooltip.textContent = driver.name + ' · ' + point.race.name + ' · ' +
+          number(point.cumulative) + ' points · points rank ' +
+          pointsRankAt(season, point.index, driver.driverId, rows);
+        marker.append(tooltip);
+        marker.addEventListener('click', () => showChartReadout(driver, point));
+        marker.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showChartReadout(driver, point); }
+        });
+        svg.append(marker);
+      });
+    }
   }
   graph.append(svg);
   panel.append(graph);
@@ -415,7 +415,8 @@ function panelChart() {
     const overhead = panel.getBoundingClientRect().height - graph.getBoundingClientRect().height;
     const preferred = Math.min(340, Math.max(180, graph.clientWidth * 340 / naturalWidth));
     const budget = desktop && lastRow ? lastRow.getBoundingClientRect().bottom - panel.getBoundingClientRect().top - overhead : preferred;
-    const height = Math.max(1, Math.floor(Math.min(preferred, budget)));
+    const scrollbarHeight = Math.max(0, graph.offsetHeight - graph.clientHeight);
+    const height = Math.max(1, Math.floor(Math.min(preferred, budget - scrollbarHeight)));
     const width = Math.max(100, Math.round(graph.clientWidth * chartZoom / 100));
     if (width === lastWidth && height === lastHeight) return;
     lastWidth = width; lastHeight = height;

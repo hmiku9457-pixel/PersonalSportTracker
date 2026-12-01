@@ -956,9 +956,22 @@ tbody tr[class*="zone-"] td:first-child {
 .f1-gp-heading { padding: 4px 2px 0; }
 .f1-gp-heading h2 { margin: 0 0 5px; font-size: 1.2rem; }
 .f1-gp-heading p { margin: 0; }
-.f1-gp-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
-.f1-gp-sessions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
-.f1-gp-top > *, .f1-gp-sessions > * { min-width: 0; }
+.f1-gp-grid {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  /* One shared grid gives every row the height of the tallest card,
+     including when the forecast or historical podium arrives asynchronously. */
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+  gap: 16px;
+}
+.f1-gp-grid > .f1-detail-card {
+  min-width: 0;
+  width: 100%;
+  align-self: stretch;
+}
 .f1-session-meta { margin: -5px 0 12px !important; font-size: .76rem; }
 .f1-session-heading { display: flex; align-items: center; gap: 9px; margin-bottom: 12px; }
 .f1-session-heading h2 { margin: 0; }
@@ -982,26 +995,13 @@ tbody tr[class*="zone-"] td:first-child {
 .f1-session-table .f1-session-name abbr { text-decoration: none; cursor: help; }
 .f1-session-table .f1-session-time { white-space: nowrap; }
 .f1-session-table .f1-session-status { max-width: 100px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.f1-gp-sessions .f1-detail-card { padding: 14px 12px; }
-.f1-gp-sessions .f1-session-table { font-size: .75rem; }
-.f1-gp-sessions .f1-session-table th, .f1-gp-sessions .f1-session-table td { padding: 7px 3px; }
 
 @media (max-width: 1080px) {
   .f1-season-columns { grid-template-columns: minmax(0, 1fr); }
   .f1-season-extra { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 850px) {
-  .f1-gp-top { grid-template-columns: minmax(0, 1fr); }
-  .f1-gp-sessions {
-    grid-auto-flow: column;
-    grid-auto-columns: minmax(270px, 80%);
-    grid-template-columns: none;
-    overflow-x: auto;
-    padding-bottom: 8px;
-    scroll-snap-type: x proximity;
-    overscroll-behavior-x: contain;
-  }
-  .f1-gp-sessions > * { scroll-snap-align: start; }
+  .f1-gp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 620px) {
   .f1-detail__header { padding: 10px 10px 5px; }
@@ -1018,7 +1018,8 @@ tbody tr[class*="zone-"] td:first-child {
   .f1-gp-circle { width: 36px; height: 36px; font-size: 19px; }
   .f1-gp-label { max-width: 56px; font-size: .62rem; }
   .f1-season-extra { grid-template-columns: minmax(0, 1fr); }
-  .f1-gp-sessions { grid-auto-columns: minmax(270px, 91%); gap: 10px; }
+  /* On narrow phones, avoid unnecessary blank space in a single column. */
+  .f1-gp-grid { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; gap: 10px; }
   .f1-gp-heading h2 { font-size: 1.05rem; }
 }
 

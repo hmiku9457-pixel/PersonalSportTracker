@@ -1,5 +1,5 @@
 // P1 Prediction Championship — personal, manually maintained race predictions.
-import { predictions2026 } from './f1-predictions-2026.js';
+import { predictions2026, legacyPredictionTranslations } from './f1-predictions-2026.js';
 export function scoreWeekend(race, entry) {
   const people = ['Matt','Tommy'];
   const sprint = Boolean(race.sprintDate);
@@ -58,7 +58,7 @@ function select(options,value,label) {const s=el('select');s.setAttribute('aria-
 function wrapTable(table,extra='') {const w=el('div',undefined,'p1-table-viewport '+extra);w.tabIndex=0;w.setAttribute('role','region');w.setAttribute('aria-label',table.getAttribute('aria-label')||'Prediction-Tabelle');w.append(table);return w;}
 function table(headers,kind,label) {const t=el('table',undefined,'p1-table '+kind);t.setAttribute('aria-label',label);const cols=el('colgroup');headers.forEach(()=>cols.append(el('col')));t.append(cols);const head=t.createTHead().insertRow();headers.forEach(h=>{const th=el('th',h);th.scope='col';head.append(th);});return [t,t.createTBody()];}
 function cell(tr,value) {const td=tr.insertCell();if(value instanceof Node)td.append(value);else td.textContent=value;return td;}
-function savedEntry(data,season,race) {const local=seasonData(data,season)[String(race.round)];return local ?? (Number(season.year)===2026?predictions2026[String(race.round)]:null) ?? {};}
+function savedEntry(data,season,race) {const local=seasonData(data,season)[String(race.round)];const entry=local ?? (Number(season.year)===2026?predictions2026[String(race.round)]:null) ?? {};if(!local||Number(season.year)!==2026)return entry;const translated=JSON.parse(JSON.stringify(entry));for(const p of PEOPLE)for(const key of ['crazy','patreon']){const old=translated.picks?.[p]?.[key];if(typeof old==='string'&&Object.hasOwn(legacyPredictionTranslations,old))translated.picks[p][key]=legacyPredictionTranslations[old];}return translated;}
 function fmt(n) {return n.toLocaleString('de-DE',{maximumFractionDigits:2});}
 function errorCard(card,e) {card.append(el('p',e.message,'f1-muted'));return card;}
 function input(text,label) {const n=el('input');n.type='text';n.value=text||'';n.setAttribute('aria-label',label);n.style.width='100%';return n;}
@@ -75,7 +75,6 @@ export function predictionWeekend(season,race) {
   for(const p of PEOPLE){draft.picks[p]||={};draft.verdicts[p]||={};draft.weights[p]||={};draft.overrides[p]||={};}
   const note=el('p','Matt und Tommy · Tipps manuell erfassen und speichern. Platzierungen werden aus importierten Ergebnissen berechnet.','f1-muted');
   note.classList.add('p1-intro');card.append(note);
-  if(entry.source){const p=el('p',undefined,'p1-intro f1-muted');p.append(document.createTextNode('Nachgetragene Tipps'));try{const url=new URL(entry.source);if(url.protocol==='https:'){const source=el('a','Quelle');source.href=url.href;source.target='_blank';source.rel='noopener noreferrer';p.append(document.createTextNode(' · '),source);}}catch{}card.append(p);if(entry.sourceNote)card.append(el('p',entry.sourceNote,'p1-intro f1-muted'));}
   const target=select([['','–'],...Array.from({length:19},(_,i)=>[String(i+4),'P'+(i+4)])],draft.target,'P-WAT Zielplatzierung');
   const targetLabel=el('label','P-WAT Zielplatzierung: ','p1-target');targetLabel.append(target);card.append(targetLabel);
   const [t,body]=table(['Kategorie','Matt · Tipp','Pkt.','Tommy · Tipp','Pkt.'],'p1-prediction-form','Vorhersagen von Matt und Tommy');
@@ -92,7 +91,7 @@ export function predictionWeekend(season,race) {
       if(type==='manual'){
         control=input(draft.picks[p][key],p+' '+label);
         if(key==='crazy'||key==='patreon'){control=el('textarea');control.rows=2;control.value=draft.picks[p][key]||'';control.setAttribute('aria-label',p+' '+label);}
-        control.placeholder='Vorhersage eingeben …';
+        control.placeholder='Enter prediction …';
         if(key==='surprise'||key==='flop'){
           const list=el('datalist');list.id='p1-'+p+'-'+key;for(const [,name] of drivers.slice(1)){const o=el('option');o.value=name;list.append(o);}for(const team of season.constructors||[]){const o=el('option');o.value=team.name;list.append(o);}control.setAttribute('list',list.id);box.append(list);
         }

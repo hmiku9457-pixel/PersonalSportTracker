@@ -1,6 +1,6 @@
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { fetchCompleteSeason, updateCurrentSeason, toOverview } from './season.mjs';
+import { fetchCompleteSeason, updateCurrentSeason, toOverview, backfillFinishTimes, needsFinishTimes } from './season.mjs';
 import { updatePracticeSeason } from './practice.mjs';
 
 const BEGIN = 1950;
@@ -34,11 +34,31 @@ export async function refreshF1Archive({ dataDir, competition, year = new Date()
     } catch (error) {
       console.warn('OpenF1 practice update failed; keeping existing race data:', error.message);
     }
+    if (needsFinishTimes(season)) {
+      try { season = await backfillFinishTimes(season); }
+      catch (error) { console.warn('Current season timing backfill failed; existing results kept:', error.message); }
+    }
     await saveIfChanged(currentPath, season);
   } catch (error) {
     if (!saved) throw error;
     console.warn('F1 season update failed; preserving last stored season:', error.message);
     season = saved;
+  }
+
+  // Supplement one already archived historical season per run. Current season
+  // timing is prioritised; already enriched seasons are not downloaded again.
+  const archivedYears = (await readdir(directory)).filter(name => /^\d{4}\.json$/.test(name))
+    .map(name => Number(name.slice(0, 4))).filter(y => y < year).sort((a, b) => b - a);
+  for (const archivedYear of archivedYears) {
+    const path = file(directory, archivedYear);
+    const archive = await readJson(path);
+    if (!archive || !needsFinishTimes(archive)) continue;
+    try {
+      await saveIfChanged(path, await backfillFinishTimes(archive));
+    } catch (error) {
+      console.warn('Historical timing backfill failed for ' + archivedYear + ':', error.message);
+    }
+    break;
   }
 
   // A bounded, resumable, one-time import. Newest years appear first.

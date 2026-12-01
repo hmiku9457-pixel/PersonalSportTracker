@@ -693,11 +693,11 @@ function sessionTeamColor(race, driver, isSprint = false) {
   }
   return null;
 }
-function tintSessionDriver(cell, race, driver, isSprint = false) {
+function tintSessionRow(row, race, driver, isSprint = false) {
   const colour = sessionTeamColor(race, driver, isSprint);
   if (!colour) return;
-  cell.classList.add('f1-session-driver-tint');
-  cell.style.setProperty('--session-team-color', colour);
+  row.classList.add('f1-session-team-tint');
+  row.style.setProperty('--session-team-color', colour);
 }
 function sessionTitle(panel, label, demo) {
   // card() already creates an h2; add an unambiguous demo label beside it.
@@ -706,6 +706,27 @@ function sessionTitle(panel, label, demo) {
   heading.append(title);
   if (demo) heading.append(elt('span', 'f1-demo-badge', 'DEMO'));
   panel.prepend(heading);
+}
+function raceFinishGap(item, winner) {
+  const status = String(item.status || '').trim();
+  const pos = String(item.positionText ?? item.position ?? '');
+  if (!/^\d+$/.test(pos)) {
+    const labels = { R: 'DNF', D: 'DSQ', E: 'EXC', W: 'WD', F: 'DNQ', N: 'NC' };
+    return labels[pos] || status || '–';
+  }
+  if (Number(item.position) === 1) return item.finishTime || '–';
+  if (/^\+?\s*\d+\s+laps?$/i.test(status)) return status.startsWith('+') ? status : '+' + status;
+  if (item.finishTime && /^\+/.test(item.finishTime)) return item.finishTime;
+  if (Number.isFinite(item.lapsCompleted) && Number.isFinite(winner?.lapsCompleted) &&
+      winner.lapsCompleted > item.lapsCompleted && /^\d+$/.test(pos)) {
+    const laps = winner.lapsCompleted - item.lapsCompleted;
+    return '+' + laps + (laps === 1 ? ' lap' : ' laps');
+  }
+  if (Number.isFinite(item.finishMillis) && Number.isFinite(winner?.finishMillis) &&
+      item.finishMillis >= winner.finishMillis) {
+    return '+' + ((item.finishMillis - winner.finishMillis) / 1000).toFixed(3) + 's';
+  }
+  return status && !/^finished$/i.test(status) ? status : '–';
 }
 function resultSession(race, isSprint = false) {
   const title = isSprint ? 'Sprint race' : 'Race';
@@ -718,16 +739,17 @@ function resultSession(race, isSprint = false) {
     panel.append(elt('p', 'f1-muted', 'No result recorded yet.'));
     return panel;
   }
-  const { wrap, body } = sessionTable(['#', 'Driver', 'Team', 'Pts']);
+  const { wrap, body } = sessionTable(['#', 'Driver', 'Team', 'Time / Gap', 'Pts']);
+  const winner = items.find(item => Number(item.position) === 1);
   wrap.firstElementChild.classList.add('f1-session-full-names');
   for (const item of items) {
     const tr = elt('tr');
     const position = item.positionText || item.position || '–';
     tr.append(td(position), td(item.name || item.driverId), td(item.constructorName || '–'),
-      td(number(item.points)));
+      elt('td', 'f1-session-time', raceFinishGap(item, winner)), td(number(item.points)));
     tr.children[1].classList.add('f1-session-name');
     tr.children[1].title = item.name || '';
-    tintSessionDriver(tr.children[1], race, item, isSprint);
+    tintSessionRow(tr, race, item, isSprint);
     tr.children[2].classList.add('f1-session-team');
     tr.children[2].title = (item.constructorName || '') + (item.status ? ' · ' + item.status : '');
     body.append(tr);
@@ -767,7 +789,7 @@ function demoSession(race, name) {
     const nameCell = td(label);
     nameCell.classList.add('f1-session-name');
     nameCell.title = fullName;
-    tintSessionDriver(nameCell, race, entry.driver, name === 'Sprint-Qualifying');
+    tintSessionRow(tr, race, entry.driver, name === 'Sprint-Qualifying');
     tr.append(td(i + 1), nameCell);
     if (qualifying) {
       tr.append(elt('td', 'f1-session-team', weekendTeam(race, entry.driver, name === 'Sprint-Qualifying')));
@@ -809,7 +831,7 @@ function qualifyingSession(race, name) {
     const nameCell = td(driverName);
     nameCell.classList.add('f1-session-name');
     nameCell.title = driverName;
-    tintSessionDriver(nameCell, race, result, isSprint);
+    tintSessionRow(tr, race, result, isSprint);
     tr.append(td(result.position ?? result.status ?? '–'), nameCell,
       elt('td', 'f1-session-team', weekendTeam(race, result, isSprint)));
     for (const key of ['q1', 'q2', 'q3']) {
@@ -842,7 +864,7 @@ function practiceSession(race, name) {
     const nameCell = td(short);
     nameCell.classList.add('f1-session-name');
     nameCell.title = driverName;
-    tintSessionDriver(nameCell, race, result);
+    tintSessionRow(tr, race, result);
     const gap = typeof result.gap === 'number' ?
       (result.gap === 0 ? '–' : '+' + result.gap.toFixed(3)) :
       result.gap || '–';

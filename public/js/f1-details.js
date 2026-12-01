@@ -1,5 +1,6 @@
 import { loadJson } from './data-loader.js';
 import { predictionSeason, predictionWeekend } from './f1-predictions.js';
+import { weekendInfo } from './f1-weekend.js';
 import { allDrivers, seriesFor, totalWeekendPoints, rankBounds, pointsRankAt, championshipGaps, funSessionChampionship } from './f1-utils.js';
 
 const picker = document.querySelector('#f1-season');
@@ -836,7 +837,7 @@ function renderGrandPrix(race) {
     elt('p', 'f1-muted', venueName(race) + ' · ' + race.country +
       ' · ' + weekendDate(race.date) + (race.sprintDate ? ' · Sprint weekend' : '')));
   const top = elt('div', 'f1-gp-top');
-  top.append(resultSession(race), qualifyingSession(race, 'Qualifying'));
+  top.append(resultSession(race), qualifyingSession(race, 'Qualifying'), weekendInfo(season, race));
   const sessions = elt('div', 'f1-gp-sessions');
   const sprint = Boolean(race.sprintDate);
   sessions.append(practiceSession(race, 'FP1'),

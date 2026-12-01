@@ -75,7 +75,7 @@ export function predictionWeekend(season,race) {
   for(const p of PEOPLE){draft.picks[p]||={};draft.verdicts[p]||={};draft.weights[p]||={};draft.overrides[p]||={};}
   const note=el('p','Matt und Tommy · Tipps manuell erfassen und speichern. Platzierungen werden aus importierten Ergebnissen berechnet.','f1-muted');
   note.classList.add('p1-intro');card.append(note);
-  if(entry.source){const source=el('a','Quelle: Prediction-Podcast');source.href=entry.source;source.target='_blank';source.rel='noopener noreferrer';const p=el('p',undefined,'p1-intro f1-muted');p.append(document.createTextNode('Nachgetragene Tipps · '),source);card.append(p);}
+  if(entry.source){const p=el('p',undefined,'p1-intro f1-muted');p.append(document.createTextNode('Nachgetragene Tipps'));try{const url=new URL(entry.source);if(url.protocol==='https:'){const source=el('a','Quelle');source.href=url.href;source.target='_blank';source.rel='noopener noreferrer';p.append(document.createTextNode(' · '),source);}}catch{}card.append(p);if(entry.sourceNote)card.append(el('p',entry.sourceNote,'p1-intro f1-muted'));}
   const target=select([['','–'],...Array.from({length:19},(_,i)=>[String(i+4),'P'+(i+4)])],draft.target,'P-WAT Zielplatzierung');
   const targetLabel=el('label','P-WAT Zielplatzierung: ','p1-target');targetLabel.append(target);card.append(targetLabel);
   const [t,body]=table(['Kategorie','Matt · Tipp','Pkt.','Tommy · Tipp','Pkt.'],'p1-prediction-form','Vorhersagen von Matt und Tommy');

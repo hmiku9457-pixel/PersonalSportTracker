@@ -805,26 +805,55 @@ function panelFunChampionship(type) {
 
 function renderSeason() {
   content.className = 'f1-detail-grid f1-view-season';
+  const heading = elt('div', 'f1-gp-heading f1-season-heading');
+  const headingText = elt('div', 'f1-gp-heading-text');
+  headingText.append(elt('h2', '', 'Season ' + season.year));
+  const nav = elt('nav', 'f1-gp-card-nav f1-season-card-nav');
+  nav.setAttribute('aria-label', 'Season card navigation');
+  heading.append(headingText, nav);
+
+  function addCard(key, label, panel, container) {
+    panel.id = 'f1-season-card-' + key;
+    panel.classList.add('f1-gp-navigable');
+    const control = elt('div', 'f1-gp-card-control');
+    const link = elt('a', 'f1-gp-card-link', label);
+    link.href = '#' + panel.id;
+    link.title = 'Jump to ' + label;
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      jumpToF1Card(panel);
+    });
+    control.append(link);
+    nav.append(control);
+    container.append(panel);
+  }
+
   const columns = elt('div', 'f1-season-columns');
   const left = elt('div', 'f1-season-column');
   const right = elt('div', 'f1-season-column');
-  left.append(panelStandings('drivers'), panelStandings('constructors'));
-  right.append(panelChart(), panelMatrix());
+  addCard('drivers', 'Drivers’ Championship', panelStandings('drivers'), left);
+  addCard('constructors', 'Constructors’ Championship', panelStandings('constructors'), left);
+  addCard('points', 'Points progression', panelChart(), right);
+  addCard('weekends', 'Points per race weekend', panelMatrix(), right);
   columns.append(left, right);
-  content.append(columns,
+  content.append(heading, columns,
     elt('h2', 'f1-season-extra-title', 'Unofficial Championships'),
     elt('p', 'f1-muted f1-season-extra-info',
       'Separate standings for FP1, FP2, FP3 and qualifying · Points per session: 25–18–15–12–10–8–6–4–2–1 · No official championship points.'));
   const extra = elt('div', 'f1-season-extra');
-  for (const name of ['FP1', 'FP2', 'FP3', 'Qualifying'])
-    extra.append(panelFunChampionship(name));
+  for (const name of ['FP1', 'FP2', 'FP3', 'Qualifying']) {
+    addCard(name.toLowerCase(), name + ' Championship', panelFunChampionship(name), extra);
+  }
   content.append(extra);
-  if (Number(season.year) >= 2026) content.append(predictionSeason(season, race => {
-    selectedRound = Number(race.round);
-    updateAddress();
-    render();
-    content.querySelector('.p1-predictions')?.scrollIntoView({block:'start'});
-  }));
+  if (Number(season.year) >= 2026) {
+    addCard('predictions', 'P1 Predictions', predictionSeason(season, race => {
+      selectedRound = Number(race.round);
+      updateAddress();
+      render();
+      const panel = content.querySelector('.p1-predictions');
+      if (panel && !panel.hidden) jumpToF1Card(panel);
+    }), content);
+  }
   if (season.year <= 1990) {
     content.append(elt('p', 'f1-history-note',
       'Historical scoring rule: Until 1990, dropped results could apply. The line chart shows cumulative race points earned; championship standings use official points.'));
@@ -844,7 +873,7 @@ function rememberGpVisibility(key, visible) {
   try { localStorage.setItem(GP_VISIBILITY_KEY, JSON.stringify(gpVisibility)); }
   catch { /* The preference still works for the current page. */ }
 }
-function jumpToGpCard(panel) {
+function jumpToF1Card(panel) {
   const title = panel.querySelector('h2') || panel;
   title.tabIndex = -1;
   title.focus({ preventScroll: true });
@@ -921,7 +950,7 @@ function renderGrandPrix(race) {
     link.addEventListener('click', event => {
       event.preventDefault();
       if (panel.hidden) setVisible(true);
-      jumpToGpCard(panel);
+      jumpToF1Card(panel);
     });
     control.append(link, toggle);
     nav.append(control);

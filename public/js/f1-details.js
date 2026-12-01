@@ -648,6 +648,16 @@ function sessionTable(headers) {
   wrap.append(result);
   return { wrap, body };
 }
+function weekendTeam(race, driver, isSprint = false) {
+  const sources = isSprint ? [race.sprintResults, race.results] : [race.results, race.sprintResults];
+  for (const source of sources) {
+    const match = source?.find(item => item.driverId === driver.driverId && item.constructorName);
+    if (match) return match.constructorName;
+  }
+  if (driver.constructorName) return driver.constructorName;
+  if (driver.constructorId) return teamName(driver.constructorId);
+  return '–';
+}
 function sessionTitle(panel, label, demo) {
   // card() already creates an h2; add an unambiguous demo label beside it.
   const heading = elt('div', 'f1-session-heading');
@@ -668,6 +678,7 @@ function resultSession(race, isSprint = false) {
     return panel;
   }
   const { wrap, body } = sessionTable(['#', 'Driver', 'Team', 'Pts']);
+  wrap.firstElementChild.classList.add('f1-session-full-names');
   for (const item of items) {
     const tr = elt('tr');
     const position = item.positionText || item.position || '–';
@@ -675,7 +686,7 @@ function resultSession(race, isSprint = false) {
       td(number(item.points)));
     tr.children[1].classList.add('f1-session-name');
     tr.children[1].title = item.name || '';
-    tr.children[2].classList.add('f1-session-status');
+    tr.children[2].classList.add('f1-session-team');
     tr.children[2].title = (item.constructorName || '') + (item.status ? ' · ' + item.status : '');
     body.append(tr);
   }
@@ -700,21 +711,23 @@ function demoSession(race, name) {
   })).sort((a, b) => a.order - b.order);
   const shortColumn = name !== 'Qualifying' && name !== 'Sprint-Qualifying';
   const headers = qualifying ?
-    ['#', 'Driver', name === 'Qualifying' ? 'Q1' : 'SQ1',
+    ['#', 'Driver', 'Team', name === 'Qualifying' ? 'Q1' : 'SQ1',
       name === 'Qualifying' ? 'Q2' : 'SQ2',
       name === 'Qualifying' ? 'Q3' : 'SQ3'] :
     ['#', 'Driver', 'Time', 'Gap'];
   const { wrap, body } = sessionTable(headers);
+  if (qualifying) wrap.firstElementChild.classList.add('f1-session-full-names');
   ranked.forEach((entry, i) => {
     const tr = elt('tr');
     const fullName = entry.driver.name || entry.driver.driverId;
     const label = shortColumn ? (entry.driver.shortName || entry.driver.familyName || fullName) :
-      (entry.driver.familyName || entry.driver.name || entry.driver.driverId);
+      fullName;
     const nameCell = td(label);
     nameCell.classList.add('f1-session-name');
     nameCell.title = fullName;
     tr.append(td(i + 1), nameCell);
     if (qualifying) {
+      tr.append(elt('td', 'f1-session-team', weekendTeam(race, entry.driver, name === 'Sprint-Qualifying')));
       for (let phase = 0; phase < 3; phase++) {
         const cutoff = phase === 0 ? ranked.length : phase === 1 ? 15 : 10;
         tr.append(td(i < cutoff ? lapTime(demoMillis(race, name, i, phase)) : '–'));
@@ -743,16 +756,18 @@ function qualifyingSession(race, name) {
   panel.append(elt('p', 'f1-muted f1-session-meta',
     'OpenF1 · Official session classification and best segment times'));
   const isSprint = name === 'Sprint-Qualifying';
-  const headings = isSprint ? ['#', 'Driver', 'SQ1', 'SQ2', 'SQ3'] :
-    ['#', 'Driver', 'Q1', 'Q2', 'Q3'];
+  const headings = isSprint ? ['#', 'Driver', 'Team', 'SQ1', 'SQ2', 'SQ3'] :
+    ['#', 'Driver', 'Team', 'Q1', 'Q2', 'Q3'];
   const { wrap, body } = sessionTable(headings);
+  wrap.firstElementChild.classList.add('f1-session-full-names');
   for (const result of session.results) {
     const tr = elt('tr');
     const driverName = result.name || result.shortName || 'Driver #' + result.driverNumber;
-    const nameCell = td(result.shortName || driverName);
+    const nameCell = td(driverName);
     nameCell.classList.add('f1-session-name');
     nameCell.title = driverName;
-    tr.append(td(result.position ?? result.status ?? '–'), nameCell);
+    tr.append(td(result.position ?? result.status ?? '–'), nameCell,
+      elt('td', 'f1-session-team', weekendTeam(race, result, isSprint)));
     for (const key of ['q1', 'q2', 'q3']) {
       const time = result[key];
       tr.append(td(time > 0 ? lapTime(Math.round(time * 1000)) : '–'));

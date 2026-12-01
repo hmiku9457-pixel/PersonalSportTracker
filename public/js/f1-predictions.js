@@ -1,4 +1,5 @@
 // P1 Prediction Championship — personal, manually maintained race predictions.
+import { predictions2026 } from './f1-predictions-2026.js';
 export function scoreWeekend(race, entry) {
   const people = ['Matt','Tommy'];
   const sprint = Boolean(race.sprintDate);
@@ -57,7 +58,7 @@ function select(options,value,label) {const s=el('select');s.setAttribute('aria-
 function wrapTable(table,extra='') {const w=el('div',undefined,'p1-table-viewport '+extra);w.tabIndex=0;w.setAttribute('role','region');w.setAttribute('aria-label',table.getAttribute('aria-label')||'Prediction-Tabelle');w.append(table);return w;}
 function table(headers,kind,label) {const t=el('table',undefined,'p1-table '+kind);t.setAttribute('aria-label',label);const cols=el('colgroup');headers.forEach(()=>cols.append(el('col')));t.append(cols);const head=t.createTHead().insertRow();headers.forEach(h=>{const th=el('th',h);th.scope='col';head.append(th);});return [t,t.createTBody()];}
 function cell(tr,value) {const td=tr.insertCell();if(value instanceof Node)td.append(value);else td.textContent=value;return td;}
-function savedEntry(data,season,race) {return seasonData(data,season)[String(race.round)]||{};}
+function savedEntry(data,season,race) {const local=seasonData(data,season)[String(race.round)];return local ?? (Number(season.year)===2026?predictions2026[String(race.round)]:null) ?? {};}
 function fmt(n) {return n.toLocaleString('de-DE',{maximumFractionDigits:2});}
 function errorCard(card,e) {card.append(el('p',e.message,'f1-muted'));return card;}
 function input(text,label) {const n=el('input');n.type='text';n.value=text||'';n.setAttribute('aria-label',label);n.style.width='100%';return n;}
@@ -74,6 +75,7 @@ export function predictionWeekend(season,race) {
   for(const p of PEOPLE){draft.picks[p]||={};draft.verdicts[p]||={};draft.weights[p]||={};draft.overrides[p]||={};}
   const note=el('p','Matt und Tommy · Tipps manuell erfassen und speichern. Platzierungen werden aus importierten Ergebnissen berechnet.','f1-muted');
   note.classList.add('p1-intro');card.append(note);
+  if(entry.source){const source=el('a','Quelle: Prediction-Podcast');source.href=entry.source;source.target='_blank';source.rel='noopener noreferrer';const p=el('p',undefined,'p1-intro f1-muted');p.append(document.createTextNode('Nachgetragene Tipps · '),source);card.append(p);}
   const target=select([['','–'],...Array.from({length:19},(_,i)=>[String(i+4),'P'+(i+4)])],draft.target,'P-WAT Zielplatzierung');
   const targetLabel=el('label','P-WAT Zielplatzierung: ','p1-target');targetLabel.append(target);card.append(targetLabel);
   const [t,body]=table(['Kategorie','Matt · Tipp','Pkt.','Tommy · Tipp','Pkt.'],'p1-prediction-form','Vorhersagen von Matt und Tommy');
@@ -109,7 +111,7 @@ export function predictionWeekend(season,race) {
   const total=body.insertRow();total.classList.add('p1-total-row');cell(total,'Gesamt');for(const p of PEOPLE){cell(total,p);totals[p]=cell(total,'0');}
   card.append(wrapTable(t));
   target.addEventListener('change',()=>{draft.target=target.value;refresh();});
-  const message=el('p',entry.savedAt?'Gespeichert: '+new Date(entry.savedAt).toLocaleString('de-DE'):'Noch nicht gespeichert.','f1-muted');message.setAttribute('role','status');
+  const message=el('p',entry.savedAt?(seasonData(data,season)[String(race.round)]?'Gespeichert: '+new Date(entry.savedAt).toLocaleString('de-DE'):'Aus Archiv geladen · lokal bearbeitbar'):'Noch nicht gespeichert.','f1-muted');message.setAttribute('role','status');
   const save=action('Predictions speichern',()=>{
     for(const p of PEOPLE){const podium=['p1','p2','p3'].map(k=>draft.picks[p][k]).filter(Boolean);if(new Set(podium).size!==podium.length){message.textContent=p+': P1, P2 und P3 müssen unterschiedlich sein.';return;}}
     if(PEOPLE.some(p=>draft.picks[p].pwat)&&!draft.target){message.textContent='Bitte zuerst die P-WAT Zielplatzierung auswählen.';return;}
@@ -124,15 +126,15 @@ export function predictionSeason(season,onOpenRace) {
   const rounds=season.races||[];
   const totals=Object.fromEntries(PEOPLE.map(p=>[p,{points:0,pending:0,rounds:0}]));
   const [t,body]=table(['Rennen','Matt','Tommy','Status'],'p1-weekends-table','Punkte je Rennwochenende'); 
-  for(const r of rounds){const entry=savedEntry(data,season,r);const scored=scoreWeekend(r,entry).out;const tr=body.insertRow();const raceLink=action('R'+r.round+' · '+r.name,()=>onOpenRace(r));raceLink.classList.add('p1-race-link');cell(tr,raceLink);for(const p of PEOPLE){const x=scored[p];totals[p].points+=x.total;totals[p].pending+=x.pending;totals[p].rounds+=x.entered?1:0;cell(tr,x.entered?fmt(x.total):'–');}const pending=PEOPLE.reduce((a,p)=>a+scored[p].pending,0);cell(tr,!entry.savedAt?'Nicht erfasst':pending?pending+' offen':'Gespeichert');}
+  for(const r of rounds){const entry=savedEntry(data,season,r);const scored=scoreWeekend(r,entry).out;const tr=body.insertRow();const raceLink=action('R'+r.round+' · '+r.name,()=>onOpenRace(r));raceLink.classList.add('p1-race-link');cell(tr,raceLink);for(const p of PEOPLE){const x=scored[p];totals[p].points+=x.total;totals[p].pending+=x.pending;totals[p].rounds+=x.entered?1:0;cell(tr,x.entered?fmt(x.total):'–');}const pending=PEOPLE.reduce((a,p)=>a+scored[p].pending,0);const expected=scoreWeekend(r,entry).fields.length*PEOPLE.length;const entered=PEOPLE.reduce((a,p)=>a+scored[p].entered,0);cell(tr,!entered?'Nicht erfasst':entered<expected?'Teilweise · '+entered+'/'+expected:pending?pending+' offen':'Gespeichert');}
   const [st,sb]=table(['#','Teilnehmer','Punkte','Rückstand','Rennen erfasst','Offene Tipps'],'p1-championship-table','Prediction Championship Gesamtwertung');
   const ranked=[...PEOPLE].sort((a,b)=>totals[b].points-totals[a].points);
   ranked.forEach((p,i)=>{const tr=sb.insertRow();cell(tr,i===1&&totals[p].points===totals[ranked[0]].points?'1=':String(i+1));cell(tr,p);cell(tr,fmt(totals[p].points));cell(tr,totals[p].points===totals[ranked[0]].points?'–':'−'+fmt(totals[ranked[0]].points-totals[p].points));cell(tr,String(totals[p].rounds));cell(tr,String(totals[p].pending));});
-  const layout=el('div',undefined,'p1-season-layout');const standings=el('div');standings.append(el('h3','Gesamtwertung'),wrapTable(st));const weekends=el('div');weekends.append(el('h3','Punkte je Rennwochenende'),wrapTable(t,'p1-weekends-viewport'));layout.append(standings,weekends);card.append(el('p','Manuelle Tipps je Grand Prix · automatische Platzierungswertung · nur gespeicherte Tipps zählen.','f1-muted p1-intro'),layout);
+  const layout=el('div',undefined,'p1-season-layout');const standings=el('div');standings.append(el('h3','Gesamtwertung'),wrapTable(st));const weekends=el('div');weekends.append(el('h3','Punkte je Rennwochenende'),wrapTable(t,'p1-weekends-viewport'));layout.append(standings,weekends);card.append(el('p','Manuelle Tipps und nachgetragene Podcast-Tipps · automatische Platzierungswertung · Zwischenstand bei fehlenden Tipps oder Entscheidungen.','f1-muted p1-intro'),layout);
   const tools=el('div',undefined,'p1-actions');
   const message=el('p','Speicherung nur in diesem Browser; für Gerätewechsel JSON exportieren/importieren.','f1-muted');message.setAttribute('role','status');
   const file=el('input');file.type='file';file.accept='.json,application/json';file.hidden=true;
-  tools.append(action('JSON exportieren',()=>{try{const blob=new Blob([JSON.stringify(read(),null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=el('a');a.href=url;a.download='p1-predictions.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){message.textContent=e.message;}}),action('JSON importieren',()=>file.click()),file);
+  tools.append(action('JSON exportieren',()=>{try{const blob=new Blob([JSON.stringify({...read(),2026:{...predictions2026,...(read()['2026']||{})}},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=el('a');a.href=url;a.download='p1-predictions.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){message.textContent=e.message;}}),action('JSON importieren',()=>file.click()),file);
   file.addEventListener('change',async()=>{try{if(!file.files[0])return;const imported=JSON.parse(await file.files[0].text());if(!imported||typeof imported!=='object'||Array.isArray(imported))throw Error('Ungültige JSON-Datei');const latest=read();for(const [year,entries] of Object.entries(imported)){if(!/^\d{4}$/.test(year)||!entries||typeof entries!=='object'||Array.isArray(entries))throw Error('Ungültiges Saisonformat');for(const [round,entry] of Object.entries(entries)){if(!/^\d+$/.test(round)||!entry||typeof entry!=='object'||!entry.picks||typeof entry.picks!=='object')throw Error('Ungültiges Rennformat');}}if(!window.confirm('Importierte Rennwochenenden ersetzen vorhandene Einträge. Fortfahren?'))return;for(const [year,entries] of Object.entries(imported))latest[year]={...(latest[year]||{}),...entries};store(latest);card.replaceWith(predictionSeason(season,onOpenRace));}catch(e){message.textContent='Import fehlgeschlagen: '+e.message;}finally{file.value='';}});
   card.append(tools,message);return card;
 }

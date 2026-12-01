@@ -686,6 +686,57 @@ export const predictions2026 = {
         "patreon": "Beide Aston Martin beenden das Rennen"
       }
     },
+    "verdicts": {
+      "Matt": {
+        "flop": true
+      }
+    },
+    "weights": {
+      "Matt": {
+        "surprise": 2,
+        "flop": 1
+      }
+    },
+    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-united-states-gp-predictions",
+    "savedAt": "2026-12-01T00:00:00.000Z",
+    "sourceNote": "P-WAT: Ocon und Colapinto für P15, Zuordnung noch offen. McLaren-Flop: ein Punkt laut Rückblick in der Mexiko-Episode."
+  },
+  "19": {
+    "picks": {
+      "Matt": {
+        "pole": "max_verstappen",
+        "p1": "max_verstappen"
+      },
+      "Tommy": {
+        "surprise": "Ferrari",
+        "pole": "leclerc",
+        "p1": "leclerc"
+      }
+    },
+    "verdicts": {},
+    "weights": {
+      "Tommy": {
+        "surprise": 2
+      }
+    },
+    "source": "https://podcastrex.com/shows/p1-with-matt-and-tommy/our-2026-mexico-gp-predictions",
+    "sourceNote": "Teilweise aus öffentlich zugänglichen Episodenzusammenfassungen und Zitaten; Originalvideo noch abgleichen.",
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "21": {
+    "picks": {
+      "Matt": {
+        "surprise": "Mercedes",
+        "flop": "Ferrari",
+        "pole": "antonelli",
+        "p1": "antonelli"
+      },
+      "Tommy": {
+        "surprise": "George Russell",
+        "flop": "Lewis Hamilton",
+        "pole": "russell"
+      }
+    },
     "verdicts": {},
     "weights": {
       "Matt": {
@@ -693,7 +744,36 @@ export const predictions2026 = {
         "flop": 2
       }
     },
-    "source": "https://podscripts.co/podcasts/p1-with-matt-and-tommy/our-2026-united-states-gp-predictions",
+    "source": "https://podcastrex.com/shows/p1-with-matt-and-tommy/our-2026-las-vegas-gp-predictions",
+    "sourceNote": "Teilweise aus öffentlich zugänglichen Episodenzusammenfassungen und Zitaten; Originalvideo noch abgleichen.",
+    "target": 7,
+    "savedAt": "2026-12-01T00:00:00.000Z"
+  },
+  "22": {
+    "picks": {
+      "Matt": {
+        "surprise": "George Russell",
+        "flop": "Alpine",
+        "pole": "max_verstappen",
+        "p1": "russell"
+      },
+      "Tommy": {
+        "surprise": "Fernando Alonso",
+        "flop": "Williams",
+        "pole": "norris"
+      }
+    },
+    "verdicts": {},
+    "weights": {
+      "Matt": {
+        "flop": 2
+      },
+      "Tommy": {
+        "flop": 2
+      }
+    },
+    "source": "https://radar.particle.pro/podcasts/p1/episodes/our-2026-qatar-gp-predictions",
+    "sourceNote": "Teilweise aus Episodenzusammenfassungen; Matts Siegertipp zusätzlich durch Podcast Rex als direktes Zitat belegt. Tommys Siegertipp widersprüchlich, daher offen.",
     "savedAt": "2026-12-01T00:00:00.000Z"
   }
 };

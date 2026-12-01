@@ -22,6 +22,7 @@ let selectedRound = null;
 let seasonLoadToken = 0;
 let chartZoom = 100;
 let matrixScrollLeft = 0;
+let disposeSeasonChart = null;
 
 const NS = 'http://www.w3.org/2000/svg';
 const PALETTE = {
@@ -294,9 +295,7 @@ function panelChart() {
     panel.append(elt('p', 'f1-muted', 'No race points recorded for this season yet.'));
     return panel;
   }
-  const width = Math.max(760, 95 + (plotted.length - 1) * 42);
-  const height = 340;
-  const x1 = 48, x2 = width - 24, y1 = 20, y2 = 294;
+  const naturalWidth = Math.max(760, 95 + (plotted.length - 1) * 42);
   const visibleRows = rows.filter(d => shown.has(d.driverId));
   const traces = visibleRows.map(d => ({
     driver: d,
@@ -305,17 +304,14 @@ function panelChart() {
   }));
   const maxScore = Math.max(10, ...traces.flatMap(t => t.points.map(p => p.cumulative)));
   const maxY = Math.ceil(maxScore / 25) * 25;
-  const x = index => x1 + index / Math.max(1, plotted.length - 1) * (x2 - x1);
-  const y = score => y2 - score / maxY * (y2 - y1);
-  const graph = elt('div', 'f1-chart-scroll');
+  const graph = elt('div', 'f1-chart-scroll f1-chart-compact');
   const svg = svgElt('svg', {
-    viewBox: '0 0 ' + width + ' ' + height, role: 'img',
-    'aria-label': 'Cumulative points progression of all visible drivers'
+    role: 'img', 'aria-label': 'Cumulative points progression of all visible drivers'
   });
-  // At 100%, the complete chart fits the card. Larger percentages enable
-  // horizontal scrolling; the SVG's native aspect ratio is preserved.
-  svg.style.width = chartZoom + '%';
+  // Recalculate the SVG coordinate system rather than stretching text or
+  // increasing chart height when the user zooms horizontally.
   svg.style.minWidth = '0';
+  let lastWidth = 0, lastHeight = 0, frame = 0, observer = null;
   const zoomControls = elt('div', 'f1-chart-zoom-controls');
   const zoomOut = button('−', () => changeZoom(chartZoom - 25), 'f1-chart-zoom-button');
   const zoomIn = button('+', () => changeZoom(chartZoom + 25), 'f1-chart-zoom-button');
@@ -326,7 +322,7 @@ function panelChart() {
   zoomValue.setAttribute('aria-live', 'polite');
   function changeZoom(next) {
     chartZoom = Math.max(75, Math.min(250, next));
-    svg.style.width = chartZoom + '%';
+    scheduleLayout();
     zoomValue.textContent = chartZoom + '%';
     zoomOut.disabled = chartZoom <= 75;
     zoomIn.disabled = chartZoom >= 250;
@@ -336,6 +332,14 @@ function panelChart() {
   zoomControls.append(zoomOut, zoomValue, zoomIn, fit);
   commands.append(zoomControls);
   changeZoom(chartZoom);
+  function drawPlot(width, height) {
+  const x1 = 48, x2 = Math.max(x1 + 1, width - 24), y1 = 20, y2 = Math.max(y1 + 1, height - 46);
+  const x = index => x1 + index / Math.max(1, plotted.length - 1) * (x2 - x1);
+  const y = score => y2 - score / maxY * (y2 - y1);
+  svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
+  svg.style.width = width + 'px';
+  svg.style.height = height + 'px';
+  svg.replaceChildren();
   for (let tick = 0; tick <= 4; tick++) {
     const score = maxY * tick / 4;
     const yy = y(score);
@@ -344,7 +348,7 @@ function panelChart() {
     axis.textContent = number(score);
     svg.append(axis);
   }
-  const step = Math.max(1, Math.ceil(plotted.length / 12));
+  const step = Math.max(1, Math.ceil(plotted.length / Math.max(2, Math.min(24, Math.floor((x2 - x1) / 48)))));
   plotted.forEach((race, index) => {
     if (index % step !== 0 && index !== plotted.length - 1) return;
     const label = svgElt('text', { x: x(index), y: y2 + 23, class: 'f1-chart-label', 'text-anchor': 'middle' });
@@ -392,11 +396,53 @@ function panelChart() {
       svg.append(marker);
     });
   }
+  }
   graph.append(svg);
   panel.append(graph);
   const readout = elt('p', 'f1-chart-readout f1-muted', 'Select a line to highlight a driver · Select a point to view the race standings.');
   readout.id = 'f1-chart-readout';
   panel.append(readout);
+
+  function layout() {
+    frame = 0;
+    if (!panel.isConnected || graph.clientWidth <= 0) return;
+    const driverPanel = content.querySelector('#f1-season-card-drivers');
+    const driverRows = driverPanel?.querySelectorAll('tbody tr');
+    const lastRow = driverRows?.[Math.min(10, driverRows.length) - 1];
+    const desktop = window.matchMedia('(min-width: 1191px)').matches;
+    // Compare the whole card (heading, toolbar, chart, readout, padding)
+    // with the bottom edge of the tenth standings row, not just the SVG.
+    const overhead = panel.getBoundingClientRect().height - graph.getBoundingClientRect().height;
+    const preferred = Math.min(340, Math.max(180, graph.clientWidth * 340 / naturalWidth));
+    const budget = desktop && lastRow ? lastRow.getBoundingClientRect().bottom - panel.getBoundingClientRect().top - overhead : preferred;
+    const height = Math.max(1, Math.floor(Math.min(preferred, budget)));
+    const width = Math.max(100, Math.round(graph.clientWidth * chartZoom / 100));
+    if (width === lastWidth && height === lastHeight) return;
+    lastWidth = width; lastHeight = height;
+    drawPlot(width, height);
+  }
+  function scheduleLayout() {
+    if (!frame) frame = requestAnimationFrame(layout);
+  }
+  // Start after both columns have been mounted. Observe layout changes such
+  // as wrapped driver buttons, font loading, resizing and updated readouts.
+  const setup = requestAnimationFrame(() => {
+    if (!panel.isConnected) return;
+    if (typeof ResizeObserver === 'function') {
+      observer = new ResizeObserver(scheduleLayout);
+      for (const target of [panel, toolbar, graph, readout, content.querySelector('#f1-season-card-drivers')]) {
+        if (target) observer.observe(target);
+      }
+    }
+    scheduleLayout();
+  });
+  window.addEventListener('resize', scheduleLayout);
+  disposeSeasonChart = () => {
+    cancelAnimationFrame(setup);
+    if (frame) cancelAnimationFrame(frame);
+    observer?.disconnect();
+    window.removeEventListener('resize', scheduleLayout);
+  };
   return panel;
 }
 function showChartReadout(driver, point) {
@@ -962,6 +1008,8 @@ function renderGrandPrix(race) {
 function render() {
   if (!season) return;
   renderGPNav();
+  disposeSeasonChart?.();
+  disposeSeasonChart = null;
   content.replaceChildren();
   const race = selectedRound === null ? null :
     season.races.find(r => Number(r.round) === selectedRound);
@@ -978,6 +1026,8 @@ function render() {
 async function loadSeason(year, requestedRound = null) {
   const token = ++seasonLoadToken;
   status.textContent = 'Season ' + year + ' loading …';
+  disposeSeasonChart?.();
+  disposeSeasonChart = null;
   content.replaceChildren();
   try {
     const data = await loadJson('./data/f1/' + year + '.json');

@@ -1561,3 +1561,30 @@ tbody tr[class*="zone-"] td:first-child {
   }
   .p1-predictions .p1-table-viewport { scrollbar-width: auto; }
 }
+
+
+/* Race weekend information and forecast card */
+.f1-weekend-card { min-width: 0; }
+.f1-weekend-card > h2 { margin-bottom: 12px; }
+.f1-weekend-section { padding: 13px 0; border-top: 1px solid var(--border); }
+.f1-weekend-section:last-child { padding-bottom: 0; }
+.f1-weekend-section h3 { margin: 0 0 9px; font-size: .9rem; }
+.f1-weekend-section p { font-size: .78rem; }
+.f1-weekend-list { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 7px 12px; font-size: .79rem; line-height: 1.4; margin: 0; }
+.f1-weekend-list + .f1-weekend-list { margin-top: 10px; }
+.f1-weekend-list dt { min-width: 0; color: var(--muted); }
+.f1-weekend-list dd { min-width: 0; margin: 0; text-align: right; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.f1-weekend-section .f1-weekend-small { font-size: .72rem; margin-bottom: 8px; }
+.f1-weather-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 10px; }
+.f1-weather-session { min-width: 0; background: var(--card-alt); border: 1px solid var(--border); border-radius: 8px; padding: 10px; }
+.f1-weather-session h4 { font-size: .82rem; margin: 0 0 6px; }
+.f1-weather-temperature { font-size: 1.55rem; font-weight: 650; line-height: 1.2; margin-bottom: 5px; font-variant-numeric: tabular-nums; }
+.f1-weather-session .f1-weekend-list { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 5px; font-size: .73rem; margin-top: 10px; }
+.f1-weather-session .f1-weekend-list dd { white-space: nowrap; }
+.f1-weekend-section a { color: #9acbff; }
+@media (min-width: 851px) and (max-width: 1250px) {
+  .f1-weather-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 420px) {
+  .f1-weather-grid { grid-template-columns: minmax(0, 1fr); }
+}

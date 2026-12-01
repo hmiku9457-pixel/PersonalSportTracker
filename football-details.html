@@ -1,41 +1,41 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Bundesliga-Detailansichten: Saisons, Tabellen, Punkteverlauf und Spieltagsmatrix.">
-  <title>Bundesliga – Details · Personal Sport Tracker</title>
+  <meta name="description" content="Football details: seasons, standings, points progression and matchday matrix.">
+  <title>Football – Details · Personal Sport Tracker</title>
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body class="details-page football-detail">
   <header class="page-header football-detail__header">
     <div class="page-header__top">
-      <h1 id="football-heading">Bundesliga · Detailansicht</h1>
-      <nav class="page-header__nav" aria-label="Seitennavigation">
-        <a class="header-button" href="./index.html">Zur Übersicht</a>
+      <h1 id="football-heading">Football · Details</h1>
+      <nav class="page-header__nav" aria-label="Page navigation">
+        <a class="header-button" href="./index.html">Back to overview</a>
       </nav>
     </div>
     <div class="football-pickers">
-      <label for="football-league">Liga</label>
+      <label for="football-league">League</label>
       <select id="football-league">
         <option value="bundesliga">1. Bundesliga</option>
         <option value="bundesliga2">2. Bundesliga</option>
         <option value="liga3">3. Liga</option>
         <option value="champions-league">Champions League</option>
       </select>
-      <label for="football-season">Saison</label>
+      <label for="football-season">Season</label>
       <select id="football-season"></select>
       <span class="f1-muted" id="football-info" aria-live="polite"></span>
     </div>
   </header>
   <main>
-    <p id="football-status" role="status">Fußballdaten werden geladen …</p>
+    <p id="football-status" role="status">Loading football data …</p>
     <div id="football-content" class="football-detail-grid"></div>
   </main>
   <dialog id="football-dialog" class="f1-dialog" aria-labelledby="football-dialog-title">
     <div class="f1-dialog__top">
-      <h2 id="football-dialog-title">Spieltag</h2>
-      <button type="button" class="f1-button" id="football-dialog-close">✕</button>
+      <h2 id="football-dialog-title">Matchday</h2>
+      <button type="button" class="f1-button" id="football-dialog-close" aria-label="Close details">✕</button>
     </div>
     <div id="football-dialog-body"></div>
   </dialog>

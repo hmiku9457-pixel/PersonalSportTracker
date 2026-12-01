@@ -710,18 +710,25 @@ function sessionTitle(panel, label, demo) {
 function raceFinishGap(item, winner) {
   const status = String(item.status || '').trim();
   const pos = String(item.positionText ?? item.position ?? '');
+  const laps = Number.isInteger(item.lapsCompleted) && item.lapsCompleted >= 0 ? item.lapsCompleted : null;
+  if (/^(did not start|dns|withdrawn)$/i.test(status)) return /^withdrawn$/i.test(status) ? 'WD' : 'DNS';
+  if (/^(disqualified|dsq)$/i.test(status) || pos === 'D') return 'DSQ';
+  if (pos === 'R' || /^(retired|dnf|did not finish)$/i.test(status)) {
+    if (laps === null) return 'DNF';
+    if (Number.isInteger(winner?.lapsCompleted) && laps >= winner.lapsCompleted) return 'DNF · ' + laps + ' laps completed';
+    return 'DNF · Lap ' + (laps + 1) + '*';
+  }
   if (!/^\d+$/.test(pos)) {
-    const labels = { R: 'DNF', D: 'DSQ', E: 'EXC', W: 'WD', F: 'DNQ', N: 'NC' };
+    const labels = { E: 'EXC', W: 'WD', F: 'DNQ', N: 'NC' };
     return labels[pos] || status || '–';
   }
   if (Number(item.position) === 1) return item.finishTime || '–';
   if (/^\+?\s*\d+\s+laps?$/i.test(status)) return status.startsWith('+') ? status : '+' + status;
-  if (item.finishTime && /^\+/.test(item.finishTime)) return item.finishTime;
-  if (Number.isFinite(item.lapsCompleted) && Number.isFinite(winner?.lapsCompleted) &&
-      winner.lapsCompleted > item.lapsCompleted && /^\d+$/.test(pos)) {
-    const laps = winner.lapsCompleted - item.lapsCompleted;
-    return '+' + laps + (laps === 1 ? ' lap' : ' laps');
+  if (laps !== null && Number.isInteger(winner?.lapsCompleted) && winner.lapsCompleted > laps) {
+    const deficit = winner.lapsCompleted - laps;
+    return '+' + deficit + (deficit === 1 ? ' lap' : ' laps');
   }
+  if (item.finishTime && /^\+/.test(item.finishTime)) return item.finishTime;
   if (Number.isFinite(item.finishMillis) && Number.isFinite(winner?.finishMillis) &&
       item.finishMillis >= winner.finishMillis) {
     return '+' + ((item.finishMillis - winner.finishMillis) / 1000).toFixed(3) + 's';
@@ -745,8 +752,14 @@ function resultSession(race, isSprint = false) {
   for (const item of items) {
     const tr = elt('tr');
     const position = item.positionText || item.position || '–';
+    const gap = raceFinishGap(item, winner);
+    const gapCell = elt('td', 'f1-session-time', gap);
+    if (Number.isInteger(item.lapsCompleted) && item.lapsCompleted >= 0) {
+      gapCell.title = item.lapsCompleted + ' completed laps' +
+        (gap.endsWith('*') ? ' · Estimated retirement lap (completed laps + 1)' : '');
+    }
     tr.append(td(position), td(item.name || item.driverId), td(item.constructorName || '–'),
-      elt('td', 'f1-session-time', raceFinishGap(item, winner)), td(number(item.points)));
+      gapCell, td(number(item.points)));
     tr.children[1].classList.add('f1-session-name');
     tr.children[1].title = item.name || '';
     tintSessionRow(tr, race, item, isSprint);
@@ -755,6 +768,9 @@ function resultSession(race, isSprint = false) {
     body.append(tr);
   }
   panel.append(wrap);
+  if (items.some(item => raceFinishGap(item, winner).endsWith('*'))) {
+    panel.append(elt('p', 'f1-card-note', '* Estimated retirement lap: completed laps + 1. Hover over the gap to see completed laps.'));
+  }
   return panel;
 }
 function demoSession(race, name) {

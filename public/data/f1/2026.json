@@ -3,7 +3,7 @@
   "year": 2026,
   "complete": false,
   "calendarCheckedAt": "2026-12-01T12:51:12.661Z",
-  "updatedAt": "2026-12-01T12:51:12.661Z",
+  "updatedAt": "2026-12-01T23:51:38.171Z",
   "races": [
     {
       "round": 1,
@@ -30500,7 +30500,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-30T16:54:27.957Z"
+          "checkedAt": "2026-12-01T23:51:38.171Z"
         },
         "FP3": {
           "sessionKey": 11415,
@@ -30729,7 +30729,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-30T16:54:27.957Z"
+          "checkedAt": "2026-12-01T23:51:38.171Z"
         }
       },
       "qualifyingSessions": {
@@ -30741,6 +30741,7 @@
             {
               "driverId": "antonelli",
               "name": "Andrea Kimi Antonelli",
+              "constructorName": "Mercedes",
               "shortName": "ANT",
               "driverNumber": 12,
               "position": 1,
@@ -30758,6 +30759,7 @@
             {
               "driverId": "max_verstappen",
               "name": "Max Verstappen",
+              "constructorName": "Red Bull Racing",
               "shortName": "VER",
               "driverNumber": 3,
               "position": 2,
@@ -30775,6 +30777,7 @@
             {
               "driverId": "russell",
               "name": "George Russell",
+              "constructorName": "Mercedes",
               "shortName": "RUS",
               "driverNumber": 63,
               "position": 3,
@@ -30792,6 +30795,7 @@
             {
               "driverId": "norris",
               "name": "Lando Norris",
+              "constructorName": "McLaren",
               "shortName": "NOR",
               "driverNumber": 1,
               "position": 4,
@@ -30809,6 +30813,7 @@
             {
               "driverId": "hadjar",
               "name": "Isack Hadjar",
+              "constructorName": "Red Bull Racing",
               "shortName": "HAD",
               "driverNumber": 6,
               "position": 5,
@@ -30826,6 +30831,7 @@
             {
               "driverId": "arvid_lindblad",
               "name": "Arvid Lindblad",
+              "constructorName": "Racing Bulls",
               "shortName": "LIN",
               "driverNumber": 41,
               "position": 6,
@@ -30843,6 +30849,7 @@
             {
               "driverId": "piastri",
               "name": "Oscar Piastri",
+              "constructorName": "McLaren",
               "shortName": "PIA",
               "driverNumber": 81,
               "position": 7,
@@ -30860,6 +30867,7 @@
             {
               "driverId": "lawson",
               "name": "Liam Lawson",
+              "constructorName": "Racing Bulls",
               "shortName": "LAW",
               "driverNumber": 30,
               "position": 8,
@@ -30877,6 +30885,7 @@
             {
               "driverId": "gasly",
               "name": "Pierre Gasly",
+              "constructorName": "Alpine",
               "shortName": "GAS",
               "driverNumber": 10,
               "position": 9,
@@ -30894,6 +30903,7 @@
             {
               "driverId": "colapinto",
               "name": "Franco Colapinto",
+              "constructorName": "Alpine",
               "shortName": "COL",
               "driverNumber": 43,
               "position": 10,
@@ -30911,6 +30921,7 @@
             {
               "driverId": "leclerc",
               "name": "Charles Leclerc",
+              "constructorName": "Ferrari",
               "shortName": "LEC",
               "driverNumber": 16,
               "position": 11,
@@ -30928,6 +30939,7 @@
             {
               "driverId": "hamilton",
               "name": "Lewis Hamilton",
+              "constructorName": "Ferrari",
               "shortName": "HAM",
               "driverNumber": 44,
               "position": 12,
@@ -30945,6 +30957,7 @@
             {
               "driverId": "hulkenberg",
               "name": "Nico Hülkenberg",
+              "constructorName": "Audi",
               "shortName": "HUL",
               "driverNumber": 27,
               "position": 13,
@@ -30962,6 +30975,7 @@
             {
               "driverId": "sainz",
               "name": "Carlos Sainz",
+              "constructorName": "Williams",
               "shortName": "SAI",
               "driverNumber": 55,
               "position": 14,
@@ -30979,6 +30993,7 @@
             {
               "driverId": "bortoleto",
               "name": "Gabriel Bortoleto",
+              "constructorName": "Audi",
               "shortName": "BOR",
               "driverNumber": 5,
               "position": 15,
@@ -30996,6 +31011,7 @@
             {
               "driverId": "albon",
               "name": "Alexander Albon",
+              "constructorName": "Williams",
               "shortName": "ALB",
               "driverNumber": 23,
               "position": 16,
@@ -31013,6 +31029,7 @@
             {
               "driverId": "rafael_camara",
               "name": "Rafael Camara",
+              "constructorName": "Haas F1 Team",
               "shortName": "CAM",
               "driverNumber": 51,
               "position": 17,
@@ -31030,6 +31047,7 @@
             {
               "driverId": "perez",
               "name": "Sergio Pérez",
+              "constructorName": "Cadillac",
               "shortName": "PER",
               "driverNumber": 11,
               "position": 18,
@@ -31047,6 +31065,7 @@
             {
               "driverId": "alonso",
               "name": "Fernando Alonso",
+              "constructorName": "Aston Martin",
               "shortName": "ALO",
               "driverNumber": 14,
               "position": 19,
@@ -31064,6 +31083,7 @@
             {
               "driverId": "stroll",
               "name": "Lance Stroll",
+              "constructorName": "Aston Martin",
               "shortName": "STR",
               "driverNumber": 18,
               "position": 20,
@@ -31081,6 +31101,7 @@
             {
               "driverId": "bottas",
               "name": "Valtteri Bottas",
+              "constructorName": "Cadillac",
               "shortName": "BOT",
               "driverNumber": 77,
               "position": 21,
@@ -31098,6 +31119,7 @@
             {
               "driverId": "bearman",
               "name": "Oliver Bearman",
+              "constructorName": "Haas F1 Team",
               "shortName": "BEA",
               "driverNumber": 87,
               "position": null,
@@ -31114,7 +31136,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-30T16:54:27.957Z"
+          "checkedAt": "2026-12-01T23:51:38.171Z"
         }
       },
       "raceCheckedAt": "2026-12-01T12:51:12.661Z"
@@ -31701,7 +31723,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-30T16:54:27.957Z"
+          "checkedAt": "2026-12-01T23:51:38.171Z"
         },
         "FP2": {
           "sessionKey": 11422,
@@ -31930,7 +31952,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-30T16:54:27.957Z"
+          "checkedAt": "2026-12-01T23:51:38.171Z"
         },
         "FP3": {
           "sessionKey": 11423,
@@ -32159,7 +32181,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-30T16:54:27.957Z"
+          "checkedAt": "2026-12-01T23:51:38.171Z"
         }
       },
       "qualifyingSessions": {
@@ -32171,6 +32193,7 @@
             {
               "driverId": "russell",
               "name": "George Russell",
+              "constructorName": "Mercedes",
               "shortName": "RUS",
               "driverNumber": 63,
               "position": 1,
@@ -32188,6 +32211,7 @@
             {
               "driverId": "antonelli",
               "name": "Andrea Kimi Antonelli",
+              "constructorName": "Mercedes",
               "shortName": "ANT",
               "driverNumber": 12,
               "position": 2,
@@ -32205,6 +32229,7 @@
             {
               "driverId": "norris",
               "name": "Lando Norris",
+              "constructorName": "McLaren",
               "shortName": "NOR",
               "driverNumber": 1,
               "position": 3,
@@ -32222,6 +32247,7 @@
             {
               "driverId": "piastri",
               "name": "Oscar Piastri",
+              "constructorName": "McLaren",
               "shortName": "PIA",
               "driverNumber": 81,
               "position": 4,
@@ -32239,6 +32265,7 @@
             {
               "driverId": "hadjar",
               "name": "Isack Hadjar",
+              "constructorName": "Red Bull Racing",
               "shortName": "HAD",
               "driverNumber": 6,
               "position": 5,
@@ -32256,6 +32283,7 @@
             {
               "driverId": "max_verstappen",
               "name": "Max Verstappen",
+              "constructorName": "Red Bull Racing",
               "shortName": "VER",
               "driverNumber": 3,
               "position": 6,
@@ -32273,6 +32301,7 @@
             {
               "driverId": "leclerc",
               "name": "Charles Leclerc",
+              "constructorName": "Ferrari",
               "shortName": "LEC",
               "driverNumber": 16,
               "position": 7,
@@ -32290,6 +32319,7 @@
             {
               "driverId": "arvid_lindblad",
               "name": "Arvid Lindblad",
+              "constructorName": "Racing Bulls",
               "shortName": "LIN",
               "driverNumber": 41,
               "position": 8,
@@ -32307,6 +32337,7 @@
             {
               "driverId": "hamilton",
               "name": "Lewis Hamilton",
+              "constructorName": "Ferrari",
               "shortName": "HAM",
               "driverNumber": 44,
               "position": 9,
@@ -32324,6 +32355,7 @@
             {
               "driverId": "lawson",
               "name": "Liam Lawson",
+              "constructorName": "Racing Bulls",
               "shortName": "LAW",
               "driverNumber": 30,
               "position": 10,
@@ -32341,6 +32373,7 @@
             {
               "driverId": "bearman",
               "name": "Oliver Bearman",
+              "constructorName": "Haas F1 Team",
               "shortName": "BEA",
               "driverNumber": 87,
               "position": 11,
@@ -32358,6 +32391,7 @@
             {
               "driverId": "gasly",
               "name": "Pierre Gasly",
+              "constructorName": "Alpine",
               "shortName": "GAS",
               "driverNumber": 10,
               "position": 12,
@@ -32375,6 +32409,7 @@
             {
               "driverId": "bortoleto",
               "name": "Gabriel Bortoleto",
+              "constructorName": "Audi",
               "shortName": "BOR",
               "driverNumber": 5,
               "position": 13,
@@ -32392,6 +32427,7 @@
             {
               "driverId": "colapinto",
               "name": "Franco Colapinto",
+              "constructorName": "Alpine",
               "shortName": "COL",
               "driverNumber": 43,
               "position": 14,
@@ -32409,6 +32445,7 @@
             {
               "driverId": "rafael_camara",
               "name": "Rafael Camara",
+              "constructorName": "Haas F1 Team",
               "shortName": "CAM",
               "driverNumber": 51,
               "position": 15,
@@ -32426,6 +32463,7 @@
             {
               "driverId": "hulkenberg",
               "name": "Nico Hülkenberg",
+              "constructorName": "Audi",
               "shortName": "HUL",
               "driverNumber": 27,
               "position": 16,
@@ -32443,6 +32481,7 @@
             {
               "driverId": "sainz",
               "name": "Carlos Sainz",
+              "constructorName": "Williams",
               "shortName": "SAI",
               "driverNumber": 55,
               "position": 17,
@@ -32460,6 +32499,7 @@
             {
               "driverId": "albon",
               "name": "Alexander Albon",
+              "constructorName": "Williams",
               "shortName": "ALB",
               "driverNumber": 23,
               "position": 18,
@@ -32477,6 +32517,7 @@
             {
               "driverId": "alonso",
               "name": "Fernando Alonso",
+              "constructorName": "Aston Martin",
               "shortName": "ALO",
               "driverNumber": 14,
               "position": 19,
@@ -32494,6 +32535,7 @@
             {
               "driverId": "stroll",
               "name": "Lance Stroll",
+              "constructorName": "Aston Martin",
               "shortName": "STR",
               "driverNumber": 18,
               "position": 20,
@@ -32511,6 +32553,7 @@
             {
               "driverId": "bottas",
               "name": "Valtteri Bottas",
+              "constructorName": "Cadillac",
               "shortName": "BOT",
               "driverNumber": 77,
               "position": 21,
@@ -32528,6 +32571,7 @@
             {
               "driverId": "perez",
               "name": "Sergio Pérez",
+              "constructorName": "Cadillac",
               "shortName": "PER",
               "driverNumber": 11,
               "position": 22,
@@ -32544,7 +32588,7 @@
             }
           ],
           "attempts": 0,
-          "checkedAt": "2026-11-30T16:54:27.957Z"
+          "checkedAt": "2026-12-01T23:51:38.171Z"
         }
       },
       "raceCheckedAt": "2026-12-01T12:51:12.661Z"

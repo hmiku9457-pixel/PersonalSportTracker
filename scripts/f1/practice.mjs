@@ -75,7 +75,8 @@ export function normalizePracticeResults(raw, driverInfo = [], standingDrivers =
     const gap = row.gap_to_leader;
     results.push({
       driverId: known?.driverId || 'openf1_' + car,
-      name: known?.name || personal.full_name || personal.broadcast_name || 'Fahrer #' + car,
+      name: known?.name || personal.full_name || personal.broadcast_name || 'Driver #' + car,
+      ...(personal.team_name ? { constructorName: personal.team_name } : {}),
       shortName: known?.shortName || code || String(car),
       driverNumber: car,
       position: Number.isInteger(position) && position > 0 ? position : null,
@@ -129,7 +130,8 @@ function rosterFromPractice(race) {
         driver_number: driver.driverNumber,
         name_acronym: driver.shortName,
         full_name: driver.name,
-        last_name: String(driver.name || '').split(' ').at(-1)
+        last_name: String(driver.name || '').split(' ').at(-1),
+        team_name: driver.constructorName
       });
     }
   }
@@ -210,9 +212,9 @@ export async function updatePracticeSeason(saved, {
     }
     if (!Array.isArray(data)) continue;
     let roster = rosterCache.get(session.meeting_key);
-    if (!roster && data.length) {
-      roster = rosterFromPractice(target);
-      if (!roster.length || roster.length < data.length - 2) {
+    if ((!roster || (isQualifying && data.some(row => !roster.some(d => Number(d.driver_number) === Number(row.driver_number) && d.team_name)))) && data.length) {
+      roster = roster || rosterFromPractice(target);
+      if (!roster.length || roster.length < data.length - 2 || (isQualifying && data.some(row => !roster.some(d => Number(d.driver_number) === Number(row.driver_number) && d.team_name)))) {
         try {
           const fetchedDrivers = await request('drivers', { meeting_key: session.meeting_key });
           if (Array.isArray(fetchedDrivers) && fetchedDrivers.length) roster = fetchedDrivers;

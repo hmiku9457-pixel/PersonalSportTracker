@@ -9,7 +9,7 @@ async function start() {
     const manifest = await loadJson('./data/manifest.json');
 
     if (!manifest.competitions.length) {
-      status.textContent = 'Noch keine Sportdaten vorhanden. Führe zuerst das Update-Skript aus.';
+      status.textContent = 'No sports data available yet. Run the update script first.';
       return;
     }
 
@@ -21,10 +21,10 @@ async function start() {
     );
 
     grid.replaceChildren(...results.map(({ meta, data }) => createCompetitionCard(meta, data)));
-    status.textContent = `Daten zuletzt erzeugt: ${new Date(manifest.generatedAt).toLocaleString('de-DE')}`;
+    status.textContent = `Data last generated: ${new Date(manifest.generatedAt).toLocaleString('en-GB')}`;
   } catch (error) {
     console.error(error);
-    status.textContent = 'Sportdaten konnten nicht geladen werden.';
+    status.textContent = 'Could not load sports data.';
   }
 }
 

@@ -946,9 +946,30 @@ tbody tr[class*="zone-"] td:first-child {
   flex-direction: column;
   gap: 16px;
 }
-.f1-season-columns { display: grid; grid-template-columns: 440px minmax(0, 1fr); align-items: start; gap: 16px; }
-.f1-season-column { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
-.f1-season-extra { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.f1-detail-grid.f1-view-season {
+  width: 100%;
+  min-width: 0;
+  align-items: stretch;
+}
+.f1-season-columns {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: minmax(610px, 1fr) minmax(0, 1.8fr);
+  align-items: start;
+  gap: 16px;
+}
+.f1-season-column { display: flex; flex-direction: column; align-items: stretch; gap: 16px; min-width: 0; }
+.f1-season-extra {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+  gap: 16px;
+}
+.f1-season-extra > .f1-fun-championship { width: 100%; min-width: 0; align-self: stretch; }
 .f1-season-extra-title { margin: 8px 0 0; font-size: 1.08rem; }
 .f1-season-placeholder { min-height: 115px; }
 .f1-season-placeholder p { font-size: .8rem; }
@@ -998,7 +1019,6 @@ tbody tr[class*="zone-"] td:first-child {
 
 @media (max-width: 1080px) {
   .f1-season-columns { grid-template-columns: minmax(0, 1fr); }
-  .f1-season-extra { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 850px) {
   .f1-gp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1025,7 +1045,6 @@ tbody tr[class*="zone-"] td:first-child {
 
 
 /* F1 standings logos and round-button matrix */
-.f1-season-columns { grid-template-columns: 610px minmax(0, 1fr); }
 .f1-standings-viewport {
   width: 100%;
   max-width: 100%;
@@ -1679,4 +1698,33 @@ tbody tr[class*="zone-"] td:first-child {
 }
 @media (prefers-reduced-motion: reduce) {
   .f1-gp-card-toggle, .f1-gp-toggle-thumb { transition: none; }
+}
+
+/* Season navigation shares the Grand Prix jump-link design, without switches. */
+.f1-season-heading { width: 100%; }
+.f1-season-heading .f1-gp-heading-text h2 { margin: 0; }
+.f1-season-card-nav .f1-gp-card-control { padding: 0; }
+.f1-season-card-nav .f1-gp-card-link {
+  display: flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 6px 10px;
+}
+.f1-view-season .f1-gp-navigable { width: 100%; min-width: 0; }
+.f1-view-season .f1-chart-scroll,
+.f1-view-season .f1-matrix-viewport,
+.f1-view-season .f1-fun-table-wrap { width: 100%; max-width: 100%; }
+@media (min-width: 1800px) {
+  .f1-season-columns { grid-template-columns: minmax(610px, 1fr) minmax(0, 1.85fr); }
+  .f1-fun-championship { padding: 16px; }
+  .f1-fun-table th, .f1-fun-table td { font-size: .82rem; padding: 7px 5px; }
+  .f1-fun-table th:nth-child(n+3),
+  .f1-fun-table td:nth-child(n+3) { width: 46px; }
+}
+@media (max-width: 1480px) {
+  .f1-season-extra { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .f1-season-extra { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .f1-season-card-nav .f1-gp-card-link { min-height: 40px; }
 }

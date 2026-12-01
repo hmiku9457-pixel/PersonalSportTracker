@@ -1394,3 +1394,170 @@ tbody tr[class*="zone-"] td:first-child {
   .f1-fun-table th:nth-child(2),
   .f1-fun-table td:nth-child(2) { min-width: 130px; }
 }
+
+
+/* P1 Prediction Championship: independent from driver/constructor table widths. */
+.f1-detail-grid > .p1-predictions {
+  align-self: stretch;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  scroll-margin-top: 170px;
+}
+.p1-predictions > h2 { margin-bottom: 6px; }
+.p1-predictions > .p1-intro { margin-bottom: 16px; }
+.p1-predictions .p1-table-viewport {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.p1-predictions .p1-table {
+  width: 100%;
+  table-layout: fixed;
+  font-variant-numeric: tabular-nums;
+}
+.p1-predictions .p1-table th,
+.p1-predictions .p1-table td {
+  padding: 9px 10px;
+  vertical-align: middle;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.p1-predictions .p1-table th { font-size: .73rem; }
+.p1-predictions .p1-table tbody tr:last-child td { border-bottom: 0; }
+.p1-predictions .p1-table th:not(:first-child),
+.p1-predictions .p1-table td:not(:first-child) { text-align: center; }
+.p1-predictions .p1-prediction-form { min-width: 750px; }
+.p1-predictions .p1-prediction-form col:nth-child(1) { width: 20%; }
+.p1-predictions .p1-prediction-form col:nth-child(2),
+.p1-predictions .p1-prediction-form col:nth-child(4) { width: 32%; }
+.p1-predictions .p1-prediction-form col:nth-child(3),
+.p1-predictions .p1-prediction-form col:nth-child(5) { width: 8%; }
+.p1-predictions .p1-prediction-form th:nth-child(2),
+.p1-predictions .p1-prediction-form th:nth-child(4),
+.p1-predictions .p1-prediction-form td:nth-child(2),
+.p1-predictions .p1-prediction-form td:nth-child(4) { text-align: left; }
+.p1-predictions .p1-prediction-form td:first-child {
+  font-weight: 600;
+  color: var(--text-soft);
+}
+.p1-predictions .p1-pick {
+  display: grid;
+  min-width: 0;
+  gap: 7px;
+}
+.p1-predictions .p1-manual-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6px;
+}
+.p1-predictions input:not([type="file"]),
+.p1-predictions select,
+.p1-predictions textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 36px;
+  padding: 7px 10px;
+  border: 1px solid #3a4352;
+  border-radius: 6px;
+  background: #20242c;
+  color: #f0f3f9;
+  font: inherit;
+  font-size: .83rem;
+}
+.p1-predictions textarea { resize: vertical; min-height: 60px; }
+.p1-predictions input:focus-visible,
+.p1-predictions select:focus-visible,
+.p1-predictions textarea:focus-visible,
+.p1-predictions summary:focus-visible { outline: 2px solid #9acbff; outline-offset: 2px; }
+.p1-predictions .p1-correction { color: var(--muted); font-size: .73rem; }
+.p1-predictions .p1-correction summary { cursor: pointer; width: fit-content; }
+.p1-predictions .p1-correction[open] summary { margin-bottom: 5px; }
+.p1-predictions .p1-target {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 14px;
+  color: var(--text-soft);
+  font-size: .86rem;
+  font-weight: 600;
+}
+.p1-predictions .p1-target select { width: 100px; }
+.p1-predictions .p1-prediction-form td.p1-score { font-weight: 700; font-size: .92rem; }
+.p1-predictions .p1-prediction-form td.p1-score[data-status="pending"] { font-size: .75rem; color: var(--muted); }
+.p1-predictions .p1-total-row { background: var(--card-alt); font-weight: 700; }
+.p1-predictions .p1-total-row td:nth-child(2),
+.p1-predictions .p1-total-row td:nth-child(4) { text-align: center; }
+.p1-predictions .p1-season-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 20px;
+  align-items: start;
+}
+.p1-predictions .p1-season-layout > div { min-width: 0; }
+.p1-predictions .p1-season-layout h3 { margin: 0 0 10px; font-size: .95rem; }
+.p1-predictions .p1-championship-table { min-width: 480px; }
+.p1-predictions .p1-championship-table col:nth-child(1) { width: 8%; }
+.p1-predictions .p1-championship-table col:nth-child(2) { width: 25%; }
+.p1-predictions .p1-championship-table col:nth-child(n+3) { width: 16.75%; }
+.p1-predictions .p1-championship-table td:nth-child(2),
+.p1-predictions .p1-championship-table th:nth-child(2) { text-align: left; }
+.p1-predictions .p1-championship-table td:first-child,
+.p1-predictions .p1-championship-table th:first-child { text-align: center; }
+.p1-predictions .p1-weekends-table { min-width: 390px; }
+.p1-predictions .p1-weekends-table col:nth-child(1) { width: 54%; }
+.p1-predictions .p1-weekends-table col:nth-child(2),
+.p1-predictions .p1-weekends-table col:nth-child(3) { width: 12%; }
+.p1-predictions .p1-weekends-table col:nth-child(4) { width: 22%; }
+.p1-predictions .p1-weekends-table .p1-race-link {
+  display: block;
+  width: 100%;
+  min-height: 30px;
+  padding: 5px 8px;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: break-word;
+  font-size: .8rem;
+}
+.p1-predictions .p1-weekends-viewport { max-height: 430px; overflow-y: auto; }
+.p1-predictions .p1-weekends-table thead th { position: sticky; top: 0; z-index: 1; }
+.p1-predictions .p1-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+.p1-predictions .p1-actions > p { font-size: .78rem; }
+.p1-predictions .p1-save-button {
+  background: #244b39;
+  border-color: #3a7756;
+  font-weight: 600;
+}
+.p1-predictions .p1-save-button:hover:not(:disabled) { background: #2e6248; }
+@media (max-width: 1100px) {
+  .p1-predictions .p1-season-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
+@media (max-width: 620px) {
+  .p1-predictions .p1-table th,
+  .p1-predictions .p1-table td { padding: 7px 6px; }
+  .p1-predictions .p1-prediction-form { min-width: 710px; }
+  .p1-predictions .p1-prediction-form th:first-child,
+  .p1-predictions .p1-prediction-form td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    background: var(--card-alt);
+    box-shadow: 1px 0 var(--border);
+  }
+  .p1-predictions .p1-table-viewport { scrollbar-width: auto; }
+}

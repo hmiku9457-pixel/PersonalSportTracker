@@ -6,7 +6,7 @@
   "seasonLabel": "2026/27",
   "complete": false,
   "calendarCheckedAt": "2026-12-04T05:57:30.887Z",
-  "updatedAt": "2026-12-06T14:24:40.176Z",
+  "updatedAt": "2026-12-07T16:59:34.937Z",
   "matches": [
     {
       "id": "84745",
@@ -2839,45 +2839,54 @@
       "groupOrderId": 16,
       "groupName": "16. Spieltag",
       "date": "2026-12-06T12:30:00Z",
-      "updated": "2026-12-06T14:23:23.97",
-      "finished": false,
+      "updated": "2026-12-06T15:54:50.397",
+      "finished": true,
       "homeTeamId": "181",
       "homeTeam": "Jahn Regensburg",
       "homeShortName": "Regensburg",
       "awayTeamId": "188",
       "awayTeam": "Preußen Münster",
       "awayShortName": "Münster",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "84900",
       "groupOrderId": 16,
       "groupName": "16. Spieltag",
       "date": "2026-12-06T15:30:00Z",
-      "updated": "2026-11-13T13:49:40.937",
-      "finished": false,
+      "updated": "2026-12-06T18:33:47.183",
+      "finished": true,
       "homeTeamId": "2396",
       "homeTeam": "TSG 1899 Hoffenheim II",
       "homeShortName": "TSG 1899 Hoffenheim II",
       "awayTeamId": "417",
       "awayTeam": "1. FC Saarbrücken",
       "awayShortName": "Saarbrücken",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "84896",
       "groupOrderId": 16,
       "groupName": "16. Spieltag",
       "date": "2026-12-06T18:30:00Z",
-      "updated": "2026-11-13T07:05:48.94",
-      "finished": false,
+      "updated": "2026-12-06T21:24:13.02",
+      "finished": true,
       "homeTeamId": "23",
       "homeTeam": "Alemannia Aachen",
       "homeShortName": "Aachen",
       "awayTeamId": "126",
       "awayTeam": "TSV Havelse",
       "awayShortName": "",
-      "result": null
+      "result": {
+        "home": 5,
+        "away": 1
+      }
     },
     {
       "id": "84910",
@@ -6228,20 +6237,34 @@
       "name": "Alemannia Aachen",
       "shortName": "Aachen",
       "position": 4,
-      "played": 15,
-      "wins": 8,
+      "played": 16,
+      "wins": 9,
       "draws": 2,
       "losses": 5,
-      "goalsFor": 23,
-      "goalsAgainst": 19,
-      "goalDifference": 4,
-      "points": 26
+      "goalsFor": 28,
+      "goalsAgainst": 20,
+      "goalDifference": 8,
+      "points": 29
+    },
+    {
+      "teamId": "2396",
+      "name": "TSG 1899 Hoffenheim II",
+      "shortName": "TSG 1899 Hoffenheim II",
+      "position": 5,
+      "played": 16,
+      "wins": 8,
+      "draws": 1,
+      "losses": 7,
+      "goalsFor": 28,
+      "goalsAgainst": 23,
+      "goalDifference": 5,
+      "points": 25
     },
     {
       "teamId": "102",
       "name": "Hansa Rostock",
       "shortName": "Rostock",
-      "position": 5,
+      "position": 6,
       "played": 16,
       "wins": 7,
       "draws": 4,
@@ -6255,7 +6278,7 @@
       "teamId": "174",
       "name": "SV Wehen Wiesbaden",
       "shortName": "Wiesbaden",
-      "position": 6,
+      "position": 7,
       "played": 16,
       "wins": 6,
       "draws": 5,
@@ -6269,29 +6292,15 @@
       "teamId": "417",
       "name": "1. FC Saarbrücken",
       "shortName": "Saarbrücken",
-      "position": 7,
-      "played": 15,
+      "position": 8,
+      "played": 16,
       "wins": 7,
       "draws": 2,
-      "losses": 6,
-      "goalsFor": 33,
-      "goalsAgainst": 28,
-      "goalDifference": 5,
-      "points": 23
-    },
-    {
-      "teamId": "2396",
-      "name": "TSG 1899 Hoffenheim II",
-      "shortName": "TSG 1899 Hoffenheim II",
-      "position": 8,
-      "played": 15,
-      "wins": 7,
-      "draws": 1,
       "losses": 7,
-      "goalsFor": 26,
-      "goalsAgainst": 22,
+      "goalsFor": 34,
+      "goalsAgainst": 30,
       "goalDifference": 4,
-      "points": 22
+      "points": 23
     },
     {
       "teamId": "184",
@@ -6452,13 +6461,13 @@
       "name": "TSV Havelse",
       "shortName": "TSV Havelse",
       "position": 20,
-      "played": 15,
+      "played": 16,
       "wins": 2,
       "draws": 4,
-      "losses": 9,
-      "goalsFor": 18,
-      "goalsAgainst": 37,
-      "goalDifference": -19,
+      "losses": 10,
+      "goalsFor": 19,
+      "goalsAgainst": 42,
+      "goalDifference": -23,
       "points": 10
     }
   ],
@@ -6567,9 +6576,9 @@
   "groupChecks": {
     "12": "2026-11-16T13:38:24.478Z",
     "13": "2026-11-23T15:58:10.014Z",
-    "14": "2026-12-06T14:24:40.176Z",
-    "15": "2026-12-06T14:24:40.176Z",
-    "16": "2026-12-06T14:24:40.176Z"
+    "14": "2026-12-07T16:59:34.937Z",
+    "15": "2026-12-07T16:59:34.937Z",
+    "16": "2026-12-07T16:59:34.937Z"
   },
   "groupChanges": {
     "12": "2026-11-01T21:22:59.953",

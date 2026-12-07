@@ -6,7 +6,7 @@
   "seasonLabel": "2026/27",
   "complete": false,
   "calendarCheckedAt": "2026-12-04T05:57:29.508Z",
-  "updatedAt": "2026-12-06T14:24:38.590Z",
+  "updatedAt": "2026-12-07T16:59:33.667Z",
   "matches": [
     {
       "id": "83156",
@@ -1921,30 +1921,36 @@
       "groupOrderId": 12,
       "groupName": "12. Spieltag",
       "date": "2026-12-06T14:30:00Z",
-      "updated": "2026-11-20T12:06:44.767",
-      "finished": false,
+      "updated": "2026-12-06T19:11:59.95",
+      "finished": true,
       "homeTeamId": "9",
       "homeTeam": "FC Schalke 04",
       "homeShortName": "S04",
       "awayTeamId": "7",
       "awayTeam": "Borussia Dortmund",
       "awayShortName": "Dortmund",
-      "result": null
+      "result": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "id": "83263",
       "groupOrderId": 12,
       "groupName": "12. Spieltag",
       "date": "2026-12-06T16:30:00Z",
-      "updated": "2026-11-20T12:07:02.16",
-      "finished": false,
+      "updated": "2026-12-06T19:27:11.18",
+      "finished": true,
       "homeTeamId": "198",
       "homeTeam": "SV 07 Elversberg",
       "homeShortName": "Elversberg",
       "awayTeamId": "16",
       "awayTeam": "VfB Stuttgart",
       "awayShortName": "Stuttgart",
-      "result": null
+      "result": {
+        "home": 5,
+        "away": 2
+      }
     },
     {
       "id": "83269",
@@ -4919,10 +4925,24 @@
   ],
   "standings": [
     {
+      "teamId": "7",
+      "name": "Borussia Dortmund",
+      "shortName": "Dortmund",
+      "position": 1,
+      "played": 12,
+      "wins": 8,
+      "draws": 3,
+      "losses": 1,
+      "goalsFor": 19,
+      "goalsAgainst": 9,
+      "goalDifference": 10,
+      "points": 27
+    },
+    {
       "teamId": "40",
       "name": "FC Bayern München",
       "shortName": "Bayern",
-      "position": 1,
+      "position": 2,
       "played": 12,
       "wins": 7,
       "draws": 5,
@@ -4936,7 +4956,7 @@
       "teamId": "6",
       "name": "Bayer 04 Leverkusen",
       "shortName": "Leverkusen",
-      "position": 2,
+      "position": 3,
       "played": 12,
       "wins": 8,
       "draws": 1,
@@ -4950,7 +4970,7 @@
       "teamId": "112",
       "name": "SC Freiburg",
       "shortName": "Freiburg",
-      "position": 3,
+      "position": 4,
       "played": 12,
       "wins": 7,
       "draws": 3,
@@ -4958,20 +4978,6 @@
       "goalsFor": 24,
       "goalsAgainst": 13,
       "goalDifference": 11,
-      "points": 24
-    },
-    {
-      "teamId": "7",
-      "name": "Borussia Dortmund",
-      "shortName": "Dortmund",
-      "position": 4,
-      "played": 11,
-      "wins": 7,
-      "draws": 3,
-      "losses": 1,
-      "goalsFor": 18,
-      "goalsAgainst": 9,
-      "goalDifference": 9,
       "points": 24
     },
     {
@@ -5045,10 +5051,24 @@
       "points": 16
     },
     {
+      "teamId": "198",
+      "name": "SV 07 Elversberg",
+      "shortName": "Elversberg",
+      "position": 10,
+      "played": 12,
+      "wins": 5,
+      "draws": 1,
+      "losses": 6,
+      "goalsFor": 22,
+      "goalsAgainst": 26,
+      "goalDifference": -4,
+      "points": 16
+    },
+    {
       "teamId": "100",
       "name": "Hamburger SV",
       "shortName": "HSV",
-      "position": 10,
+      "position": 11,
       "played": 12,
       "wins": 5,
       "draws": 1,
@@ -5062,21 +5082,21 @@
       "teamId": "16",
       "name": "VfB Stuttgart",
       "shortName": "Stuttgart",
-      "position": 11,
-      "played": 11,
+      "position": 12,
+      "played": 12,
       "wins": 4,
       "draws": 2,
-      "losses": 5,
-      "goalsFor": 17,
-      "goalsAgainst": 17,
-      "goalDifference": 0,
+      "losses": 6,
+      "goalsFor": 19,
+      "goalsAgainst": 22,
+      "goalDifference": -3,
       "points": 14
     },
     {
       "teamId": "65",
       "name": "1. FC Köln",
       "shortName": "Köln",
-      "position": 12,
+      "position": 13,
       "played": 12,
       "wins": 3,
       "draws": 4,
@@ -5090,7 +5110,7 @@
       "teamId": "31",
       "name": "SC Paderborn 07",
       "shortName": "Paderborn",
-      "position": 13,
+      "position": 14,
       "played": 12,
       "wins": 3,
       "draws": 4,
@@ -5104,7 +5124,7 @@
       "teamId": "175",
       "name": "TSG Hoffenheim",
       "shortName": "Hoffenheim",
-      "position": 14,
+      "position": 15,
       "played": 12,
       "wins": 4,
       "draws": 1,
@@ -5115,31 +5135,17 @@
       "points": 13
     },
     {
-      "teamId": "198",
-      "name": "SV 07 Elversberg",
-      "shortName": "Elversberg",
-      "position": 15,
-      "played": 11,
-      "wins": 4,
-      "draws": 1,
-      "losses": 6,
-      "goalsFor": 17,
-      "goalsAgainst": 24,
-      "goalDifference": -7,
-      "points": 13
-    },
-    {
       "teamId": "9",
       "name": "FC Schalke 04",
       "shortName": "S04",
       "position": 16,
-      "played": 11,
+      "played": 12,
       "wins": 1,
       "draws": 4,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 6,
-      "goalsAgainst": 19,
-      "goalDifference": -13,
+      "goalsAgainst": 20,
+      "goalDifference": -14,
       "points": 7
     },
     {
@@ -5267,8 +5273,8 @@
     "8": "2026-11-16T13:38:20.114Z",
     "9": "2026-11-23T15:58:08.704Z",
     "10": "2026-12-06T14:24:38.590Z",
-    "11": "2026-12-06T14:24:38.590Z",
-    "12": "2026-12-06T14:24:38.590Z"
+    "11": "2026-12-07T16:59:33.667Z",
+    "12": "2026-12-07T16:59:33.667Z"
   },
   "groupChanges": {
     "8": "2026-11-02T10:24:43.753",

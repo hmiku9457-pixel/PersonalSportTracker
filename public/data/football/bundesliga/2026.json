@@ -5,8 +5,8 @@
   "year": 2026,
   "seasonLabel": "2026/27",
   "complete": false,
-  "calendarCheckedAt": "2026-12-04T05:57:29.508Z",
-  "updatedAt": "2026-12-07T16:59:33.667Z",
+  "calendarCheckedAt": "2026-12-11T21:57:50.736Z",
+  "updatedAt": "2026-12-11T21:57:50.736Z",
   "matches": [
     {
       "id": "83156",
@@ -1957,15 +1957,18 @@
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-12-11T19:30:00Z",
-      "updated": "2026-11-30T18:37:29.09",
-      "finished": false,
+      "updated": "2026-12-11T22:24:45.097",
+      "finished": true,
       "homeTeamId": "100",
       "homeTeam": "Hamburger SV",
       "homeShortName": "HSV",
       "awayTeamId": "9",
       "awayTeam": "FC Schalke 04",
       "awayShortName": "S04",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 3
+      }
     },
     {
       "id": "83264",
@@ -2062,7 +2065,7 @@
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-12-13T16:30:00Z",
-      "updated": "2026-11-05T13:14:57.033",
+      "updated": "2026-12-06T01:11:43.38",
       "finished": false,
       "homeTeamId": "175",
       "homeTeam": "TSG Hoffenheim",
@@ -2167,7 +2170,7 @@
       "groupOrderId": 14,
       "groupName": "14. Spieltag",
       "date": "2026-12-19T17:30:00Z",
-      "updated": "2026-11-05T13:17:25.16",
+      "updated": "2026-12-06T01:12:09.837",
       "finished": false,
       "homeTeamId": "1635",
       "homeTeam": "RB Leipzig",
@@ -5069,13 +5072,13 @@
       "name": "Hamburger SV",
       "shortName": "HSV",
       "position": 11,
-      "played": 12,
+      "played": 13,
       "wins": 5,
       "draws": 1,
-      "losses": 6,
-      "goalsFor": 12,
-      "goalsAgainst": 25,
-      "goalDifference": -13,
+      "losses": 7,
+      "goalsFor": 13,
+      "goalsAgainst": 28,
+      "goalDifference": -15,
       "points": 16
     },
     {
@@ -5139,14 +5142,14 @@
       "name": "FC Schalke 04",
       "shortName": "S04",
       "position": 16,
-      "played": 12,
-      "wins": 1,
+      "played": 13,
+      "wins": 2,
       "draws": 4,
       "losses": 7,
-      "goalsFor": 6,
-      "goalsAgainst": 20,
-      "goalDifference": -14,
-      "points": 7
+      "goalsFor": 9,
+      "goalsAgainst": 21,
+      "goalDifference": -12,
+      "points": 10
     },
     {
       "teamId": "80",
@@ -5273,14 +5276,16 @@
     "8": "2026-11-16T13:38:20.114Z",
     "9": "2026-11-23T15:58:08.704Z",
     "10": "2026-12-06T14:24:38.590Z",
-    "11": "2026-12-10T20:53:22.450Z",
-    "12": "2026-12-10T20:53:22.450Z"
+    "11": "2026-12-11T21:57:50.736Z",
+    "12": "2026-12-11T21:57:50.736Z",
+    "13": "2026-12-11T21:57:50.736Z"
   },
   "groupChanges": {
     "8": "2026-11-02T10:24:43.753",
     "9": "2026-11-10T22:41:58.83",
     "10": "2026-11-22T19:30:39.223",
     "11": "2026-11-29T21:24:56.217",
-    "12": "2026-12-06T19:27:11.18"
+    "12": "2026-12-06T19:27:11.18",
+    "13": "2026-12-11T22:24:45.097"
   }
 }

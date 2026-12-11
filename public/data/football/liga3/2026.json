@@ -5,8 +5,8 @@
   "year": 2026,
   "seasonLabel": "2026/27",
   "complete": false,
-  "calendarCheckedAt": "2026-12-04T05:57:30.887Z",
-  "updatedAt": "2026-12-07T16:59:34.937Z",
+  "calendarCheckedAt": "2026-12-11T21:57:52.814Z",
+  "updatedAt": "2026-12-11T21:57:52.814Z",
   "matches": [
     {
       "id": "84745",
@@ -2893,15 +2893,18 @@
       "groupOrderId": 17,
       "groupName": "17. Spieltag",
       "date": "2026-12-11T18:00:00Z",
-      "updated": "2026-11-13T07:06:15.033",
-      "finished": false,
+      "updated": "2026-12-11T21:52:19.077",
+      "finished": true,
       "homeTeamId": "2199",
       "homeTeam": "Viktoria Köln",
       "homeShortName": "Viktoria Köln",
       "awayTeamId": "185",
       "awayTeam": "Fortuna Düsseldorf",
       "awayShortName": "Düsseldorf",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": "84906",
@@ -6195,14 +6198,14 @@
       "name": "Viktoria Köln",
       "shortName": "Viktoria Köln",
       "position": 1,
-      "played": 16,
-      "wins": 12,
+      "played": 17,
+      "wins": 13,
       "draws": 2,
       "losses": 2,
-      "goalsFor": 50,
+      "goalsFor": 51,
       "goalsAgainst": 21,
-      "goalDifference": 29,
-      "points": 38
+      "goalDifference": 30,
+      "points": 41
     },
     {
       "teamId": "107",
@@ -6349,13 +6352,13 @@
       "name": "Fortuna Düsseldorf",
       "shortName": "Düsseldorf",
       "position": 12,
-      "played": 16,
+      "played": 17,
       "wins": 5,
       "draws": 5,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 19,
-      "goalsAgainst": 21,
-      "goalDifference": -2,
+      "goalsAgainst": 22,
+      "goalDifference": -3,
       "points": 20
     },
     {
@@ -6577,14 +6580,16 @@
     "12": "2026-11-16T13:38:24.478Z",
     "13": "2026-11-23T15:58:10.014Z",
     "14": "2026-12-07T16:59:34.937Z",
-    "15": "2026-12-10T20:53:23.386Z",
-    "16": "2026-12-10T20:53:23.386Z"
+    "15": "2026-12-11T21:57:52.814Z",
+    "16": "2026-12-11T21:57:52.814Z",
+    "17": "2026-12-11T21:57:52.814Z"
   },
   "groupChanges": {
     "12": "2026-11-01T21:22:59.953",
     "13": "2026-11-08T21:22:20.293",
     "14": "2026-11-22T21:36:19.327",
     "15": "2026-11-29T21:27:16.113",
-    "16": "2026-12-06T21:24:13.02"
+    "16": "2026-12-06T21:24:13.02",
+    "17": "2026-12-11T21:52:19.077"
   }
 }

@@ -6,7 +6,7 @@
   "seasonLabel": "2026/27",
   "complete": false,
   "calendarCheckedAt": "2026-12-11T21:57:50.736Z",
-  "updatedAt": "2026-12-11T21:57:50.736Z",
+  "updatedAt": "2026-12-12T20:44:06.494Z",
   "matches": [
     {
       "id": "83156",
@@ -1975,75 +1975,90 @@
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-12-12T14:30:00Z",
-      "updated": "2026-11-30T18:38:55.693",
-      "finished": false,
+      "updated": "2026-12-12T19:07:48.007",
+      "finished": true,
       "homeTeamId": "7",
       "homeTeam": "Borussia Dortmund",
       "homeShortName": "Dortmund",
       "awayTeamId": "95",
       "awayTeam": "FC Augsburg",
       "awayShortName": "Augsburg",
-      "result": null
+      "result": {
+        "home": 4,
+        "away": 2
+      }
     },
     {
       "id": "83265",
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-12-12T14:30:00Z",
-      "updated": "2026-11-30T18:38:17.36",
-      "finished": false,
+      "updated": "2026-12-12T19:08:12.927",
+      "finished": true,
       "homeTeamId": "16",
       "homeTeam": "VfB Stuttgart",
       "homeShortName": "Stuttgart",
       "awayTeamId": "80",
       "awayTeam": "1. FC Union Berlin",
       "awayShortName": "Union Berlin",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "83270",
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-12-12T14:30:00Z",
-      "updated": "2026-11-30T18:38:36.62",
-      "finished": false,
+      "updated": "2026-12-12T19:08:30.593",
+      "finished": true,
       "homeTeamId": "65",
       "homeTeam": "1. FC Köln",
       "homeShortName": "Köln",
       "awayTeamId": "1635",
       "awayTeam": "RB Leipzig",
       "awayShortName": "Leipzig",
-      "result": null
+      "result": {
+        "home": 4,
+        "away": 1
+      }
     },
     {
       "id": "83272",
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-12-12T14:30:00Z",
-      "updated": "2026-11-30T18:37:54.233",
-      "finished": false,
+      "updated": "2026-12-12T19:08:53.59",
+      "finished": true,
       "homeTeamId": "31",
       "homeTeam": "SC Paderborn 07",
       "homeShortName": "Paderborn",
       "awayTeamId": "198",
       "awayTeam": "SV 07 Elversberg",
       "awayShortName": "Elversberg",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 4
+      }
     },
     {
       "id": "83268",
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-12-12T17:30:00Z",
-      "updated": "2026-11-30T18:39:33.23",
-      "finished": false,
+      "updated": "2026-12-12T20:27:23.273",
+      "finished": true,
       "homeTeamId": "87",
       "homeTeam": "Borussia Mönchengladbach",
       "homeShortName": "Gladbach",
       "awayTeamId": "91",
       "awayTeam": "Eintracht Frankfurt",
       "awayShortName": "Frankfurt",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 2
+      }
     },
     {
       "id": "83267",
@@ -4932,14 +4947,14 @@
       "name": "Borussia Dortmund",
       "shortName": "Dortmund",
       "position": 1,
-      "played": 12,
-      "wins": 8,
+      "played": 13,
+      "wins": 9,
       "draws": 3,
       "losses": 1,
-      "goalsFor": 19,
-      "goalsAgainst": 9,
-      "goalDifference": 10,
-      "points": 27
+      "goalsFor": 23,
+      "goalsAgainst": 11,
+      "goalDifference": 12,
+      "points": 30
     },
     {
       "teamId": "40",
@@ -4988,20 +5003,34 @@
       "name": "RB Leipzig",
       "shortName": "Leipzig",
       "position": 5,
-      "played": 12,
+      "played": 13,
       "wins": 7,
       "draws": 1,
-      "losses": 4,
-      "goalsFor": 35,
-      "goalsAgainst": 19,
-      "goalDifference": 16,
+      "losses": 5,
+      "goalsFor": 36,
+      "goalsAgainst": 23,
+      "goalDifference": 13,
       "points": 22
+    },
+    {
+      "teamId": "91",
+      "name": "Eintracht Frankfurt",
+      "shortName": "Frankfurt",
+      "position": 6,
+      "played": 13,
+      "wins": 5,
+      "draws": 5,
+      "losses": 3,
+      "goalsFor": 22,
+      "goalsAgainst": 25,
+      "goalDifference": -3,
+      "points": 20
     },
     {
       "teamId": "134",
       "name": "SV Werder Bremen",
       "shortName": "Bremen",
-      "position": 6,
+      "position": 7,
       "played": 12,
       "wins": 5,
       "draws": 4,
@@ -5012,38 +5041,66 @@
       "points": 19
     },
     {
-      "teamId": "91",
-      "name": "Eintracht Frankfurt",
-      "shortName": "Frankfurt",
-      "position": 7,
-      "played": 12,
-      "wins": 5,
-      "draws": 4,
-      "losses": 3,
-      "goalsFor": 20,
-      "goalsAgainst": 23,
-      "goalDifference": -3,
+      "teamId": "198",
+      "name": "SV 07 Elversberg",
+      "shortName": "Elversberg",
+      "position": 8,
+      "played": 13,
+      "wins": 6,
+      "draws": 1,
+      "losses": 6,
+      "goalsFor": 26,
+      "goalsAgainst": 27,
+      "goalDifference": -1,
       "points": 19
     },
     {
       "teamId": "95",
       "name": "FC Augsburg",
       "shortName": "Augsburg",
-      "position": 8,
-      "played": 12,
+      "position": 9,
+      "played": 13,
       "wins": 5,
       "draws": 3,
-      "losses": 4,
-      "goalsFor": 29,
-      "goalsAgainst": 21,
-      "goalDifference": 8,
+      "losses": 5,
+      "goalsFor": 31,
+      "goalsAgainst": 25,
+      "goalDifference": 6,
       "points": 18
+    },
+    {
+      "teamId": "16",
+      "name": "VfB Stuttgart",
+      "shortName": "Stuttgart",
+      "position": 10,
+      "played": 13,
+      "wins": 5,
+      "draws": 2,
+      "losses": 6,
+      "goalsFor": 21,
+      "goalsAgainst": 23,
+      "goalDifference": -2,
+      "points": 17
+    },
+    {
+      "teamId": "65",
+      "name": "1. FC Köln",
+      "shortName": "Köln",
+      "position": 11,
+      "played": 13,
+      "wins": 4,
+      "draws": 4,
+      "losses": 5,
+      "goalsFor": 20,
+      "goalsAgainst": 18,
+      "goalDifference": 2,
+      "points": 16
     },
     {
       "teamId": "81",
       "name": "1. FSV Mainz 05",
       "shortName": "Mainz",
-      "position": 9,
+      "position": 12,
       "played": 12,
       "wins": 5,
       "draws": 1,
@@ -5054,24 +5111,10 @@
       "points": 16
     },
     {
-      "teamId": "198",
-      "name": "SV 07 Elversberg",
-      "shortName": "Elversberg",
-      "position": 10,
-      "played": 12,
-      "wins": 5,
-      "draws": 1,
-      "losses": 6,
-      "goalsFor": 22,
-      "goalsAgainst": 26,
-      "goalDifference": -4,
-      "points": 16
-    },
-    {
       "teamId": "100",
       "name": "Hamburger SV",
       "shortName": "HSV",
-      "position": 11,
+      "position": 13,
       "played": 13,
       "wins": 5,
       "draws": 1,
@@ -5082,45 +5125,17 @@
       "points": 16
     },
     {
-      "teamId": "16",
-      "name": "VfB Stuttgart",
-      "shortName": "Stuttgart",
-      "position": 12,
-      "played": 12,
-      "wins": 4,
-      "draws": 2,
-      "losses": 6,
-      "goalsFor": 19,
-      "goalsAgainst": 22,
-      "goalDifference": -3,
-      "points": 14
-    },
-    {
-      "teamId": "65",
-      "name": "1. FC Köln",
-      "shortName": "Köln",
-      "position": 13,
-      "played": 12,
-      "wins": 3,
-      "draws": 4,
-      "losses": 5,
-      "goalsFor": 16,
-      "goalsAgainst": 17,
-      "goalDifference": -1,
-      "points": 13
-    },
-    {
       "teamId": "31",
       "name": "SC Paderborn 07",
       "shortName": "Paderborn",
       "position": 14,
-      "played": 12,
+      "played": 13,
       "wins": 3,
       "draws": 4,
-      "losses": 5,
-      "goalsFor": 16,
-      "goalsAgainst": 17,
-      "goalDifference": -1,
+      "losses": 6,
+      "goalsFor": 17,
+      "goalsAgainst": 21,
+      "goalDifference": -4,
       "points": 13
     },
     {
@@ -5156,13 +5171,13 @@
       "name": "1. FC Union Berlin",
       "shortName": "Union Berlin",
       "position": 17,
-      "played": 12,
+      "played": 13,
       "wins": 1,
       "draws": 4,
-      "losses": 7,
-      "goalsFor": 10,
-      "goalsAgainst": 30,
-      "goalDifference": -20,
+      "losses": 8,
+      "goalsFor": 11,
+      "goalsAgainst": 32,
+      "goalDifference": -21,
       "points": 7
     },
     {
@@ -5170,14 +5185,14 @@
       "name": "Borussia Mönchengladbach",
       "shortName": "Gladbach",
       "position": 18,
-      "played": 12,
+      "played": 13,
       "wins": 1,
-      "draws": 2,
+      "draws": 3,
       "losses": 9,
-      "goalsFor": 16,
-      "goalsAgainst": 32,
+      "goalsFor": 18,
+      "goalsAgainst": 34,
       "goalDifference": -16,
-      "points": 5
+      "points": 6
     }
   ],
   "teams": [
@@ -5276,9 +5291,9 @@
     "8": "2026-11-16T13:38:20.114Z",
     "9": "2026-11-23T15:58:08.704Z",
     "10": "2026-12-06T14:24:38.590Z",
-    "11": "2026-12-11T21:57:50.736Z",
-    "12": "2026-12-11T21:57:50.736Z",
-    "13": "2026-12-11T21:57:50.736Z"
+    "11": "2026-12-12T20:44:06.494Z",
+    "12": "2026-12-12T20:44:06.494Z",
+    "13": "2026-12-12T20:44:06.494Z"
   },
   "groupChanges": {
     "8": "2026-11-02T10:24:43.753",
@@ -5286,6 +5301,6 @@
     "10": "2026-11-22T19:30:39.223",
     "11": "2026-11-29T21:24:56.217",
     "12": "2026-12-06T19:27:11.18",
-    "13": "2026-12-11T22:24:45.097"
+    "13": "2026-12-12T20:27:23.273"
   }
 }

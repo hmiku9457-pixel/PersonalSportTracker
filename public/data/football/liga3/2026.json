@@ -6,7 +6,7 @@
   "seasonLabel": "2026/27",
   "complete": false,
   "calendarCheckedAt": "2026-12-11T21:57:52.814Z",
-  "updatedAt": "2026-12-11T21:57:52.814Z",
+  "updatedAt": "2026-12-12T20:44:08.150Z",
   "matches": [
     {
       "id": "84745",
@@ -2893,7 +2893,7 @@
       "groupOrderId": 17,
       "groupName": "17. Spieltag",
       "date": "2026-12-11T18:00:00Z",
-      "updated": "2026-12-11T21:52:19.077",
+      "updated": "2026-12-12T15:20:01.77",
       "finished": true,
       "homeTeamId": "2199",
       "homeTeam": "Viktoria Köln",
@@ -2911,90 +2911,108 @@
       "groupOrderId": 17,
       "groupName": "17. Spieltag",
       "date": "2026-12-12T13:00:00Z",
-      "updated": "2026-07-09T08:49:48.967",
-      "finished": false,
+      "updated": "2026-12-12T16:10:37.963",
+      "finished": true,
       "homeTeamId": "109",
       "homeTeam": "Rot-Weiss Essen",
       "homeShortName": "Rot-Weiss Essen",
       "awayTeamId": "107",
       "awayTeam": "MSV Duisburg",
       "awayShortName": "Duisburg",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "84908",
       "groupOrderId": 17,
       "groupName": "17. Spieltag",
       "date": "2026-12-12T13:00:00Z",
-      "updated": "2026-07-09T08:50:05.68",
-      "finished": false,
+      "updated": "2026-12-12T16:11:19.357",
+      "finished": true,
       "homeTeamId": "174",
       "homeTeam": "SV Wehen Wiesbaden",
       "homeShortName": "Wiesbaden",
       "awayTeamId": "184",
       "awayTeam": "VfB Stuttgart II",
       "awayShortName": "Stuttgart II",
-      "result": null
+      "result": {
+        "home": 3,
+        "away": 1
+      }
     },
     {
       "id": "84909",
       "groupOrderId": 17,
       "groupName": "17. Spieltag",
       "date": "2026-12-12T13:00:00Z",
-      "updated": "2026-07-09T08:50:18.587",
-      "finished": false,
+      "updated": "2026-12-12T16:11:28.873",
+      "finished": true,
       "homeTeamId": "553",
       "homeTeam": "SV Waldhof Mannheim",
       "homeShortName": "Mannheim",
       "awayTeamId": "181",
       "awayTeam": "Jahn Regensburg",
       "awayShortName": "Regensburg",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": "84912",
       "groupOrderId": 17,
       "groupName": "17. Spieltag",
       "date": "2026-12-12T13:00:00Z",
-      "updated": "2026-07-09T08:50:47.617",
-      "finished": false,
+      "updated": "2026-12-12T15:54:36.57",
+      "finished": true,
       "homeTeamId": "417",
       "homeTeam": "1. FC Saarbrücken",
       "homeShortName": "Saarbrücken",
       "awayTeamId": "398",
       "awayTeam": "Würzburger Kickers",
       "awayShortName": "Würzburg",
-      "result": null
+      "result": {
+        "home": 3,
+        "away": 1
+      }
     },
     {
       "id": "84913",
       "groupOrderId": 17,
       "groupName": "17. Spieltag",
       "date": "2026-12-12T13:00:00Z",
-      "updated": "2026-07-09T08:50:56.937",
-      "finished": false,
+      "updated": "2026-12-12T16:12:22.867",
+      "finished": true,
       "homeTeamId": "126",
       "homeTeam": "TSV Havelse",
       "homeShortName": "",
       "awayTeamId": "2396",
       "awayTeam": "TSG 1899 Hoffenheim II",
       "awayShortName": "TSG 1899 Hoffenheim II",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": "84905",
       "groupOrderId": 17,
       "groupName": "17. Spieltag",
       "date": "2026-12-12T15:30:00Z",
-      "updated": "2026-11-13T07:06:42.893",
-      "finished": false,
+      "updated": "2026-12-12T18:27:10.23",
+      "finished": true,
       "homeTeamId": "188",
       "homeTeam": "Preußen Münster",
       "homeShortName": "Münster",
       "awayTeamId": "599",
       "awayTeam": "SV Meppen",
       "awayShortName": "Meppen",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 1
+      }
     },
     {
       "id": "84914",
@@ -6208,32 +6226,32 @@
       "points": 41
     },
     {
-      "teamId": "107",
-      "name": "MSV Duisburg",
-      "shortName": "Duisburg",
-      "position": 2,
-      "played": 16,
-      "wins": 12,
-      "draws": 2,
-      "losses": 2,
-      "goalsFor": 40,
-      "goalsAgainst": 20,
-      "goalDifference": 20,
-      "points": 38
-    },
-    {
       "teamId": "109",
       "name": "Rot-Weiss Essen",
       "shortName": "Rot-Weiss Essen",
-      "position": 3,
-      "played": 16,
-      "wins": 11,
+      "position": 2,
+      "played": 17,
+      "wins": 12,
       "draws": 3,
       "losses": 2,
-      "goalsFor": 27,
-      "goalsAgainst": 13,
-      "goalDifference": 14,
-      "points": 36
+      "goalsFor": 29,
+      "goalsAgainst": 14,
+      "goalDifference": 15,
+      "points": 39
+    },
+    {
+      "teamId": "107",
+      "name": "MSV Duisburg",
+      "shortName": "Duisburg",
+      "position": 3,
+      "played": 17,
+      "wins": 12,
+      "draws": 2,
+      "losses": 3,
+      "goalsFor": 41,
+      "goalsAgainst": 22,
+      "goalDifference": 19,
+      "points": 38
     },
     {
       "teamId": "23",
@@ -6250,24 +6268,52 @@
       "points": 29
     },
     {
+      "teamId": "174",
+      "name": "SV Wehen Wiesbaden",
+      "shortName": "Wiesbaden",
+      "position": 5,
+      "played": 17,
+      "wins": 7,
+      "draws": 5,
+      "losses": 5,
+      "goalsFor": 31,
+      "goalsAgainst": 21,
+      "goalDifference": 10,
+      "points": 26
+    },
+    {
+      "teamId": "417",
+      "name": "1. FC Saarbrücken",
+      "shortName": "Saarbrücken",
+      "position": 6,
+      "played": 17,
+      "wins": 8,
+      "draws": 2,
+      "losses": 7,
+      "goalsFor": 37,
+      "goalsAgainst": 31,
+      "goalDifference": 6,
+      "points": 26
+    },
+    {
       "teamId": "2396",
       "name": "TSG 1899 Hoffenheim II",
       "shortName": "TSG 1899 Hoffenheim II",
-      "position": 5,
-      "played": 16,
+      "position": 7,
+      "played": 17,
       "wins": 8,
       "draws": 1,
-      "losses": 7,
+      "losses": 8,
       "goalsFor": 28,
-      "goalsAgainst": 23,
-      "goalDifference": 5,
+      "goalsAgainst": 24,
+      "goalDifference": 4,
       "points": 25
     },
     {
       "teamId": "102",
       "name": "Hansa Rostock",
       "shortName": "Rostock",
-      "position": 6,
+      "position": 8,
       "played": 16,
       "wins": 7,
       "draws": 4,
@@ -6278,52 +6324,38 @@
       "points": 25
     },
     {
-      "teamId": "174",
-      "name": "SV Wehen Wiesbaden",
-      "shortName": "Wiesbaden",
-      "position": 7,
-      "played": 16,
-      "wins": 6,
-      "draws": 5,
-      "losses": 5,
-      "goalsFor": 28,
-      "goalsAgainst": 20,
-      "goalDifference": 8,
-      "points": 23
-    },
-    {
-      "teamId": "417",
-      "name": "1. FC Saarbrücken",
-      "shortName": "Saarbrücken",
-      "position": 8,
-      "played": 16,
+      "teamId": "553",
+      "name": "SV Waldhof Mannheim",
+      "shortName": "Mannheim",
+      "position": 9,
+      "played": 17,
       "wins": 7,
       "draws": 2,
-      "losses": 7,
-      "goalsFor": 34,
-      "goalsAgainst": 30,
-      "goalDifference": 4,
+      "losses": 8,
+      "goalsFor": 26,
+      "goalsAgainst": 27,
+      "goalDifference": -1,
       "points": 23
     },
     {
       "teamId": "184",
       "name": "VfB Stuttgart II",
       "shortName": "Stuttgart II",
-      "position": 9,
-      "played": 16,
+      "position": 10,
+      "played": 17,
       "wins": 6,
       "draws": 4,
-      "losses": 6,
-      "goalsFor": 28,
-      "goalsAgainst": 28,
-      "goalDifference": 0,
+      "losses": 7,
+      "goalsFor": 29,
+      "goalsAgainst": 31,
+      "goalDifference": -2,
       "points": 22
     },
     {
       "teamId": "171",
       "name": "FC Ingolstadt 04",
       "shortName": "Ingolstadt",
-      "position": 10,
+      "position": 11,
       "played": 16,
       "wins": 6,
       "draws": 4,
@@ -6332,20 +6364,6 @@
       "goalsAgainst": 27,
       "goalDifference": -6,
       "points": 22
-    },
-    {
-      "teamId": "553",
-      "name": "SV Waldhof Mannheim",
-      "shortName": "Mannheim",
-      "position": 11,
-      "played": 16,
-      "wins": 6,
-      "draws": 2,
-      "losses": 8,
-      "goalsFor": 25,
-      "goalsAgainst": 27,
-      "goalDifference": -2,
-      "points": 20
     },
     {
       "teamId": "185",
@@ -6362,59 +6380,59 @@
       "points": 20
     },
     {
+      "teamId": "188",
+      "name": "Preußen Münster",
+      "shortName": "Münster",
+      "position": 13,
+      "played": 17,
+      "wins": 5,
+      "draws": 5,
+      "losses": 7,
+      "goalsFor": 24,
+      "goalsAgainst": 31,
+      "goalDifference": -7,
+      "points": 20
+    },
+    {
       "teamId": "599",
       "name": "SV Meppen",
       "shortName": "Meppen",
-      "position": 13,
-      "played": 16,
+      "position": 14,
+      "played": 17,
       "wins": 5,
       "draws": 4,
-      "losses": 7,
-      "goalsFor": 20,
-      "goalsAgainst": 22,
-      "goalDifference": -2,
+      "losses": 8,
+      "goalsFor": 21,
+      "goalsAgainst": 24,
+      "goalDifference": -3,
       "points": 19
     },
     {
       "teamId": "181",
       "name": "Jahn Regensburg",
       "shortName": "Regensburg",
-      "position": 14,
-      "played": 16,
+      "position": 15,
+      "played": 17,
       "wins": 4,
       "draws": 6,
-      "losses": 6,
-      "goalsFor": 27,
-      "goalsAgainst": 26,
-      "goalDifference": 1,
-      "points": 18
-    },
-    {
-      "teamId": "188",
-      "name": "Preußen Münster",
-      "shortName": "Münster",
-      "position": 15,
-      "played": 16,
-      "wins": 4,
-      "draws": 5,
       "losses": 7,
-      "goalsFor": 22,
-      "goalsAgainst": 30,
-      "goalDifference": -8,
-      "points": 17
+      "goalsFor": 27,
+      "goalsAgainst": 27,
+      "goalDifference": 0,
+      "points": 18
     },
     {
       "teamId": "398",
       "name": "Würzburger Kickers",
       "shortName": "Würzburg",
       "position": 16,
-      "played": 16,
+      "played": 17,
       "wins": 5,
       "draws": 2,
-      "losses": 9,
-      "goalsFor": 22,
-      "goalsAgainst": 33,
-      "goalDifference": -11,
+      "losses": 10,
+      "goalsFor": 23,
+      "goalsAgainst": 36,
+      "goalDifference": -13,
       "points": 17
     },
     {
@@ -6464,14 +6482,14 @@
       "name": "TSV Havelse",
       "shortName": "TSV Havelse",
       "position": 20,
-      "played": 16,
-      "wins": 2,
+      "played": 17,
+      "wins": 3,
       "draws": 4,
       "losses": 10,
-      "goalsFor": 19,
+      "goalsFor": 20,
       "goalsAgainst": 42,
-      "goalDifference": -23,
-      "points": 10
+      "goalDifference": -22,
+      "points": 13
     }
   ],
   "teams": [
@@ -6580,9 +6598,9 @@
     "12": "2026-11-16T13:38:24.478Z",
     "13": "2026-11-23T15:58:10.014Z",
     "14": "2026-12-07T16:59:34.937Z",
-    "15": "2026-12-11T21:57:52.814Z",
-    "16": "2026-12-11T21:57:52.814Z",
-    "17": "2026-12-11T21:57:52.814Z"
+    "15": "2026-12-12T20:44:08.150Z",
+    "16": "2026-12-12T20:44:08.150Z",
+    "17": "2026-12-12T20:44:08.150Z"
   },
   "groupChanges": {
     "12": "2026-11-01T21:22:59.953",
@@ -6590,6 +6608,6 @@
     "14": "2026-11-22T21:36:19.327",
     "15": "2026-11-29T21:27:16.113",
     "16": "2026-12-06T21:24:13.02",
-    "17": "2026-12-11T21:52:19.077"
+    "17": "2026-12-12T18:27:10.23"
   }
 }

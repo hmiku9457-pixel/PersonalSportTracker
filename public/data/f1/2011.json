@@ -24,7 +24,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:29:30.259",
+          "finishMillis": 5370259,
+          "lapsCompleted": 58
         },
         {
           "driverId": "hamilton",
@@ -36,7 +39,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+22.297",
+          "finishMillis": 5392556,
+          "lapsCompleted": 58
         },
         {
           "driverId": "petrov",
@@ -48,7 +54,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+30.560",
+          "finishMillis": 5400819,
+          "lapsCompleted": 58
         },
         {
           "driverId": "alonso",
@@ -60,7 +69,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+31.772",
+          "finishMillis": 5402031,
+          "lapsCompleted": 58
         },
         {
           "driverId": "webber",
@@ -72,7 +84,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+38.171",
+          "finishMillis": 5408430,
+          "lapsCompleted": 58
         },
         {
           "driverId": "button",
@@ -84,7 +99,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+54.304",
+          "finishMillis": 5424563,
+          "lapsCompleted": 58
         },
         {
           "driverId": "massa",
@@ -96,7 +114,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:25.186",
+          "finishMillis": 5455445,
+          "lapsCompleted": 58
         },
         {
           "driverId": "buemi",
@@ -108,7 +129,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 4,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "sutil",
@@ -120,7 +144,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 2,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "resta",
@@ -132,7 +159,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "alguersuari",
@@ -144,7 +174,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "heidfeld",
@@ -156,7 +189,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "trulli",
@@ -168,7 +204,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "ambrosio",
@@ -180,7 +219,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+4 Laps"
+          "status": "+4 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "glock",
@@ -192,7 +234,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+9 Laps"
+          "status": "+9 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 49
         },
         {
           "driverId": "barrichello",
@@ -204,7 +249,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Transmission"
+          "status": "Transmission",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 48
         },
         {
           "driverId": "rosberg",
@@ -216,7 +264,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 22
         },
         {
           "driverId": "kovalainen",
@@ -228,7 +279,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Water leak"
+          "status": "Water leak",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 19
         },
         {
           "driverId": "michael_schumacher",
@@ -240,7 +294,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 19
         },
         {
           "driverId": "maldonado",
@@ -252,7 +309,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Transmission"
+          "status": "Transmission",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 9
         },
         {
           "driverId": "kobayashi",
@@ -264,7 +324,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Disqualified"
+          "status": "Disqualified",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 58
         },
         {
           "driverId": "perez",
@@ -276,7 +339,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Disqualified"
+          "status": "Disqualified",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 58
         }
       ],
       "sprintResults": null
@@ -300,7 +366,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:37:39.832",
+          "finishMillis": 5859832,
+          "lapsCompleted": 56
         },
         {
           "driverId": "button",
@@ -312,7 +381,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+3.261",
+          "finishMillis": 5863093,
+          "lapsCompleted": 56
         },
         {
           "driverId": "heidfeld",
@@ -324,7 +396,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+25.075",
+          "finishMillis": 5884907,
+          "lapsCompleted": 56
         },
         {
           "driverId": "webber",
@@ -336,7 +411,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+26.384",
+          "finishMillis": 5886216,
+          "lapsCompleted": 56
         },
         {
           "driverId": "massa",
@@ -348,7 +426,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+36.958",
+          "finishMillis": 5896790,
+          "lapsCompleted": 56
         },
         {
           "driverId": "alonso",
@@ -360,7 +441,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+37.248",
+          "finishMillis": 5897080,
+          "lapsCompleted": 56
         },
         {
           "driverId": "kobayashi",
@@ -372,7 +456,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:06.439",
+          "finishMillis": 5926271,
+          "lapsCompleted": 56
         },
         {
           "driverId": "hamilton",
@@ -384,7 +471,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 4,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:09.957",
+          "finishMillis": 5929789,
+          "lapsCompleted": 56
         },
         {
           "driverId": "michael_schumacher",
@@ -396,7 +486,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 2,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:24.896",
+          "finishMillis": 5944728,
+          "lapsCompleted": 56
         },
         {
           "driverId": "resta",
@@ -408,7 +501,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 1,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:31.563",
+          "finishMillis": 5951395,
+          "lapsCompleted": 56
         },
         {
           "driverId": "sutil",
@@ -420,7 +516,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": "+1:41.379",
+          "finishMillis": 5961211,
+          "lapsCompleted": 55
         },
         {
           "driverId": "rosberg",
@@ -432,7 +531,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "buemi",
@@ -444,7 +546,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "alguersuari",
@@ -456,7 +561,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "kovalainen",
@@ -468,7 +576,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "glock",
@@ -480,7 +591,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "petrov",
@@ -492,7 +606,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 52
         },
         {
           "driverId": "liuzzi",
@@ -504,7 +621,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+10 Laps"
+          "status": "+10 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 46
         },
         {
           "driverId": "ambrosio",
@@ -516,7 +636,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 42
         },
         {
           "driverId": "trulli",
@@ -528,7 +651,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Clutch"
+          "status": "Clutch",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 31
         },
         {
           "driverId": "perez",
@@ -540,7 +666,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 23
         },
         {
           "driverId": "barrichello",
@@ -552,7 +681,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 22
         },
         {
           "driverId": "karthikeyan",
@@ -564,7 +696,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+42 Laps"
+          "status": "+42 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 14
         },
         {
           "driverId": "maldonado",
@@ -576,7 +711,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Engine misfire"
+          "status": "Engine misfire",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 8
         }
       ],
       "sprintResults": null
@@ -600,7 +738,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:36:58.226",
+          "finishMillis": 5818226,
+          "lapsCompleted": 56
         },
         {
           "driverId": "vettel",
@@ -612,7 +753,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+5.198",
+          "finishMillis": 5823424,
+          "lapsCompleted": 56
         },
         {
           "driverId": "webber",
@@ -624,7 +768,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+7.555",
+          "finishMillis": 5825781,
+          "lapsCompleted": 56
         },
         {
           "driverId": "button",
@@ -636,7 +783,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+10.000",
+          "finishMillis": 5828226,
+          "lapsCompleted": 56
         },
         {
           "driverId": "rosberg",
@@ -648,7 +798,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+13.448",
+          "finishMillis": 5831674,
+          "lapsCompleted": 56
         },
         {
           "driverId": "massa",
@@ -660,7 +813,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+15.840",
+          "finishMillis": 5834066,
+          "lapsCompleted": 56
         },
         {
           "driverId": "alonso",
@@ -672,7 +828,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+30.622",
+          "finishMillis": 5848848,
+          "lapsCompleted": 56
         },
         {
           "driverId": "michael_schumacher",
@@ -684,7 +843,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 4,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+31.026",
+          "finishMillis": 5849252,
+          "lapsCompleted": 56
         },
         {
           "driverId": "petrov",
@@ -696,7 +858,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 2,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+57.404",
+          "finishMillis": 5875630,
+          "lapsCompleted": 56
         },
         {
           "driverId": "kobayashi",
@@ -708,7 +873,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 1,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:03.273",
+          "finishMillis": 5881499,
+          "lapsCompleted": 56
         },
         {
           "driverId": "resta",
@@ -720,7 +888,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:08.757",
+          "finishMillis": 5886983,
+          "lapsCompleted": 56
         },
         {
           "driverId": "heidfeld",
@@ -732,7 +903,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:12.739",
+          "finishMillis": 5890965,
+          "lapsCompleted": 56
         },
         {
           "driverId": "barrichello",
@@ -744,7 +918,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:30.189",
+          "finishMillis": 5908415,
+          "lapsCompleted": 56
         },
         {
           "driverId": "buemi",
@@ -756,7 +933,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:30.671",
+          "finishMillis": 5908897,
+          "lapsCompleted": 56
         },
         {
           "driverId": "sutil",
@@ -768,7 +948,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "kovalainen",
@@ -780,7 +963,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "perez",
@@ -792,7 +978,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "maldonado",
@@ -804,7 +993,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "trulli",
@@ -816,7 +1008,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "ambrosio",
@@ -828,7 +1023,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "glock",
@@ -840,7 +1038,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "liuzzi",
@@ -852,7 +1053,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "karthikeyan",
@@ -864,7 +1068,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "alguersuari",
@@ -876,7 +1083,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Wheel"
+          "status": "Wheel",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 9
         }
       ],
       "sprintResults": null
@@ -900,7 +1110,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:30:17.558",
+          "finishMillis": 5417558,
+          "lapsCompleted": 58
         },
         {
           "driverId": "webber",
@@ -912,7 +1125,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+8.807",
+          "finishMillis": 5426365,
+          "lapsCompleted": 58
         },
         {
           "driverId": "alonso",
@@ -924,7 +1140,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+10.075",
+          "finishMillis": 5427633,
+          "lapsCompleted": 58
         },
         {
           "driverId": "hamilton",
@@ -936,7 +1155,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+40.232",
+          "finishMillis": 5457790,
+          "lapsCompleted": 58
         },
         {
           "driverId": "rosberg",
@@ -948,7 +1170,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+47.539",
+          "finishMillis": 5465097,
+          "lapsCompleted": 58
         },
         {
           "driverId": "button",
@@ -960,7 +1185,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+59.431",
+          "finishMillis": 5476989,
+          "lapsCompleted": 58
         },
         {
           "driverId": "heidfeld",
@@ -972,7 +1200,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:00.857",
+          "finishMillis": 5478415,
+          "lapsCompleted": 58
         },
         {
           "driverId": "petrov",
@@ -984,7 +1215,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 4,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:08.168",
+          "finishMillis": 5485726,
+          "lapsCompleted": 58
         },
         {
           "driverId": "buemi",
@@ -996,7 +1230,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 2,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:09.394",
+          "finishMillis": 5486952,
+          "lapsCompleted": 58
         },
         {
           "driverId": "kobayashi",
@@ -1008,7 +1245,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 1,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:18.021",
+          "finishMillis": 5495579,
+          "lapsCompleted": 58
         },
         {
           "driverId": "massa",
@@ -1020,7 +1260,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:19.823",
+          "finishMillis": 5497381,
+          "lapsCompleted": 58
         },
         {
           "driverId": "michael_schumacher",
@@ -1032,7 +1275,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:25.444",
+          "finishMillis": 5503002,
+          "lapsCompleted": 58
         },
         {
           "driverId": "sutil",
@@ -1044,7 +1290,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "perez",
@@ -1056,7 +1305,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "barrichello",
@@ -1068,7 +1320,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "alguersuari",
@@ -1080,7 +1335,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "maldonado",
@@ -1092,7 +1350,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "trulli",
@@ -1104,7 +1365,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "kovalainen",
@@ -1116,7 +1380,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "ambrosio",
@@ -1128,7 +1395,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "karthikeyan",
@@ -1140,7 +1410,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "liuzzi",
@@ -1152,7 +1425,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+5 Laps"
+          "status": "+5 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 53
         },
         {
           "driverId": "resta",
@@ -1164,7 +1440,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "Retired"
+          "status": "Retired",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 44
         },
         {
           "driverId": "glock",
@@ -1176,7 +1455,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 0
         }
       ],
       "sprintResults": null
@@ -1200,7 +1482,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:39:03.301",
+          "finishMillis": 5943301,
+          "lapsCompleted": 66
         },
         {
           "driverId": "hamilton",
@@ -1212,7 +1497,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+0.630",
+          "finishMillis": 5943931,
+          "lapsCompleted": 66
         },
         {
           "driverId": "button",
@@ -1224,7 +1512,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+35.697",
+          "finishMillis": 5978998,
+          "lapsCompleted": 66
         },
         {
           "driverId": "webber",
@@ -1236,7 +1527,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+47.966",
+          "finishMillis": 5991267,
+          "lapsCompleted": 66
         },
         {
           "driverId": "alonso",
@@ -1248,7 +1542,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 10,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "michael_schumacher",
@@ -1260,7 +1557,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 8,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "rosberg",
@@ -1272,7 +1572,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 6,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "heidfeld",
@@ -1284,7 +1587,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 4,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "perez",
@@ -1296,7 +1602,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 2,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "kobayashi",
@@ -1308,7 +1617,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "petrov",
@@ -1320,7 +1632,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "resta",
@@ -1332,7 +1647,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "sutil",
@@ -1344,7 +1662,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "buemi",
@@ -1356,7 +1677,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "maldonado",
@@ -1368,7 +1692,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "alguersuari",
@@ -1380,7 +1707,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 64
         },
         {
           "driverId": "barrichello",
@@ -1392,7 +1722,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 64
         },
         {
           "driverId": "trulli",
@@ -1404,7 +1737,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 64
         },
         {
           "driverId": "glock",
@@ -1416,7 +1752,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 63
         },
         {
           "driverId": "ambrosio",
@@ -1428,7 +1767,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+4 Laps"
+          "status": "+4 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 62
         },
         {
           "driverId": "karthikeyan",
@@ -1440,7 +1782,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+5 Laps"
+          "status": "+5 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 61
         },
         {
           "driverId": "massa",
@@ -1452,7 +1797,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 58
         },
         {
           "driverId": "kovalainen",
@@ -1464,7 +1812,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 48
         },
         {
           "driverId": "liuzzi",
@@ -1476,7 +1827,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 28
         }
       ],
       "sprintResults": null
@@ -1500,7 +1854,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "2:09:38.373",
+          "finishMillis": 7778373,
+          "lapsCompleted": 78
         },
         {
           "driverId": "alonso",
@@ -1512,7 +1869,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1.138",
+          "finishMillis": 7779511,
+          "lapsCompleted": 78
         },
         {
           "driverId": "button",
@@ -1524,7 +1884,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+2.378",
+          "finishMillis": 7780751,
+          "lapsCompleted": 78
         },
         {
           "driverId": "webber",
@@ -1536,7 +1899,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+23.101",
+          "finishMillis": 7801474,
+          "lapsCompleted": 78
         },
         {
           "driverId": "kobayashi",
@@ -1548,7 +1914,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+26.916",
+          "finishMillis": 7805289,
+          "lapsCompleted": 78
         },
         {
           "driverId": "hamilton",
@@ -1560,7 +1929,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+27.210",
+          "finishMillis": 7805583,
+          "lapsCompleted": 78
         },
         {
           "driverId": "sutil",
@@ -1572,7 +1944,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 6,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 77
         },
         {
           "driverId": "heidfeld",
@@ -1584,7 +1959,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 4,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 77
         },
         {
           "driverId": "barrichello",
@@ -1596,7 +1974,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 2,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 77
         },
         {
           "driverId": "buemi",
@@ -1608,7 +1989,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 77
         },
         {
           "driverId": "rosberg",
@@ -1620,7 +2004,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 76
         },
         {
           "driverId": "resta",
@@ -1632,7 +2019,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 76
         },
         {
           "driverId": "trulli",
@@ -1644,7 +2034,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 76
         },
         {
           "driverId": "kovalainen",
@@ -1656,7 +2049,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 76
         },
         {
           "driverId": "ambrosio",
@@ -1668,7 +2064,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 75
         },
         {
           "driverId": "liuzzi",
@@ -1680,7 +2079,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 75
         },
         {
           "driverId": "karthikeyan",
@@ -1692,7 +2094,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+4 Laps"
+          "status": "+4 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 74
         },
         {
           "driverId": "maldonado",
@@ -1704,7 +2109,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 73
         },
         {
           "driverId": "petrov",
@@ -1716,7 +2124,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 67
         },
         {
           "driverId": "alguersuari",
@@ -1728,7 +2139,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 66
         },
         {
           "driverId": "massa",
@@ -1740,7 +2154,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 32
         },
         {
           "driverId": "michael_schumacher",
@@ -1752,7 +2169,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "Engine"
+          "status": "Engine",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 32
         },
         {
           "driverId": "glock",
@@ -1764,7 +2184,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "Suspension"
+          "status": "Suspension",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 30
         },
         {
           "driverId": "perez",
@@ -1776,7 +2199,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Injury"
+          "status": "Injury",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 0
         }
       ],
       "sprintResults": null
@@ -1800,7 +2226,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "4:04:39.537",
+          "finishMillis": 14679537,
+          "lapsCompleted": 70
         },
         {
           "driverId": "vettel",
@@ -1812,7 +2241,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+2.709",
+          "finishMillis": 14682246,
+          "lapsCompleted": 70
         },
         {
           "driverId": "webber",
@@ -1824,7 +2256,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+13.828",
+          "finishMillis": 14693365,
+          "lapsCompleted": 70
         },
         {
           "driverId": "michael_schumacher",
@@ -1836,7 +2271,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+14.219",
+          "finishMillis": 14693756,
+          "lapsCompleted": 70
         },
         {
           "driverId": "petrov",
@@ -1848,7 +2286,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+20.395",
+          "finishMillis": 14699932,
+          "lapsCompleted": 70
         },
         {
           "driverId": "massa",
@@ -1860,7 +2301,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+33.225",
+          "finishMillis": 14712762,
+          "lapsCompleted": 70
         },
         {
           "driverId": "kobayashi",
@@ -1872,7 +2316,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+33.270",
+          "finishMillis": 14712807,
+          "lapsCompleted": 70
         },
         {
           "driverId": "alguersuari",
@@ -1884,7 +2331,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 4,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+35.964",
+          "finishMillis": 14715501,
+          "lapsCompleted": 70
         },
         {
           "driverId": "barrichello",
@@ -1896,7 +2346,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 2,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+45.117",
+          "finishMillis": 14724654,
+          "lapsCompleted": 70
         },
         {
           "driverId": "buemi",
@@ -1908,7 +2361,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 1,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+47.056",
+          "finishMillis": 14726593,
+          "lapsCompleted": 70
         },
         {
           "driverId": "rosberg",
@@ -1920,7 +2376,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+50.454",
+          "finishMillis": 14729991,
+          "lapsCompleted": 70
         },
         {
           "driverId": "rosa",
@@ -1932,7 +2391,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:03.607",
+          "finishMillis": 14743144,
+          "lapsCompleted": 70
         },
         {
           "driverId": "liuzzi",
@@ -1944,7 +2406,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "ambrosio",
@@ -1956,7 +2421,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "glock",
@@ -1968,7 +2436,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "trulli",
@@ -1980,7 +2451,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "karthikeyan",
@@ -1992,7 +2466,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "resta",
@@ -2004,7 +2481,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 67
         },
         {
           "driverId": "maldonado",
@@ -2016,7 +2496,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Retired"
+          "status": "Retired",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 61
         },
         {
           "driverId": "heidfeld",
@@ -2028,7 +2511,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "sutil",
@@ -2040,7 +2526,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 49
         },
         {
           "driverId": "alonso",
@@ -2052,7 +2541,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 36
         },
         {
           "driverId": "kovalainen",
@@ -2064,7 +2556,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Transmission"
+          "status": "Transmission",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 28
         },
         {
           "driverId": "hamilton",
@@ -2076,7 +2571,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 7
         }
       ],
       "sprintResults": null
@@ -2100,7 +2598,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:39:36.169",
+          "finishMillis": 5976169,
+          "lapsCompleted": 57
         },
         {
           "driverId": "alonso",
@@ -2112,7 +2613,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+10.891",
+          "finishMillis": 5987060,
+          "lapsCompleted": 57
         },
         {
           "driverId": "webber",
@@ -2124,7 +2628,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+27.255",
+          "finishMillis": 6003424,
+          "lapsCompleted": 57
         },
         {
           "driverId": "hamilton",
@@ -2136,7 +2643,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+46.190",
+          "finishMillis": 6022359,
+          "lapsCompleted": 57
         },
         {
           "driverId": "massa",
@@ -2148,7 +2658,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+51.705",
+          "finishMillis": 6027874,
+          "lapsCompleted": 57
         },
         {
           "driverId": "button",
@@ -2160,7 +2673,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:00.065",
+          "finishMillis": 6036234,
+          "lapsCompleted": 57
         },
         {
           "driverId": "rosberg",
@@ -2172,7 +2688,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:38.090",
+          "finishMillis": 6074259,
+          "lapsCompleted": 57
         },
         {
           "driverId": "alguersuari",
@@ -2184,7 +2703,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 4,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "sutil",
@@ -2196,7 +2718,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 2,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "heidfeld",
@@ -2208,7 +2733,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "perez",
@@ -2220,7 +2748,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "barrichello",
@@ -2232,7 +2763,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "buemi",
@@ -2244,7 +2778,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "resta",
@@ -2256,7 +2793,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "petrov",
@@ -2268,7 +2808,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "kobayashi",
@@ -2280,7 +2823,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "michael_schumacher",
@@ -2292,7 +2838,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "maldonado",
@@ -2304,7 +2853,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "kovalainen",
@@ -2316,7 +2868,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "trulli",
@@ -2328,7 +2883,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "glock",
@@ -2340,7 +2898,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "ambrosio",
@@ -2352,7 +2913,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "liuzzi",
@@ -2364,7 +2928,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "karthikeyan",
@@ -2376,7 +2943,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         }
       ],
       "sprintResults": null
@@ -2400,7 +2970,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:28:41.196",
+          "finishMillis": 5321196,
+          "lapsCompleted": 52
         },
         {
           "driverId": "vettel",
@@ -2412,7 +2985,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+16.511",
+          "finishMillis": 5337707,
+          "lapsCompleted": 52
         },
         {
           "driverId": "webber",
@@ -2424,7 +3000,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+16.947",
+          "finishMillis": 5338143,
+          "lapsCompleted": 52
         },
         {
           "driverId": "hamilton",
@@ -2436,7 +3015,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+28.986",
+          "finishMillis": 5350182,
+          "lapsCompleted": 52
         },
         {
           "driverId": "massa",
@@ -2448,7 +3030,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+29.010",
+          "finishMillis": 5350206,
+          "lapsCompleted": 52
         },
         {
           "driverId": "rosberg",
@@ -2460,7 +3045,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:00.665",
+          "finishMillis": 5381861,
+          "lapsCompleted": 52
         },
         {
           "driverId": "perez",
@@ -2472,7 +3060,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:05.590",
+          "finishMillis": 5386786,
+          "lapsCompleted": 52
         },
         {
           "driverId": "heidfeld",
@@ -2484,7 +3075,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 4,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:15.542",
+          "finishMillis": 5396738,
+          "lapsCompleted": 52
         },
         {
           "driverId": "michael_schumacher",
@@ -2496,7 +3090,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 2,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:17.912",
+          "finishMillis": 5399108,
+          "lapsCompleted": 52
         },
         {
           "driverId": "alguersuari",
@@ -2508,7 +3105,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 1,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:19.108",
+          "finishMillis": 5400304,
+          "lapsCompleted": 52
         },
         {
           "driverId": "sutil",
@@ -2520,7 +3120,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:19.712",
+          "finishMillis": 5400908,
+          "lapsCompleted": 52
         },
         {
           "driverId": "petrov",
@@ -2532,7 +3135,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:20.681",
+          "finishMillis": 5401877,
+          "lapsCompleted": 52
         },
         {
           "driverId": "barrichello",
@@ -2544,7 +3150,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 51
         },
         {
           "driverId": "maldonado",
@@ -2556,7 +3165,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 51
         },
         {
           "driverId": "resta",
@@ -2568,7 +3180,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 51
         },
         {
           "driverId": "glock",
@@ -2580,7 +3195,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 50
         },
         {
           "driverId": "ambrosio",
@@ -2592,7 +3210,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 50
         },
         {
           "driverId": "liuzzi",
@@ -2604,7 +3225,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 50
         },
         {
           "driverId": "ricciardo",
@@ -2616,7 +3240,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 49
         },
         {
           "driverId": "button",
@@ -2628,7 +3255,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 0,
-          "status": "Wheel nut"
+          "status": "Wheel nut",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 39
         },
         {
           "driverId": "buemi",
@@ -2640,7 +3270,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 25
         },
         {
           "driverId": "kobayashi",
@@ -2652,7 +3285,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Engine"
+          "status": "Engine",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 23
         },
         {
           "driverId": "trulli",
@@ -2664,7 +3300,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Oil leak"
+          "status": "Oil leak",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 10
         },
         {
           "driverId": "kovalainen",
@@ -2676,7 +3315,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 2
         }
       ],
       "sprintResults": null
@@ -2700,7 +3342,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:37:30.334",
+          "finishMillis": 5850334,
+          "lapsCompleted": 60
         },
         {
           "driverId": "alonso",
@@ -2712,7 +3357,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+3.980",
+          "finishMillis": 5854314,
+          "lapsCompleted": 60
         },
         {
           "driverId": "webber",
@@ -2724,7 +3372,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+9.788",
+          "finishMillis": 5860122,
+          "lapsCompleted": 60
         },
         {
           "driverId": "vettel",
@@ -2736,7 +3387,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+47.921",
+          "finishMillis": 5898255,
+          "lapsCompleted": 60
         },
         {
           "driverId": "massa",
@@ -2748,7 +3402,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+52.252",
+          "finishMillis": 5902586,
+          "lapsCompleted": 60
         },
         {
           "driverId": "sutil",
@@ -2760,7 +3417,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:26.208",
+          "finishMillis": 5936542,
+          "lapsCompleted": 60
         },
         {
           "driverId": "rosberg",
@@ -2772,7 +3432,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 6,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "michael_schumacher",
@@ -2784,7 +3447,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 4,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "kobayashi",
@@ -2796,7 +3462,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 2,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "petrov",
@@ -2808,7 +3477,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "perez",
@@ -2820,7 +3492,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "alguersuari",
@@ -2832,7 +3507,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "resta",
@@ -2844,7 +3522,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "maldonado",
@@ -2856,7 +3537,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "buemi",
@@ -2868,7 +3552,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "kovalainen",
@@ -2880,7 +3567,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 58
         },
         {
           "driverId": "glock",
@@ -2892,7 +3582,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "ambrosio",
@@ -2904,7 +3597,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "ricciardo",
@@ -2916,7 +3612,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "chandhok",
@@ -2928,7 +3627,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+4 Laps"
+          "status": "+4 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "liuzzi",
@@ -2940,7 +3642,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "Electrical"
+          "status": "Electrical",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 37
         },
         {
           "driverId": "button",
@@ -2952,7 +3657,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 0,
-          "status": "Hydraulics"
+          "status": "Hydraulics",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 35
         },
         {
           "driverId": "barrichello",
@@ -2964,7 +3672,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Oil leak"
+          "status": "Oil leak",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 16
         },
         {
           "driverId": "heidfeld",
@@ -2976,7 +3687,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 9
         }
       ],
       "sprintResults": null
@@ -3000,7 +3714,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:46:42.337",
+          "finishMillis": 6402337,
+          "lapsCompleted": 70
         },
         {
           "driverId": "vettel",
@@ -3012,7 +3729,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+3.588",
+          "finishMillis": 6405925,
+          "lapsCompleted": 70
         },
         {
           "driverId": "alonso",
@@ -3024,7 +3744,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+19.819",
+          "finishMillis": 6422156,
+          "lapsCompleted": 70
         },
         {
           "driverId": "hamilton",
@@ -3036,7 +3759,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+48.338",
+          "finishMillis": 6450675,
+          "lapsCompleted": 70
         },
         {
           "driverId": "webber",
@@ -3048,7 +3774,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+49.742",
+          "finishMillis": 6452079,
+          "lapsCompleted": 70
         },
         {
           "driverId": "massa",
@@ -3060,7 +3789,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:23.176",
+          "finishMillis": 6485513,
+          "lapsCompleted": 70
         },
         {
           "driverId": "resta",
@@ -3072,7 +3804,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 6,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "buemi",
@@ -3084,7 +3819,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 4,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "rosberg",
@@ -3096,7 +3834,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 2,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "alguersuari",
@@ -3108,7 +3849,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "kobayashi",
@@ -3120,7 +3864,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "petrov",
@@ -3132,7 +3879,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "barrichello",
@@ -3144,7 +3894,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 68
         },
         {
           "driverId": "sutil",
@@ -3156,7 +3909,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 68
         },
         {
           "driverId": "perez",
@@ -3168,7 +3924,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 68
         },
         {
           "driverId": "maldonado",
@@ -3180,7 +3939,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 68
         },
         {
           "driverId": "glock",
@@ -3192,7 +3954,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+4 Laps"
+          "status": "+4 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 66
         },
         {
           "driverId": "ricciardo",
@@ -3204,7 +3969,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+4 Laps"
+          "status": "+4 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 66
         },
         {
           "driverId": "ambrosio",
@@ -3216,7 +3984,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+5 Laps"
+          "status": "+5 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "liuzzi",
@@ -3228,7 +3999,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+5 Laps"
+          "status": "+5 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 65
         },
         {
           "driverId": "kovalainen",
@@ -3240,7 +4014,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Water leak"
+          "status": "Water leak",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "michael_schumacher",
@@ -3252,7 +4029,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 26
         },
         {
           "driverId": "heidfeld",
@@ -3264,7 +4044,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Heat shield fire"
+          "status": "Heat shield fire",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 23
         },
         {
           "driverId": "trulli",
@@ -3276,7 +4059,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Oil leak"
+          "status": "Oil leak",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 17
         }
       ],
       "sprintResults": null
@@ -3300,7 +4086,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:26:44.893",
+          "finishMillis": 5204893,
+          "lapsCompleted": 44
         },
         {
           "driverId": "webber",
@@ -3312,7 +4101,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+3.741",
+          "finishMillis": 5208634,
+          "lapsCompleted": 44
         },
         {
           "driverId": "button",
@@ -3324,7 +4116,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+9.669",
+          "finishMillis": 5214562,
+          "lapsCompleted": 44
         },
         {
           "driverId": "alonso",
@@ -3336,7 +4131,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+13.022",
+          "finishMillis": 5217915,
+          "lapsCompleted": 44
         },
         {
           "driverId": "michael_schumacher",
@@ -3348,7 +4146,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+47.464",
+          "finishMillis": 5252357,
+          "lapsCompleted": 44
         },
         {
           "driverId": "rosberg",
@@ -3360,7 +4161,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+48.674",
+          "finishMillis": 5253567,
+          "lapsCompleted": 44
         },
         {
           "driverId": "sutil",
@@ -3372,7 +4176,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+59.713",
+          "finishMillis": 5264606,
+          "lapsCompleted": 44
         },
         {
           "driverId": "massa",
@@ -3384,7 +4191,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 4,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:06.076",
+          "finishMillis": 5270969,
+          "lapsCompleted": 44
         },
         {
           "driverId": "petrov",
@@ -3396,7 +4206,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 2,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:11.917",
+          "finishMillis": 5276810,
+          "lapsCompleted": 44
         },
         {
           "driverId": "maldonado",
@@ -3408,7 +4221,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 1,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:17.615",
+          "finishMillis": 5282508,
+          "lapsCompleted": 44
         },
         {
           "driverId": "resta",
@@ -3420,7 +4236,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:23.994",
+          "finishMillis": 5288887,
+          "lapsCompleted": 44
         },
         {
           "driverId": "kobayashi",
@@ -3432,7 +4251,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:31.976",
+          "finishMillis": 5296869,
+          "lapsCompleted": 44
         },
         {
           "driverId": "bruno_senna",
@@ -3444,7 +4266,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:32.985",
+          "finishMillis": 5297878,
+          "lapsCompleted": 44
         },
         {
           "driverId": "trulli",
@@ -3456,7 +4281,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 43
         },
         {
           "driverId": "kovalainen",
@@ -3468,7 +4296,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 43
         },
         {
           "driverId": "barrichello",
@@ -3480,7 +4311,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 43
         },
         {
           "driverId": "ambrosio",
@@ -3492,7 +4326,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 43
         },
         {
           "driverId": "glock",
@@ -3504,7 +4341,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 43
         },
         {
           "driverId": "liuzzi",
@@ -3516,7 +4356,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 43
         },
         {
           "driverId": "perez",
@@ -3528,7 +4371,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Suspension"
+          "status": "Suspension",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 27
         },
         {
           "driverId": "ricciardo",
@@ -3540,7 +4386,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "Engine"
+          "status": "Engine",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 13
         },
         {
           "driverId": "hamilton",
@@ -3552,7 +4401,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 12
         },
         {
           "driverId": "buemi",
@@ -3564,7 +4416,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Rear wing"
+          "status": "Rear wing",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 6
         },
         {
           "driverId": "alguersuari",
@@ -3576,7 +4431,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 0
         }
       ],
       "sprintResults": null
@@ -3600,7 +4458,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:20:46.172",
+          "finishMillis": 4846172,
+          "lapsCompleted": 53
         },
         {
           "driverId": "button",
@@ -3612,7 +4473,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+9.590",
+          "finishMillis": 4855762,
+          "lapsCompleted": 53
         },
         {
           "driverId": "alonso",
@@ -3624,7 +4488,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+16.909",
+          "finishMillis": 4863081,
+          "lapsCompleted": 53
         },
         {
           "driverId": "hamilton",
@@ -3636,7 +4503,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+17.417",
+          "finishMillis": 4863589,
+          "lapsCompleted": 53
         },
         {
           "driverId": "michael_schumacher",
@@ -3648,7 +4518,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+32.677",
+          "finishMillis": 4878849,
+          "lapsCompleted": 53
         },
         {
           "driverId": "massa",
@@ -3660,7 +4533,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+42.993",
+          "finishMillis": 4889165,
+          "lapsCompleted": 53
         },
         {
           "driverId": "alguersuari",
@@ -3672,7 +4548,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 6,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 52
         },
         {
           "driverId": "resta",
@@ -3684,7 +4563,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 4,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 52
         },
         {
           "driverId": "bruno_senna",
@@ -3696,7 +4578,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 2,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 52
         },
         {
           "driverId": "buemi",
@@ -3708,7 +4593,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 52
         },
         {
           "driverId": "maldonado",
@@ -3720,7 +4608,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 52
         },
         {
           "driverId": "barrichello",
@@ -3732,7 +4623,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 52
         },
         {
           "driverId": "kovalainen",
@@ -3744,7 +4638,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 51
         },
         {
           "driverId": "trulli",
@@ -3756,7 +4653,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 51
         },
         {
           "driverId": "glock",
@@ -3768,7 +4668,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 51
         },
         {
           "driverId": "ricciardo",
@@ -3780,7 +4683,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+14 Laps"
+          "status": "+14 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 39
         },
         {
           "driverId": "perez",
@@ -3792,7 +4698,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 32
         },
         {
           "driverId": "kobayashi",
@@ -3804,7 +4713,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 21
         },
         {
           "driverId": "sutil",
@@ -3816,7 +4728,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "Hydraulics"
+          "status": "Hydraulics",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 9
         },
         {
           "driverId": "webber",
@@ -3828,7 +4743,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 4
         },
         {
           "driverId": "ambrosio",
@@ -3840,7 +4758,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 1
         },
         {
           "driverId": "petrov",
@@ -3852,7 +4773,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 0
         },
         {
           "driverId": "rosberg",
@@ -3864,7 +4788,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 0
         },
         {
           "driverId": "liuzzi",
@@ -3876,7 +4803,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 0
         }
       ],
       "sprintResults": null
@@ -3900,7 +4830,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:59:06.757",
+          "finishMillis": 7146757,
+          "lapsCompleted": 61
         },
         {
           "driverId": "button",
@@ -3912,7 +4845,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1.737",
+          "finishMillis": 7148494,
+          "lapsCompleted": 61
         },
         {
           "driverId": "webber",
@@ -3924,7 +4860,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+29.279",
+          "finishMillis": 7176036,
+          "lapsCompleted": 61
         },
         {
           "driverId": "alonso",
@@ -3936,7 +4875,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+55.449",
+          "finishMillis": 7202206,
+          "lapsCompleted": 61
         },
         {
           "driverId": "hamilton",
@@ -3948,7 +4890,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:07.766",
+          "finishMillis": 7214523,
+          "lapsCompleted": 61
         },
         {
           "driverId": "resta",
@@ -3960,7 +4905,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:51.067",
+          "finishMillis": 7257824,
+          "lapsCompleted": 61
         },
         {
           "driverId": "rosberg",
@@ -3972,7 +4920,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 6,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 60
         },
         {
           "driverId": "sutil",
@@ -3984,7 +4935,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 4,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 60
         },
         {
           "driverId": "massa",
@@ -3996,7 +4950,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 2,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 60
         },
         {
           "driverId": "perez",
@@ -4008,7 +4965,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 60
         },
         {
           "driverId": "maldonado",
@@ -4020,7 +4980,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 60
         },
         {
           "driverId": "buemi",
@@ -4032,7 +4995,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 60
         },
         {
           "driverId": "barrichello",
@@ -4044,7 +5010,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 60
         },
         {
           "driverId": "kobayashi",
@@ -4056,7 +5025,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "bruno_senna",
@@ -4068,7 +5040,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "kovalainen",
@@ -4080,7 +5055,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "petrov",
@@ -4092,7 +5070,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "ambrosio",
@@ -4104,7 +5085,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "ricciardo",
@@ -4116,7 +5100,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+4 Laps"
+          "status": "+4 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "liuzzi",
@@ -4128,7 +5115,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+4 Laps"
+          "status": "+4 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "alguersuari",
@@ -4140,7 +5130,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 56
         },
         {
           "driverId": "trulli",
@@ -4152,7 +5145,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 47
         },
         {
           "driverId": "michael_schumacher",
@@ -4164,7 +5160,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 28
         },
         {
           "driverId": "glock",
@@ -4176,7 +5175,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "Accident"
+          "status": "Accident",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 9
         }
       ],
       "sprintResults": null
@@ -4200,7 +5202,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:30:53.427",
+          "finishMillis": 5453427,
+          "lapsCompleted": 53
         },
         {
           "driverId": "alonso",
@@ -4212,7 +5217,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1.160",
+          "finishMillis": 5454587,
+          "lapsCompleted": 53
         },
         {
           "driverId": "vettel",
@@ -4224,7 +5232,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+2.006",
+          "finishMillis": 5455433,
+          "lapsCompleted": 53
         },
         {
           "driverId": "webber",
@@ -4236,7 +5247,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+8.071",
+          "finishMillis": 5461498,
+          "lapsCompleted": 53
         },
         {
           "driverId": "hamilton",
@@ -4248,7 +5262,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+24.268",
+          "finishMillis": 5477695,
+          "lapsCompleted": 53
         },
         {
           "driverId": "michael_schumacher",
@@ -4260,7 +5277,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+27.120",
+          "finishMillis": 5480547,
+          "lapsCompleted": 53
         },
         {
           "driverId": "massa",
@@ -4272,7 +5292,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+28.240",
+          "finishMillis": 5481667,
+          "lapsCompleted": 53
         },
         {
           "driverId": "perez",
@@ -4284,7 +5307,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 4,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+39.377",
+          "finishMillis": 5492804,
+          "lapsCompleted": 53
         },
         {
           "driverId": "petrov",
@@ -4296,7 +5322,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 2,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+42.607",
+          "finishMillis": 5496034,
+          "lapsCompleted": 53
         },
         {
           "driverId": "rosberg",
@@ -4308,7 +5337,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 1,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+44.322",
+          "finishMillis": 5497749,
+          "lapsCompleted": 53
         },
         {
           "driverId": "sutil",
@@ -4320,7 +5352,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+54.447",
+          "finishMillis": 5507874,
+          "lapsCompleted": 53
         },
         {
           "driverId": "resta",
@@ -4332,7 +5367,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:02.326",
+          "finishMillis": 5515753,
+          "lapsCompleted": 53
         },
         {
           "driverId": "kobayashi",
@@ -4344,7 +5382,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:03.705",
+          "finishMillis": 5517132,
+          "lapsCompleted": 53
         },
         {
           "driverId": "maldonado",
@@ -4356,7 +5397,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:04.194",
+          "finishMillis": 5517621,
+          "lapsCompleted": 53
         },
         {
           "driverId": "alguersuari",
@@ -4368,7 +5412,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:06.623",
+          "finishMillis": 5520050,
+          "lapsCompleted": 53
         },
         {
           "driverId": "bruno_senna",
@@ -4380,7 +5427,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:12.628",
+          "finishMillis": 5526055,
+          "lapsCompleted": 53
         },
         {
           "driverId": "barrichello",
@@ -4392,7 +5442,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:14.191",
+          "finishMillis": 5527618,
+          "lapsCompleted": 53
         },
         {
           "driverId": "kovalainen",
@@ -4404,7 +5457,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:27.824",
+          "finishMillis": 5541251,
+          "lapsCompleted": 53
         },
         {
           "driverId": "trulli",
@@ -4416,7 +5472,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:36.140",
+          "finishMillis": 5549567,
+          "lapsCompleted": 53
         },
         {
           "driverId": "glock",
@@ -4428,7 +5487,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 51
         },
         {
           "driverId": "ambrosio",
@@ -4440,7 +5502,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 51
         },
         {
           "driverId": "ricciardo",
@@ -4452,7 +5517,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 51
         },
         {
           "driverId": "liuzzi",
@@ -4464,7 +5532,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 50
         },
         {
           "driverId": "buemi",
@@ -4476,7 +5547,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Wheel"
+          "status": "Wheel",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 11
         }
       ],
       "sprintResults": null
@@ -4500,7 +5574,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:38:01.994",
+          "finishMillis": 5881994,
+          "lapsCompleted": 55
         },
         {
           "driverId": "hamilton",
@@ -4512,7 +5589,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+12.019",
+          "finishMillis": 5894013,
+          "lapsCompleted": 55
         },
         {
           "driverId": "webber",
@@ -4524,7 +5604,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+12.477",
+          "finishMillis": 5894471,
+          "lapsCompleted": 55
         },
         {
           "driverId": "button",
@@ -4536,7 +5619,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+14.694",
+          "finishMillis": 5896688,
+          "lapsCompleted": 55
         },
         {
           "driverId": "alonso",
@@ -4548,7 +5634,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+15.689",
+          "finishMillis": 5897683,
+          "lapsCompleted": 55
         },
         {
           "driverId": "massa",
@@ -4560,7 +5649,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+25.133",
+          "finishMillis": 5907127,
+          "lapsCompleted": 55
         },
         {
           "driverId": "alguersuari",
@@ -4572,7 +5664,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+49.538",
+          "finishMillis": 5931532,
+          "lapsCompleted": 55
         },
         {
           "driverId": "rosberg",
@@ -4584,7 +5679,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 4,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+54.053",
+          "finishMillis": 5936047,
+          "lapsCompleted": 55
         },
         {
           "driverId": "buemi",
@@ -4596,7 +5694,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 2,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:02.762",
+          "finishMillis": 5944756,
+          "lapsCompleted": 55
         },
         {
           "driverId": "resta",
@@ -4608,7 +5709,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 1,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:08.602",
+          "finishMillis": 5950596,
+          "lapsCompleted": 55
         },
         {
           "driverId": "sutil",
@@ -4620,7 +5724,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:11.229",
+          "finishMillis": 5953223,
+          "lapsCompleted": 55
         },
         {
           "driverId": "barrichello",
@@ -4632,7 +5739,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:33.068",
+          "finishMillis": 5975062,
+          "lapsCompleted": 55
         },
         {
           "driverId": "bruno_senna",
@@ -4644,7 +5754,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "kovalainen",
@@ -4656,7 +5769,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "kobayashi",
@@ -4668,7 +5784,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "perez",
@@ -4680,7 +5799,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "trulli",
@@ -4692,7 +5814,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "glock",
@@ -4704,7 +5829,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "ricciardo",
@@ -4716,7 +5844,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "ambrosio",
@@ -4728,7 +5859,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "liuzzi",
@@ -4740,7 +5874,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 52
         },
         {
           "driverId": "maldonado",
@@ -4752,7 +5889,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Clutch"
+          "status": "Clutch",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 30
         },
         {
           "driverId": "petrov",
@@ -4764,7 +5904,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 16
         },
         {
           "driverId": "michael_schumacher",
@@ -4776,7 +5919,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 15
         }
       ],
       "sprintResults": null
@@ -4800,7 +5946,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:30:35.002",
+          "finishMillis": 5435002,
+          "lapsCompleted": 60
         },
         {
           "driverId": "button",
@@ -4812,7 +5961,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+8.433",
+          "finishMillis": 5443435,
+          "lapsCompleted": 60
         },
         {
           "driverId": "alonso",
@@ -4824,7 +5976,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+24.301",
+          "finishMillis": 5459303,
+          "lapsCompleted": 60
         },
         {
           "driverId": "webber",
@@ -4836,7 +5991,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+25.529",
+          "finishMillis": 5460531,
+          "lapsCompleted": 60
         },
         {
           "driverId": "michael_schumacher",
@@ -4848,7 +6006,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:05.421",
+          "finishMillis": 5500423,
+          "lapsCompleted": 60
         },
         {
           "driverId": "rosberg",
@@ -4860,7 +6021,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:06.851",
+          "finishMillis": 5501853,
+          "lapsCompleted": 60
         },
         {
           "driverId": "hamilton",
@@ -4872,7 +6036,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:24.183",
+          "finishMillis": 5519185,
+          "lapsCompleted": 60
         },
         {
           "driverId": "alguersuari",
@@ -4884,7 +6051,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 4,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "sutil",
@@ -4896,7 +6066,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 2,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "perez",
@@ -4908,7 +6081,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "petrov",
@@ -4920,7 +6096,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "bruno_senna",
@@ -4932,7 +6111,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "resta",
@@ -4944,7 +6126,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 59
         },
         {
           "driverId": "kovalainen",
@@ -4956,7 +6141,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 58
         },
         {
           "driverId": "barrichello",
@@ -4968,7 +6156,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 58
         },
         {
           "driverId": "ambrosio",
@@ -4980,7 +6171,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "karthikeyan",
@@ -4992,7 +6186,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "ricciardo",
@@ -5004,7 +6201,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 57
         },
         {
           "driverId": "trulli",
@@ -5016,7 +6216,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+5 Laps"
+          "status": "+5 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 55
         },
         {
           "driverId": "massa",
@@ -5028,7 +6231,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 0,
-          "status": "Suspension"
+          "status": "Suspension",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 32
         },
         {
           "driverId": "buemi",
@@ -5040,7 +6246,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Engine"
+          "status": "Engine",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 24
         },
         {
           "driverId": "maldonado",
@@ -5052,7 +6261,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 12
         },
         {
           "driverId": "glock",
@@ -5064,7 +6276,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 2
         },
         {
           "driverId": "kobayashi",
@@ -5076,7 +6291,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "Collision"
+          "status": "Collision",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 0
         }
       ],
       "sprintResults": null
@@ -5100,7 +6318,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:37:11.886",
+          "finishMillis": 5831886,
+          "lapsCompleted": 55
         },
         {
           "driverId": "alonso",
@@ -5112,7 +6333,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+8.457",
+          "finishMillis": 5840343,
+          "lapsCompleted": 55
         },
         {
           "driverId": "button",
@@ -5124,7 +6348,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+25.881",
+          "finishMillis": 5857767,
+          "lapsCompleted": 55
         },
         {
           "driverId": "webber",
@@ -5136,7 +6363,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+35.784",
+          "finishMillis": 5867670,
+          "lapsCompleted": 55
         },
         {
           "driverId": "massa",
@@ -5148,7 +6378,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+50.578",
+          "finishMillis": 5882464,
+          "lapsCompleted": 55
         },
         {
           "driverId": "rosberg",
@@ -5160,7 +6393,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 8,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+52.317",
+          "finishMillis": 5884203,
+          "lapsCompleted": 55
         },
         {
           "driverId": "michael_schumacher",
@@ -5172,7 +6408,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 6,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:15.964",
+          "finishMillis": 5907850,
+          "lapsCompleted": 55
         },
         {
           "driverId": "sutil",
@@ -5184,7 +6423,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 4,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:17.122",
+          "finishMillis": 5909008,
+          "lapsCompleted": 55
         },
         {
           "driverId": "resta",
@@ -5196,7 +6438,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 2,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:41.087",
+          "finishMillis": 5932973,
+          "lapsCompleted": 55
         },
         {
           "driverId": "kobayashi",
@@ -5208,7 +6453,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "perez",
@@ -5220,7 +6468,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "barrichello",
@@ -5232,7 +6483,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "petrov",
@@ -5244,7 +6498,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "maldonado",
@@ -5256,7 +6513,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "alguersuari",
@@ -5268,7 +6528,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "bruno_senna",
@@ -5280,7 +6543,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "kovalainen",
@@ -5292,7 +6558,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 54
         },
         {
           "driverId": "trulli",
@@ -5304,7 +6573,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 53
         },
         {
           "driverId": "glock",
@@ -5316,7 +6588,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 53
         },
         {
           "driverId": "liuzzi",
@@ -5328,7 +6603,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 53
         },
         {
           "driverId": "ricciardo",
@@ -5340,7 +6618,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "Mechanical"
+          "status": "Mechanical",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 48
         },
         {
           "driverId": "buemi",
@@ -5352,7 +6633,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "Hydraulics"
+          "status": "Hydraulics",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 19
         },
         {
           "driverId": "ambrosio",
@@ -5364,7 +6648,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "Brakes"
+          "status": "Brakes",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 18
         },
         {
           "driverId": "vettel",
@@ -5376,7 +6663,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 0,
-          "status": "Puncture"
+          "status": "Puncture",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 1
         }
       ],
       "sprintResults": null
@@ -5400,7 +6690,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 25,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "1:32:17.464",
+          "finishMillis": 5537464,
+          "lapsCompleted": 71
         },
         {
           "driverId": "vettel",
@@ -5412,7 +6705,10 @@
           "constructorId": "red_bull",
           "constructorName": "Red Bull",
           "points": 18,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+16.983",
+          "finishMillis": 5554447,
+          "lapsCompleted": 71
         },
         {
           "driverId": "button",
@@ -5424,7 +6720,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 15,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+27.638",
+          "finishMillis": 5565102,
+          "lapsCompleted": 71
         },
         {
           "driverId": "alonso",
@@ -5436,7 +6735,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 12,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+35.048",
+          "finishMillis": 5572512,
+          "lapsCompleted": 71
         },
         {
           "driverId": "massa",
@@ -5448,7 +6750,10 @@
           "constructorId": "ferrari",
           "constructorName": "Ferrari",
           "points": 10,
-          "status": "Finished"
+          "status": "Finished",
+          "finishTime": "+1:06.733",
+          "finishMillis": 5604197,
+          "lapsCompleted": 71
         },
         {
           "driverId": "sutil",
@@ -5460,7 +6765,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 8,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 70
         },
         {
           "driverId": "rosberg",
@@ -5472,7 +6780,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 6,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 70
         },
         {
           "driverId": "resta",
@@ -5484,7 +6795,10 @@
           "constructorId": "force_india",
           "constructorName": "Force India",
           "points": 4,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 70
         },
         {
           "driverId": "kobayashi",
@@ -5496,7 +6810,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 2,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 70
         },
         {
           "driverId": "petrov",
@@ -5508,7 +6825,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 1,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 70
         },
         {
           "driverId": "alguersuari",
@@ -5520,7 +6840,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 70
         },
         {
           "driverId": "buemi",
@@ -5532,7 +6855,10 @@
           "constructorId": "toro_rosso",
           "constructorName": "Toro Rosso",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 70
         },
         {
           "driverId": "perez",
@@ -5544,7 +6870,10 @@
           "constructorId": "sauber",
           "constructorName": "Sauber",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 70
         },
         {
           "driverId": "barrichello",
@@ -5556,7 +6885,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 70
         },
         {
           "driverId": "michael_schumacher",
@@ -5568,7 +6900,10 @@
           "constructorId": "mercedes",
           "constructorName": "Mercedes",
           "points": 0,
-          "status": "+1 Lap"
+          "status": "+1 Lap",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 70
         },
         {
           "driverId": "kovalainen",
@@ -5580,7 +6915,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "bruno_senna",
@@ -5592,7 +6930,10 @@
           "constructorId": "renault",
           "constructorName": "Renault",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "trulli",
@@ -5604,7 +6945,10 @@
           "constructorId": "lotus_racing",
           "constructorName": "Lotus",
           "points": 0,
-          "status": "+2 Laps"
+          "status": "+2 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 69
         },
         {
           "driverId": "ambrosio",
@@ -5616,7 +6960,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 68
         },
         {
           "driverId": "ricciardo",
@@ -5628,7 +6975,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "+3 Laps"
+          "status": "+3 Laps",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 68
         },
         {
           "driverId": "liuzzi",
@@ -5640,7 +6990,10 @@
           "constructorId": "hrt",
           "constructorName": "HRT",
           "points": 0,
-          "status": "Retired"
+          "status": "Retired",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 61
         },
         {
           "driverId": "hamilton",
@@ -5652,7 +7005,10 @@
           "constructorId": "mclaren",
           "constructorName": "McLaren",
           "points": 0,
-          "status": "Gearbox"
+          "status": "Gearbox",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 46
         },
         {
           "driverId": "maldonado",
@@ -5664,7 +7020,10 @@
           "constructorId": "williams",
           "constructorName": "Williams",
           "points": 0,
-          "status": "Retired"
+          "status": "Retired",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 26
         },
         {
           "driverId": "glock",
@@ -5676,7 +7035,10 @@
           "constructorId": "virgin",
           "constructorName": "Virgin",
           "points": 0,
-          "status": "Retired"
+          "status": "Retired",
+          "finishTime": null,
+          "finishMillis": null,
+          "lapsCompleted": 21
         }
       ],
       "sprintResults": null

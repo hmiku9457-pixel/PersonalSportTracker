@@ -6,7 +6,7 @@
   "seasonLabel": "2026/27",
   "complete": false,
   "calendarCheckedAt": "2026-12-11T21:57:50.736Z",
-  "updatedAt": "2026-12-13T19:56:00.087Z",
+  "updatedAt": "2026-12-14T22:38:20.419Z",
   "matches": [
     {
       "id": "83156",
@@ -2101,15 +2101,18 @@
       "groupOrderId": 13,
       "groupName": "13. Spieltag",
       "date": "2026-12-13T18:30:00Z",
-      "updated": "2026-12-13T20:43:14.297",
-      "finished": false,
+      "updated": "2026-12-13T21:24:04.423",
+      "finished": true,
       "homeTeamId": "134",
       "homeTeam": "SV Werder Bremen",
       "homeShortName": "Bremen",
       "awayTeamId": "6",
       "awayTeam": "Bayer 04 Leverkusen",
       "awayShortName": "Leverkusen",
-      "result": null
+      "result": {
+        "home": 0,
+        "away": 3
+      }
     },
     {
       "id": "83273",
@@ -4971,9 +4974,9 @@
       "wins": 9,
       "draws": 1,
       "losses": 3,
-      "goalsFor": 31,
+      "goalsFor": 32,
       "goalsAgainst": 19,
-      "goalDifference": 12,
+      "goalDifference": 13,
       "points": 28
     },
     {
@@ -5042,8 +5045,8 @@
       "draws": 4,
       "losses": 4,
       "goalsFor": 25,
-      "goalsAgainst": 22,
-      "goalDifference": 3,
+      "goalsAgainst": 23,
+      "goalDifference": 2,
       "points": 19
     },
     {
@@ -5298,8 +5301,8 @@
     "9": "2026-11-23T15:58:08.704Z",
     "10": "2026-12-06T14:24:38.590Z",
     "11": "2026-12-13T19:56:00.087Z",
-    "12": "2026-12-13T19:56:00.087Z",
-    "13": "2026-12-13T19:56:00.087Z"
+    "12": "2026-12-14T22:38:20.419Z",
+    "13": "2026-12-14T22:38:20.419Z"
   },
   "groupChanges": {
     "8": "2026-11-02T10:24:43.753",

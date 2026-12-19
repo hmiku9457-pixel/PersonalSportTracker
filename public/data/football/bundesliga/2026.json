@@ -5,8 +5,8 @@
   "year": 2026,
   "seasonLabel": "2026/27",
   "complete": false,
-  "calendarCheckedAt": "2026-12-11T21:57:50.736Z",
-  "updatedAt": "2026-12-14T22:38:20.419Z",
+  "calendarCheckedAt": "2026-12-19T10:46:14.464Z",
+  "updatedAt": "2026-12-19T10:46:14.464Z",
   "matches": [
     {
       "id": "83156",
@@ -2119,15 +2119,18 @@
       "groupOrderId": 14,
       "groupName": "14. Spieltag",
       "date": "2026-12-18T19:30:00Z",
-      "updated": "2026-11-05T13:17:10.247",
-      "finished": false,
+      "updated": "2026-12-18T22:22:26.783",
+      "finished": true,
       "homeTeamId": "40",
       "homeTeam": "FC Bayern München",
       "homeShortName": "Bayern",
       "awayTeamId": "134",
       "awayTeam": "SV Werder Bremen",
       "awayShortName": "Bremen",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 0
+      }
     },
     {
       "id": "83275",
@@ -2508,8 +2511,8 @@
       "id": "83298",
       "groupOrderId": 16,
       "groupName": "16. Spieltag",
-      "date": "2027-01-13T19:30:00Z",
-      "updated": "2026-11-05T13:25:05.993",
+      "date": "2027-01-14T19:30:00Z",
+      "updated": "2026-12-12T08:50:52.517",
       "finished": false,
       "homeTeamId": "9",
       "homeTeam": "FC Schalke 04",
@@ -4966,10 +4969,24 @@
       "points": 30
     },
     {
+      "teamId": "40",
+      "name": "FC Bayern München",
+      "shortName": "Bayern",
+      "position": 2,
+      "played": 14,
+      "wins": 8,
+      "draws": 5,
+      "losses": 1,
+      "goalsFor": 34,
+      "goalsAgainst": 13,
+      "goalDifference": 21,
+      "points": 29
+    },
+    {
       "teamId": "6",
       "name": "Bayer 04 Leverkusen",
       "shortName": "Leverkusen",
-      "position": 2,
+      "position": 3,
       "played": 13,
       "wins": 9,
       "draws": 1,
@@ -4983,7 +5000,7 @@
       "teamId": "112",
       "name": "SC Freiburg",
       "shortName": "Freiburg",
-      "position": 3,
+      "position": 4,
       "played": 13,
       "wins": 8,
       "draws": 3,
@@ -4992,20 +5009,6 @@
       "goalsAgainst": 14,
       "goalDifference": 14,
       "points": 27
-    },
-    {
-      "teamId": "40",
-      "name": "FC Bayern München",
-      "shortName": "Bayern",
-      "position": 4,
-      "played": 13,
-      "wins": 7,
-      "draws": 5,
-      "losses": 1,
-      "goalsFor": 32,
-      "goalsAgainst": 13,
-      "goalDifference": 19,
-      "points": 26
     },
     {
       "teamId": "1635",
@@ -5040,13 +5043,13 @@
       "name": "SV Werder Bremen",
       "shortName": "Bremen",
       "position": 7,
-      "played": 13,
+      "played": 14,
       "wins": 5,
       "draws": 4,
-      "losses": 4,
+      "losses": 5,
       "goalsFor": 25,
-      "goalsAgainst": 23,
-      "goalDifference": 2,
+      "goalsAgainst": 25,
+      "goalDifference": 0,
       "points": 19
     },
     {
@@ -5301,8 +5304,9 @@
     "9": "2026-11-23T15:58:08.704Z",
     "10": "2026-12-06T14:24:38.590Z",
     "11": "2026-12-13T19:56:00.087Z",
-    "12": "2026-12-18T11:18:02.014Z",
-    "13": "2026-12-18T11:18:02.014Z"
+    "12": "2026-12-19T10:46:14.464Z",
+    "13": "2026-12-19T10:46:14.464Z",
+    "14": "2026-12-19T10:46:14.464Z"
   },
   "groupChanges": {
     "8": "2026-11-02T10:24:43.753",
@@ -5310,6 +5314,7 @@
     "10": "2026-11-22T19:30:39.223",
     "11": "2026-11-29T21:24:56.217",
     "12": "2026-12-06T19:27:11.18",
-    "13": "2026-12-13T21:24:04.423"
+    "13": "2026-12-13T21:24:04.423",
+    "14": "2026-12-18T22:22:26.783"
   }
 }

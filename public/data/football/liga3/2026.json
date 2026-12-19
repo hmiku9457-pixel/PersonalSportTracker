@@ -5,8 +5,8 @@
   "year": 2026,
   "seasonLabel": "2026/27",
   "complete": false,
-  "calendarCheckedAt": "2026-12-11T21:57:52.814Z",
-  "updatedAt": "2026-12-14T22:38:21.960Z",
+  "calendarCheckedAt": "2026-12-19T10:46:16.658Z",
+  "updatedAt": "2026-12-19T10:46:16.658Z",
   "matches": [
     {
       "id": "84745",
@@ -3073,15 +3073,18 @@
       "groupOrderId": 18,
       "groupName": "18. Spieltag",
       "date": "2026-12-18T18:00:00Z",
-      "updated": "2026-11-13T13:52:24.247",
-      "finished": false,
+      "updated": "2026-12-18T20:50:29.273",
+      "finished": true,
       "homeTeamId": "2199",
       "homeTeam": "Viktoria Köln",
       "homeShortName": "Viktoria Köln",
       "awayTeamId": "553",
       "awayTeam": "SV Waldhof Mannheim",
       "awayShortName": "Mannheim",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": "84915",
@@ -6225,14 +6228,14 @@
       "name": "Viktoria Köln",
       "shortName": "Viktoria Köln",
       "position": 1,
-      "played": 17,
-      "wins": 13,
+      "played": 18,
+      "wins": 14,
       "draws": 2,
       "losses": 2,
-      "goalsFor": 51,
+      "goalsFor": 52,
       "goalsAgainst": 21,
-      "goalDifference": 30,
-      "points": 41
+      "goalDifference": 31,
+      "points": 44
     },
     {
       "teamId": "109",
@@ -6351,13 +6354,13 @@
       "name": "SV Waldhof Mannheim",
       "shortName": "Mannheim",
       "position": 10,
-      "played": 17,
+      "played": 18,
       "wins": 7,
       "draws": 2,
-      "losses": 8,
+      "losses": 9,
       "goalsFor": 26,
-      "goalsAgainst": 27,
-      "goalDifference": -1,
+      "goalsAgainst": 28,
+      "goalDifference": -2,
       "points": 23
     },
     {
@@ -6608,8 +6611,9 @@
     "13": "2026-11-23T15:58:10.014Z",
     "14": "2026-12-07T16:59:34.937Z",
     "15": "2026-12-13T19:56:01.867Z",
-    "16": "2026-12-18T11:18:03.073Z",
-    "17": "2026-12-18T11:18:03.073Z"
+    "16": "2026-12-19T10:46:16.658Z",
+    "17": "2026-12-19T10:46:16.658Z",
+    "18": "2026-12-19T10:46:16.658Z"
   },
   "groupChanges": {
     "12": "2026-11-01T21:22:59.953",
@@ -6617,6 +6621,7 @@
     "14": "2026-11-22T21:36:19.327",
     "15": "2026-11-29T21:27:16.113",
     "16": "2026-12-06T21:24:13.02",
-    "17": "2026-12-13T21:21:44.99"
+    "17": "2026-12-13T21:21:44.99",
+    "18": "2026-12-18T20:50:29.273"
   }
 }

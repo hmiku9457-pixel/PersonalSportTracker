@@ -5,8 +5,8 @@
   "year": 2026,
   "seasonLabel": "2026/27",
   "complete": false,
-  "calendarCheckedAt": "2026-12-11T21:57:52.046Z",
-  "updatedAt": "2026-12-13T19:56:01.294Z",
+  "calendarCheckedAt": "2026-12-19T10:46:15.847Z",
+  "updatedAt": "2026-12-19T10:46:15.847Z",
   "matches": [
     {
       "id": "83509",
@@ -2443,30 +2443,36 @@
       "groupOrderId": 16,
       "groupName": "16. Spieltag",
       "date": "2026-12-18T17:30:00Z",
-      "updated": "2026-11-05T16:34:13.17",
-      "finished": false,
+      "updated": "2026-12-18T20:25:26.563",
+      "finished": true,
       "homeTeamId": "79",
       "homeTeam": "1. FC Nürnberg",
       "homeShortName": "Nürnberg",
       "awayTeamId": "36",
       "awayTeam": "VfL Osnabrück",
       "awayShortName": "Osnabrück",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 2
+      }
     },
     {
       "id": "83766",
       "groupOrderId": 16,
       "groupName": "16. Spieltag",
       "date": "2026-12-18T17:30:00Z",
-      "updated": "2026-11-05T16:34:22.337",
-      "finished": false,
+      "updated": "2026-12-18T20:26:46.89",
+      "finished": true,
       "homeTeamId": "93",
       "homeTeam": "Energie Cottbus",
       "homeShortName": "Cottbus",
       "awayTeamId": "104",
       "awayTeam": "Holstein Kiel",
       "awayShortName": "Kiel",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": "83752",
@@ -5048,10 +5054,24 @@
       "points": 26
     },
     {
+      "teamId": "79",
+      "name": "1. FC Nürnberg",
+      "shortName": "Nürnberg",
+      "position": 4,
+      "played": 16,
+      "wins": 7,
+      "draws": 5,
+      "losses": 4,
+      "goalsFor": 32,
+      "goalsAgainst": 24,
+      "goalDifference": 8,
+      "points": 26
+    },
+    {
       "teamId": "76",
       "name": "1. FC Kaiserslautern",
       "shortName": "Kaiserslautern",
-      "position": 4,
+      "position": 5,
       "played": 15,
       "wins": 7,
       "draws": 5,
@@ -5060,20 +5080,6 @@
       "goalsAgainst": 16,
       "goalDifference": 1,
       "points": 26
-    },
-    {
-      "teamId": "79",
-      "name": "1. FC Nürnberg",
-      "shortName": "Nürnberg",
-      "position": 5,
-      "played": 15,
-      "wins": 7,
-      "draws": 4,
-      "losses": 4,
-      "goalsFor": 30,
-      "goalsAgainst": 22,
-      "goalDifference": 8,
-      "points": 25
     },
     {
       "teamId": "129",
@@ -5178,20 +5184,34 @@
       "name": "Holstein Kiel",
       "shortName": "Kiel",
       "position": 13,
-      "played": 15,
+      "played": 16,
       "wins": 4,
       "draws": 5,
-      "losses": 6,
+      "losses": 7,
       "goalsFor": 19,
-      "goalsAgainst": 17,
-      "goalDifference": 2,
+      "goalsAgainst": 18,
+      "goalDifference": 1,
+      "points": 17
+    },
+    {
+      "teamId": "93",
+      "name": "Energie Cottbus",
+      "shortName": "Cottbus",
+      "position": 14,
+      "played": 16,
+      "wins": 4,
+      "draws": 5,
+      "losses": 7,
+      "goalsFor": 22,
+      "goalsAgainst": 30,
+      "goalDifference": -8,
       "points": 17
     },
     {
       "teamId": "118",
       "name": "SV Darmstadt 98",
       "shortName": "Darmstadt",
-      "position": 14,
+      "position": 15,
       "played": 15,
       "wins": 4,
       "draws": 4,
@@ -5202,32 +5222,18 @@
       "points": 16
     },
     {
-      "teamId": "93",
-      "name": "Energie Cottbus",
-      "shortName": "Cottbus",
-      "position": 15,
-      "played": 15,
-      "wins": 3,
-      "draws": 5,
-      "losses": 7,
-      "goalsFor": 21,
-      "goalsAgainst": 30,
-      "goalDifference": -9,
-      "points": 14
-    },
-    {
       "teamId": "36",
       "name": "VfL Osnabrück",
       "shortName": "Osnabrück",
       "position": 16,
-      "played": 15,
+      "played": 16,
       "wins": 3,
-      "draws": 4,
+      "draws": 5,
       "losses": 8,
-      "goalsFor": 15,
-      "goalsAgainst": 21,
+      "goalsFor": 17,
+      "goalsAgainst": 23,
       "goalDifference": -6,
-      "points": 13
+      "points": 14
     },
     {
       "teamId": "115",
@@ -5355,8 +5361,9 @@
     "11": "2026-11-22T13:20:43.912Z",
     "12": "2026-12-06T14:24:39.582Z",
     "13": "2026-12-13T19:56:01.294Z",
-    "14": "2026-12-18T11:18:02.775Z",
-    "15": "2026-12-18T11:18:02.775Z"
+    "14": "2026-12-19T10:46:15.847Z",
+    "15": "2026-12-19T10:46:15.847Z",
+    "16": "2026-12-19T10:46:15.847Z"
   },
   "groupChanges": {
     "10": "2026-11-01T15:23:09.253",
@@ -5364,6 +5371,7 @@
     "12": "2026-11-22T15:27:42.653",
     "13": "2026-11-29T15:29:51.993",
     "14": "2026-12-06T15:24:06.493",
-    "15": "2026-12-13T15:27:29.04"
+    "15": "2026-12-13T15:27:29.04",
+    "16": "2026-12-18T20:26:46.89"
   }
 }
